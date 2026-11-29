@@ -53,10 +53,29 @@
   }
   var NAV = navApp();
   function track(ev, data) { try { if (window.umami) window.umami.track(ev, data); } catch (e) { /* nada */ } }
+  // La revisión ('ses') también queda guardada en este navegador por 24 horas (nov. 2026): si la persona cierra
+  // la pestaña o la app (Instagram, Facebook) y vuelve, retoma su diagnóstico en vez de empezar de cero.
+  // Son las mismas 24 horas que el servidor guarda el diagnóstico; pasado ese tiempo se borra solo.
+  var DURA = { ses: 24 * 3600 * 1000 };
   var store = {
-    get: function (k) { try { return JSON.parse(sessionStorage.getItem('cvq:' + k)); } catch (e) { return null; } },
-    set: function (k, v) { try { sessionStorage.setItem('cvq:' + k, JSON.stringify(v)); } catch (e) { /* nada */ } },
-    del: function (k) { try { sessionStorage.removeItem('cvq:' + k); } catch (e) { /* nada */ } }
+    get: function (k) {
+      try {
+        var v = JSON.parse(sessionStorage.getItem('cvq:' + k));
+        if (v || !DURA[k]) return v;
+        var l = JSON.parse(localStorage.getItem('cvq:' + k));
+        if (l && l.t && Date.now() - l.t < DURA[k]) return l.v;
+        localStorage.removeItem('cvq:' + k);
+      } catch (e) { /* nada */ }
+      return null;
+    },
+    set: function (k, v) {
+      try { sessionStorage.setItem('cvq:' + k, JSON.stringify(v)); } catch (e) { /* nada */ }
+      try { if (DURA[k]) localStorage.setItem('cvq:' + k, JSON.stringify({ v: v, t: Date.now() })); } catch (e) { /* nada */ }
+    },
+    del: function (k) {
+      try { sessionStorage.removeItem('cvq:' + k); } catch (e) { /* nada */ }
+      try { localStorage.removeItem('cvq:' + k); } catch (e) { /* nada */ }
+    }
   };
   function loadScript(src, mod) {
     return new Promise(function (ok, ko) {
@@ -208,11 +227,17 @@
     h += '<span class="label">Diagnóstico listo</span>';
     h += '<h2 id="h-diag" tabindex="-1">' + (n ? esc(n) + ', este' : 'Este') + ' es tu diagnóstico.<span class="soft">Lo que vio el quirófano en tu hoja de vida.</span></h2>';
     h += '<div class="result-head" style="margin-top:24px">' + ring(diag.puntaje_global) + '<div><p class="verdict">' + esc(diag.veredicto) + '</p>' + (diag.lo_que_funciona ? '<p class="good"><b>Lo que ya funciona:</b> ' + esc(diag.lo_que_funciona) + '</p>' : '') + '</div></div>';
+    // Compra, testimonio y «envíamelo al correo» justo debajo del puntaje (nov. 2026): antes el primer botón quedaba
+    // a 2.4 pantallas del celular y el correo a 7.6, debajo del pago; 84 de 162 diagnósticos nunca vieron el precio.
+    var cta = function (extra) { return '<div class="cta-buy' + (extra ? ' ' + extra : '') + '"><a class="btn gold cta-big" href="#pay-ir"><span>Quiero mi informe completo · ' + precioTxt(precio) + '</span> <span class="arr"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span></a><p class="precio-local cta-local" hidden></p>' + (ofertaActual ? '<p class="cta-oferta">Precio especial hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="cta-valor">Te llevas tu hoja de vida nueva en Word, lista para ajustar y enviar, y cada error arreglado con tu propio texto.</p><blockquote class="cta-testimonio" style="margin:16px 0 0;padding:10px 14px;border-left:3px solid currentColor;font-style:italic;font-size:.95rem;line-height:1.45">“Llevaba casi tres años buscando empleo. Con mi nuevo currículum me empezaron a llamar.”<cite style="display:block;margin-top:6px;font-style:normal;font-weight:700;font-size:.85rem">Enrique Cajar, usuario de Dr. CV</cite></blockquote><p class="cta-fomo">⏳ Por tu privacidad, tu diagnóstico se borra en 24 horas. Si pides tu informe hoy, te llega al correo en minutos.</p></div>'; };
+    h += cta();
+    h += '<div class="guardar" id="guardar"><b>¿Lo terminas después?</b><p>Te mando tu diagnóstico al correo y te aviso una sola vez antes de que se borre.</p>'
+      + '<div class="guardar-f"><label for="g-correo" class="g-sr">Tu correo</label><input type="email" id="g-correo" autocomplete="email" inputmode="email" maxlength="200" placeholder="tucorreo@gmail.com"><button class="btn sm" type="button" id="g-enviar">Envíame mi diagnóstico</button></div>'
+      + '<label class="check g-nov"><input type="checkbox" id="g-nov"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="t">También quiero recibir novedades y ofertas de Mejorativa, por correo y en redes sociales.</span></label>'
+      + '<p class="g-msg" id="g-msg" role="status" aria-live="polite" hidden></p></div>';
     if (diag.cargo_objetivo_inferido) h += '<p class="aim">Lo leí pensando en: <b>' + esc(diag.cargo_objetivo_inferido) + '</b></p>';
     h += examenes(diag.examenes);
     h += '<div class="beats"><div class="dots" aria-hidden="true">' + lat.map(function (l) { return '<i class="' + esc(l.cumple) + '" title="Latido ' + num(l.id) + '"></i>'; }).join('') + '</div><span>' + (si ? 'Cumples <b>' + si + ' de 7</b> latidos completos. El informe te dice cómo cumplir los demás.' : 'Hoy tu CV no cumple <b>ninguno de los 7 latidos</b> completo. Todos tienen arreglo y el informe te dice cómo.') + '</span></div>';
-    var cta = function (extra) { return '<div class="cta-buy' + (extra ? ' ' + extra : '') + '"><a class="btn gold cta-big" href="#pay-ir"><span>Quiero mi informe completo · ' + precioTxt(precio) + '</span> <span class="arr"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span></a><p class="precio-local cta-local" hidden></p>' + (ofertaActual ? '<p class="cta-oferta">Precio especial hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="cta-valor">Te llevas tu hoja de vida nueva en Word, lista para ajustar y enviar, y cada error arreglado con tu propio texto.</p><p class="cta-fomo">⏳ Por tu privacidad, tu diagnóstico se borra en 24 horas. Si pides tu informe hoy, te llega al correo en minutos.</p></div>'; };
-    h += cta();
     h += '<h3 style="margin-top:30px">Tus 3 hallazgos más importantes</h3><div class="finds">' + (diag.hallazgos_gratis || []).map(function (f) {
       return '<div class="find"><span class="sev ' + esc(f.severidad) + '">' + esc(f.severidad) + '</span><div><b>' + esc(f.titulo) + '</b>' + (f.detalle ? '<p>' + esc(f.detalle) + '</p><p class="find-lock">' + ICO.lock + '<span>Cómo se arregla, con tu propio texto: en tu informe.</span></p>' : '<p class="find-lock">' + ICO.lock + '<span>Qué encontré y cómo se arregla: en tu informe.</span></p>') + '</div></div>';
     }).join('') + '</div>';
@@ -225,10 +250,6 @@
     // Bloque de pago (nov. 2026): justo después de lo que trae el informe, y con el correo y los medios de pago a la vista.
     // Antes quedaba casi siete pantallas abajo en un celular, y tras tocar «Quiero mi informe» había que bajar otra pantalla de texto.
     h += '<div class="pay" id="pay"><span class="label" style="color:#A9B6CB">Informe completo</span><h3>Tu informe completo te espera.</h3><div class="price" id="pay-ir">' + precioTxt(precio) + '<small>pago único · sin suscripción</small></div>' + (ofertaActual ? '<p class="oferta-nota">Precio especial que te llegó por correo, hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="precio-local" hidden></p><p class="pay-lead"><b>Te llevas tu hoja de vida nueva, en formato Harvard y en Word.</b> La ajustas con tus datos y la envías. Te llega en minutos, aquí mismo y a tu correo.</p><div id="pay-body"></div><p class="fine-w">Al pagar aceptas los <a href="' + ASSETS + '../terminos/" target="_blank" rel="noopener">términos</a>. Si tu informe no se entrega, te devolvemos el dinero.</p><p>Además de tu hoja de vida nueva, el informe te explica cómo arreglar cada error con tu propio texto. Cuesta lo que un almuerzo y te ahorra semanas adivinando qué falla.</p><p class="pay-ej"><a href="' + ASSETS + '../cv-en-el-quirofano/informe/?ejemplo=1#ejemplo" target="_blank" rel="noopener">Mira un informe de ejemplo</a> <span>(se abre en otra pestaña; tu diagnóstico sigue aquí)</span></p><p class="fine-w" style="margin-top:-4px">Tu informe lo opera el modelo de inteligencia artificial más avanzado que tenemos, con los rieles del método: guía de Harvard, el mercado y las leyes del país donde buscas trabajo.</p></div>';
-    h += '<div class="guardar" id="guardar"><b>¿Lo terminas después?</b><p>Te mando tu diagnóstico al correo y te aviso una sola vez antes de que se borre.</p>'
-      + '<div class="guardar-f"><label for="g-correo" class="g-sr">Tu correo</label><input type="email" id="g-correo" autocomplete="email" inputmode="email" maxlength="200" placeholder="tucorreo@gmail.com"><button class="btn sm" type="button" id="g-enviar">Envíame mi diagnóstico</button></div>'
-      + '<label class="check g-nov"><input type="checkbox" id="g-nov"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="t">También quiero recibir novedades y ofertas de Mejorativa, por correo y en redes sociales.</span></label>'
-      + '<p class="g-msg" id="g-msg" role="status" aria-live="polite" hidden></p></div>';
     h += '<div class="why"><span class="label">Por qué vale la pena</span><h3>Si esto fue gratis, imagínate tu informe.</h3><p class="why-lead">Lo que acabas de ver fue el triaje. El informe es la operación completa, línea por línea.</p><div class="why-grid">' + [
       ['Experiencia humana detrás', 'El método lo armé yo, Miguel Capuro, revisando hojas de vida reales en vivo y con lo que dicen los reclutadores. La IA aplica ese mismo criterio a tu hoja de vida.'],
       ['Más de 60 reglas', 'Cada línea de tu CV pasa por las mismas reglas que uso en mi taller CV en el Quirófano: la guía de Harvard, lo que buscan los reclutadores en tu país y los datos que la ley no permite pedirte.'],
@@ -871,7 +892,7 @@
         var yappyOn = yappyPermitido && enPanama && (demoPago || Boolean(c.yappy && c.yappy.activo));
         var manualOn = yappyPermitido && enPanama && !yappyOn && Boolean(c.manual && c.manual.activo);
         if (!yappyOn && !paypalOn && !manualOn) {
-          box.innerHTML = '<p>El pago en línea todavía no está activo. Escríbeme por WhatsApp y te envío tu informe.</p><a class="btn gold" href="https://wa.me/' + (C.whatsapp || '50763454868') + '?text=' + encodeURIComponent('Hola Miguel, hice mi diagnóstico de CV en el Quirófano y quiero el informe completo.') + '" target="_blank" rel="noopener">Escribir por WhatsApp</a>';
+          box.innerHTML = '<p>El pago en línea no está disponible en este momento. Tu diagnóstico queda guardado 24 horas: vuelve en un rato, o envíatelo al correo con «Envíame mi diagnóstico» y lo retomas desde ahí.</p>';
           return;
         }
         var cargoInf = (diagActual && diagActual.cargo_objetivo_inferido) || '';
@@ -885,12 +906,12 @@
           '<div class="field" id="cargo-f" hidden><label for="cargo">Tu informe se enfoca en este cargo</label><input id="cargo" maxlength="120" value="' + esc(cargoInf) + '"><span class="hint">Lo deduje de tu CV. Si apuntas a otro, cámbialo antes de pagar.</span></div>';
         // Cada opción abre su panel justo debajo (acordeón): el botón de pago queda a la vista sin bajar.
         h += '<p class="pay-elige">Elige cómo pagar</p><div class="pay-ops" id="pay-ops">';
-        if (paypalOn) h += opcion('tarjeta', 'Tarjeta de débito o crédito', 'Pagas con tu tarjeta.') +
-          '<div class="paym" id="m-tarjeta" hidden><div class="pp-slot" id="cardslot"></div><div id="aviso-tarjeta"></div></div>';
         if (yappyOn) h += opcion('yappy', 'Yappy', 'Apruebas el pago en tu app.') +
           '<div class="paym" id="m-yappy" hidden><div class="field"><label for="tel">Tu número de Yappy</label><input id="tel" inputmode="numeric" autocomplete="tel-national" maxlength="9" placeholder="6123-4567"><span class="hint">Al tocar el botón azul te llega una solicitud a tu app. Solo se cobra si tú la apruebas (tienes 5 minutos).</span></div><div class="yappy-slot" id="yslot"></div></div>';
         if (manualOn) h += opcion('yappy', 'Yappy', 'Envías el pago por Yappy.') +
           '<div class="paym" id="m-manual" hidden><p class="pp-t">Pagas ' + money(precio) + ' por Yappy.</p><button class="btn gold" type="button" id="manual-btn">Quiero mi informe</button></div>';
+        if (paypalOn) h += opcion('tarjeta', 'Tarjeta de débito o crédito', 'Pagas con tu tarjeta.') +
+          '<div class="paym" id="m-tarjeta" hidden><div class="pp-slot" id="cardslot"></div><div id="aviso-tarjeta"></div></div>';
         if (paypalOn) h += opcion('paypal', 'PayPal', 'Con tu cuenta de PayPal.') +
           '<div class="paym" id="m-paypal" hidden>' + avisoApp(yappyOn) + '<div class="pp-slot" id="ppslot"></div></div>';
         h += '</div><p class="fine-w" id="pay-nota">Todavía no se cobra nada: al tocar una opción se abre su botón de pago.</p>';
