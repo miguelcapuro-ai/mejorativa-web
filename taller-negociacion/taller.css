@@ -46,7 +46,6 @@ h1 span{display:block;margin-top:.32em;font-stretch:100%;font-weight:300;font-st
 .tn-who b{display:block;color:var(--ink)}
 
 .tn-card{border:1.5px solid var(--ink);border-radius:22px;padding:22px 20px;background:#fff;box-shadow:8px 8px 0 var(--sky-2)}
-.tn-bono{display:inline-block;background:#FBF4F1;color:var(--brick);font-weight:700;font-size:.86rem;padding:6px 12px;border-radius:999px}
 .tn-price{margin-top:10px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;color:var(--ink)}
 .tn-price s{font-size:1.35rem;color:var(--muted);text-decoration-thickness:2px;text-decoration-color:var(--brick)}
 .tn-price strong{font-stretch:68%;font-weight:800;font-size:4.2rem;line-height:.9;font-variant-numeric:lining-nums}
