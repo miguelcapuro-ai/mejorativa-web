@@ -211,12 +211,8 @@
     if (diag.cargo_objetivo_inferido) h += '<p class="aim">Lo leí pensando en: <b>' + esc(diag.cargo_objetivo_inferido) + '</b></p>';
     h += examenes(diag.examenes);
     h += '<div class="beats"><div class="dots" aria-hidden="true">' + lat.map(function (l) { return '<i class="' + esc(l.cumple) + '" title="Latido ' + num(l.id) + '"></i>'; }).join('') + '</div><span>' + (si ? 'Cumples <b>' + si + ' de 7</b> latidos completos. El informe te dice cómo cumplir los demás.' : 'Hoy tu CV no cumple <b>ninguno de los 7 latidos</b> completo. Todos tienen arreglo y el informe te dice cómo.') + '</span></div>';
-    var cta = function (extra) { return '<div class="cta-buy' + (extra ? ' ' + extra : '') + '"><a class="btn gold cta-big" href="#pay"><span>Quiero mi informe completo · ' + precioTxt(precio) + '</span> <span class="arr"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span></a><p class="precio-local cta-local" hidden></p>' + (ofertaActual ? '<p class="cta-oferta">Precio especial hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="cta-fomo">⏳ Por tu privacidad, tu diagnóstico se borra en 24 horas. Si pides tu informe hoy, te llega al correo en minutos.</p></div>'; };
+    var cta = function (extra) { return '<div class="cta-buy' + (extra ? ' ' + extra : '') + '"><a class="btn gold cta-big" href="#pay-ir"><span>Quiero mi informe completo · ' + precioTxt(precio) + '</span> <span class="arr"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span></a><p class="precio-local cta-local" hidden></p>' + (ofertaActual ? '<p class="cta-oferta">Precio especial hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="cta-valor">Te llevas tu hoja de vida nueva en Word, lista para ajustar y enviar, y cada error arreglado con tu propio texto.</p><p class="cta-fomo">⏳ Por tu privacidad, tu diagnóstico se borra en 24 horas. Si pides tu informe hoy, te llega al correo en minutos.</p></div>'; };
     h += cta();
-    h += '<div class="guardar" id="guardar"><b>¿Lo terminas después?</b><p>Te mando tu diagnóstico al correo y te aviso una sola vez antes de que se borre.</p>'
-      + '<div class="guardar-f"><label for="g-correo" class="g-sr">Tu correo</label><input type="email" id="g-correo" autocomplete="email" inputmode="email" maxlength="200" placeholder="tucorreo@gmail.com"><button class="btn sm" type="button" id="g-enviar">Envíame mi diagnóstico</button></div>'
-      + '<label class="check g-nov"><input type="checkbox" id="g-nov"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="t">También quiero recibir novedades y ofertas de Mejorativa, por correo y en redes sociales.</span></label>'
-      + '<p class="g-msg" id="g-msg" role="status" aria-live="polite" hidden></p></div>';
     h += '<h3 style="margin-top:30px">Tus 3 hallazgos más importantes</h3><div class="finds">' + (diag.hallazgos_gratis || []).map(function (f) {
       return '<div class="find"><span class="sev ' + esc(f.severidad) + '">' + esc(f.severidad) + '</span><div><b>' + esc(f.titulo) + '</b>' + (f.detalle ? '<p>' + esc(f.detalle) + '</p><p class="find-lock">' + ICO.lock + '<span>Cómo se arregla, con tu propio texto: en tu informe.</span></p>' : '<p class="find-lock">' + ICO.lock + '<span>Qué encontré y cómo se arregla: en tu informe.</span></p>') + '</div></div>';
     }).join('') + '</div>';
@@ -226,15 +222,19 @@
       h += '<div class="muestra"><span class="label">Prueba gratis</span><h3>Mira una de tus líneas, operada.</h3><div class="mu-ab"><div class="mu-a"><small>Hoy dice</small><p>' + esc(mu.original) + '</p></div><div class="mu-b"><small>Después del quirófano</small><p>' + fmt(mu.reescrito) + (mu.recortado ? '… <span class="mu-lock" aria-hidden="true"><span></span><span></span></span></p><p class="find-lock">' + ICO.lock + '<span>La línea completa, en tu informe.</span>' : '') + '</p></div></div><p class="mu-note">' + esc(resto) + ' Donde veas <span class="ph">[corchetes]</span>, va tu dato real.</p></div>';
     }
     h += '<div class="locked"><h3>Tu informe completo trae' + (num(co.mejoras) ? ' ' + num(co.mejoras) + ' mejoras concretas' : '') + ':</h3><ul>' + items.map(function (t) { return '<li>' + ICO.lock + '<span>' + esc(t) + '</span></li>'; }).join('') + '</ul><div class="blur" aria-hidden="true"><span style="width:92%"></span><span style="width:78%"></span><span style="width:86%"></span><span style="width:60%"></span></div></div>';
-    h += cta('cta-mid');
+    // Bloque de pago (nov. 2026): justo después de lo que trae el informe, y con el correo y los medios de pago a la vista.
+    // Antes quedaba casi siete pantallas abajo en un celular, y tras tocar «Quiero mi informe» había que bajar otra pantalla de texto.
+    h += '<div class="pay" id="pay"><span class="label" style="color:#A9B6CB">Informe completo</span><h3>Tu informe completo te espera.</h3><div class="price" id="pay-ir">' + precioTxt(precio) + '<small>pago único · sin suscripción</small></div>' + (ofertaActual ? '<p class="oferta-nota">Precio especial que te llegó por correo, hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="precio-local" hidden></p><p class="pay-lead"><b>Te llevas tu hoja de vida nueva, en formato Harvard y en Word.</b> La ajustas con tus datos y la envías. Te llega en minutos, aquí mismo y a tu correo.</p><div id="pay-body"></div><p class="fine-w">Al pagar aceptas los <a href="' + ASSETS + '../terminos/" target="_blank" rel="noopener">términos</a>. Si tu informe no se entrega, te devolvemos el dinero.</p><p>Además de tu hoja de vida nueva, el informe te explica cómo arreglar cada error con tu propio texto. Cuesta lo que un almuerzo y te ahorra semanas adivinando qué falla.</p><p class="pay-ej"><a href="' + ASSETS + '../cv-en-el-quirofano/informe/?ejemplo=1#ejemplo" target="_blank" rel="noopener">Mira un informe de ejemplo</a> <span>(se abre en otra pestaña; tu diagnóstico sigue aquí)</span></p><p class="fine-w" style="margin-top:-4px">Tu informe lo opera el modelo de inteligencia artificial más avanzado que tenemos, con los rieles del método: guía de Harvard, el mercado y las leyes del país donde buscas trabajo.</p></div>';
+    h += '<div class="guardar" id="guardar"><b>¿Lo terminas después?</b><p>Te mando tu diagnóstico al correo y te aviso una sola vez antes de que se borre.</p>'
+      + '<div class="guardar-f"><label for="g-correo" class="g-sr">Tu correo</label><input type="email" id="g-correo" autocomplete="email" inputmode="email" maxlength="200" placeholder="tucorreo@gmail.com"><button class="btn sm" type="button" id="g-enviar">Envíame mi diagnóstico</button></div>'
+      + '<label class="check g-nov"><input type="checkbox" id="g-nov"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="t">También quiero recibir novedades y ofertas de Mejorativa, por correo y en redes sociales.</span></label>'
+      + '<p class="g-msg" id="g-msg" role="status" aria-live="polite" hidden></p></div>';
     h += '<div class="why"><span class="label">Por qué vale la pena</span><h3>Si esto fue gratis, imagínate tu informe.</h3><p class="why-lead">Lo que acabas de ver fue el triaje. El informe es la operación completa, línea por línea.</p><div class="why-grid">' + [
       ['Experiencia humana detrás', 'El método lo armé yo, Miguel Capuro, revisando hojas de vida reales en vivo y con lo que dicen los reclutadores. La IA aplica ese mismo criterio a tu hoja de vida.'],
       ['Más de 60 reglas', 'Cada línea de tu CV pasa por las mismas reglas que uso en mi taller CV en el Quirófano: la guía de Harvard, lo que buscan los reclutadores en tu país y los datos que la ley no permite pedirte.'],
       ['La IA más potente que tenemos', 'El diagnóstico lo hizo una IA rápida. Tu informe lo opera uno de los modelos de inteligencia artificial más avanzados del mundo, y se toma su tiempo con tu hoja de vida.'],
       ['Rieles que no se saltan', 'Trabaja solo con los datos de tu CV. No inventa logros ni cifras: donde falta un dato, te lo marca para que pongas el tuyo.']
     ].map(function (w) { return '<div class="why-i"><b>' + esc(w[0]) + '</b><p>' + esc(w[1]) + '</p></div>'; }).join('') + '</div></div>';
-    h += '<div class="pay" id="pay"><span class="label" style="color:#A9B6CB">Informe completo</span><h3>Tu informe completo te espera.</h3><div class="price">' + precioTxt(precio) + '<small>pago único · sin suscripción</small></div>' + (ofertaActual ? '<p class="oferta-nota">Precio especial que te llegó por correo, hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="precio-local" hidden></p><p class="pay-lead"><b>Te llevas tu hoja de vida nueva, en formato Harvard y en Word.</b> La ajustas con tus datos y la envías. Además, el informe te explica cómo arreglar cada error con tu propio texto.</p><p>Lo ves aquí mismo en unos minutos y te llega a tu correo. Cuesta lo que un almuerzo y te ahorra semanas adivinando qué falla.</p><p class="pay-ej"><a href="' + ASSETS + '../cv-en-el-quirofano/informe/?ejemplo=1#ejemplo" target="_blank" rel="noopener">Mira un informe de ejemplo</a> <span>(se abre en otra pestaña; tu diagnóstico sigue aquí)</span></p><p class="fine-w" style="margin-top:-4px">Tu informe lo opera el modelo de inteligencia artificial más avanzado que tenemos, con los rieles del método: guía de Harvard, el mercado y las leyes del país donde buscas trabajo.</p><div id="pay-body"></div><p class="fine-w">Al pagar aceptas los <a href="' + ASSETS + '../terminos/" target="_blank" rel="noopener">términos</a>. Si tu informe no se entrega, te devolvemos el dinero.</p></div>';
-    h += '<p class="uno-a-uno">¿Además del informe quieres revisarlo conmigo? <a href="https://wa.me/' + (C.whatsapp || '50763454868') + '?text=' + encodeURIComponent('Hola Miguel, hice el diagnóstico de CV en el Quirófano y me interesa una sesión 1 a 1 contigo.') + '" target="_blank" rel="noopener">Pide tu sesión 1 a 1 por WhatsApp</a>.</p>';
     return h;
   }
 
@@ -727,15 +727,15 @@
       var bar = $('#cta-fija');
       if (!bar) {
         bar = document.createElement('a');
-        bar.id = 'cta-fija'; bar.className = 'cta-fija'; bar.href = '#pay'; bar.hidden = true;
+        bar.id = 'cta-fija'; bar.className = 'cta-fija'; bar.href = '#pay-ir'; bar.hidden = true;
         document.body.appendChild(bar);
       }
       bar.innerHTML = '<span>Quiero mi informe · ' + precioTxt(precio) + '</span> <span aria-hidden="true">→</span>';
       if (!bar.getAttribute('data-on')) {
         bar.setAttribute('data-on', '1');
         bar.addEventListener('click', function (e) {
-          var pay = $('#pay');
-          if (pay) { e.preventDefault(); try { pay.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); } catch (er) { location.hash = 'pay'; } }
+          var pay = $('#pay-ir') || $('#pay');
+          if (pay) { e.preventDefault(); try { pay.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); } catch (er) { location.hash = 'pay-ir'; } }
           if (bar._marcar) bar._marcar();
         });
       }
@@ -768,7 +768,7 @@
       });
       // La barra fija del celular cuenta igual que los botones (se conecta en montarBarraCompra).
       var barra = $('#cta-fija') || document.createElement('a');
-      if (!barra.id) { barra.id = 'cta-fija'; barra.className = 'cta-fija'; barra.href = '#pay'; barra.hidden = true; document.body.appendChild(barra); }
+      if (!barra.id) { barra.id = 'cta-fija'; barra.className = 'cta-fija'; barra.href = '#pay-ir'; barra.hidden = true; document.body.appendChild(barra); }
       barra._marcar = function () { marcar('quiere', 'InitiateCheckout'); marcar('precio', 'ViewContent'); };
       // Cuenta apenas el precio del bloque de pago aparece en pantalla (el bloque completo puede ser más alto que un celular).
       var precioEl = $('#pay .price') || $('#pay');
@@ -821,7 +821,7 @@
       var android = /Android/i.test(navigator.userAgent || '');
       return '<div class="app-aviso" id="app-aviso"><b>Estás dentro de ' + app + '.</b> Aquí la ventana de PayPal a veces no abre.' +
         (yappyOn ? ' Con Yappy sí puedes pagar aquí mismo.' : '') +
-        ' Para pagar con tarjeta o PayPal, abre esta página en ' + (android ? 'Chrome' : 'Safari') + ': toca los tres puntos (arriba) y elige «Abrir en el navegador». Tu diagnóstico te espera allá.' +
+        ' Si no te deja pagar, abre esta página en ' + (android ? 'Chrome' : 'Safari') + ': toca los tres puntos (arriba) y elige «Abrir en el navegador». Tu diagnóstico te espera allá.' +
         '<div class="app-acc">' + (android ? '<button class="btn gold" type="button" id="app-chrome">Abrir en Chrome</button>' : '') +
         '<button class="btn" type="button" id="app-copiar">Copiar enlace</button></div></div>';
     }
@@ -842,9 +842,10 @@
       });
     }
     // Por qué no terminó un pago con PayPal (una vez por revisión y motivo; sin datos de la persona).
-    function medirPayPal(ses, que) {
+    function medirPayPal(ses, que, fs) {
       if (DEMO) return;
       var b = { id: ses.id, key: ses.key, que: que };
+      if (fs) b.fs = fs;
       if (NAV) b.nav = NAV;
       api('/api/interes', { method: 'POST', body: b }).catch(function () { /* medir nunca rompe nada */ });
     }
@@ -867,26 +868,36 @@
           return;
         }
         var cargoInf = (diagActual && diagActual.cargo_objetivo_inferido) || '';
-        var h = (cargoInf ? '<div class="field"><label for="cargo">Tu informe se enfoca en este cargo</label><input id="cargo" maxlength="120" value="' + esc(cargoInf) + '"><span class="hint">Lo deduje de tu CV. Si apuntas a otro, cámbialo antes de pagar.</span></div>' : '') +
-          '<div class="field"><label for="mail">¿A qué correo te envío el informe?</label><input id="mail" type="email" inputmode="email" autocomplete="email" maxlength="200" placeholder="nombre.apellido@gmail.com"></div>';
+        // Bloque de pago sin vueltas (nov. 2026): correo, y enseguida los medios de pago, con la tarjeta primero.
+        // Tocar un medio solo abre su panel: el cobro sigue necesitando un segundo toque en el botón del medio.
+        var opcion = function (m, titulo, nota) {
+          return '<button class="pay-op" type="button" data-metodo="' + m + '" aria-pressed="false"><span class="pay-op-t">' + titulo + '</span><span class="pay-op-n">' + nota + '</span></button>';
+        };
+        var h = '<div class="field"><label for="mail">¿A qué correo te envío el informe?</label><input id="mail" type="email" inputmode="email" autocomplete="email" maxlength="200" placeholder="nombre.apellido@gmail.com"></div>';
+        if (cargoInf) h += '<p class="pay-cargo">Enfocado en: <b>' + esc(cargoInf) + '</b> <button class="pay-cambiar" type="button" id="cargo-cambiar">Cambiar</button></p>' +
+          '<div class="field" id="cargo-f" hidden><label for="cargo">Tu informe se enfoca en este cargo</label><input id="cargo" maxlength="120" value="' + esc(cargoInf) + '"><span class="hint">Lo deduje de tu CV. Si apuntas a otro, cámbialo antes de pagar.</span></div>';
+        // Cada opción abre su panel justo debajo (acordeón): el botón de pago queda a la vista sin bajar.
+        h += '<p class="pay-elige">Elige cómo pagar</p><div class="pay-ops" id="pay-ops">';
+        if (paypalOn) h += opcion('tarjeta', 'Tarjeta de débito o crédito', 'Pagas con tu tarjeta.') +
+          '<div class="paym" id="m-tarjeta" hidden><div class="pp-slot" id="cardslot"></div><div id="aviso-tarjeta"></div></div>';
+        if (yappyOn) h += opcion('yappy', 'Yappy', 'Apruebas el pago en tu app.') +
+          '<div class="paym" id="m-yappy" hidden><div class="field"><label for="tel">Tu número de Yappy</label><input id="tel" inputmode="numeric" autocomplete="tel-national" maxlength="9" placeholder="6123-4567"><span class="hint">Al tocar el botón azul te llega una solicitud a tu app. Solo se cobra si tú la apruebas (tienes 5 minutos).</span></div><div class="yappy-slot" id="yslot"></div></div>';
+        if (manualOn) h += opcion('yappy', 'Yappy', 'Envías el pago por Yappy.') +
+          '<div class="paym" id="m-manual" hidden><p class="pp-t">Pagas ' + money(precio) + ' por Yappy.</p><button class="btn gold" type="button" id="manual-btn">Quiero mi informe</button></div>';
+        if (paypalOn) h += opcion('paypal', 'PayPal', 'Con tu cuenta de PayPal.') +
+          '<div class="paym" id="m-paypal" hidden>' + avisoApp(yappyOn) + '<div class="pp-slot" id="ppslot"></div></div>';
+        h += '</div><p class="fine-w" id="pay-nota">Todavía no se cobra nada: al tocar una opción se abre su botón de pago.</p>';
+        h += '<div class="alert" id="e-pay" hidden></div><div id="pay-status" aria-live="polite"></div>';
         // Factura a nombre de una empresa (nov. 2026): opcional y solo para quien paga desde Panamá. Afuera no aparece.
-        if (enPanama) h += '<div class="fac"><label class="fac-check"><input type="checkbox" id="fac-on"> Necesito la factura a nombre de una empresa</label>' +
+        if (enPanama) h += '<details class="promo fac"><summary>¿Necesitas factura a nombre de una empresa?</summary><label class="fac-check"><input type="checkbox" id="fac-on"> Sí, a nombre de una empresa</label>' +
           '<div id="fac-datos" hidden><div class="field"><label for="fac-nombre">Razón social</label><input id="fac-nombre" maxlength="120" autocomplete="organization"></div>' +
           '<div class="fac-row"><div class="field"><label for="fac-ruc">RUC</label><input id="fac-ruc" maxlength="40" autocomplete="off"></div><div class="field"><label for="fac-dv">DV</label><input id="fac-dv" maxlength="4" inputmode="numeric" autocomplete="off"></div></div></div>' +
-          '<p class="fine-w">Tu factura electrónica te llegará a tu correo en un plazo máximo de 7 días. Si no marcas la casilla, sale a tu nombre.</p></div>';
-        // Paso intermedio (nov. 2026): los botones de pago no aparecen hasta que la persona decide seguir.
-        // Antes, con el correo y el número autocompletados, un toque sin querer al botón de Yappy enviaba la solicitud de cobro.
-        h += '<div class="pay-gate" id="pay-gate"><button class="btn gold" type="button" id="pay-seguir">Continuar al pago</button><p class="fine-w">Todavía no se cobra nada. En el siguiente paso eliges cómo pagar.</p></div>';
-        h += '<div class="pay-metodos" id="pay-metodos" hidden><div class="pay-resumen" id="pay-resumen"></div>';
-        if (yappyOn) h += '<div class="paym" id="m-yappy"><div class="field"><label for="tel">Tu número de Yappy</label><input id="tel" inputmode="numeric" autocomplete="tel-national" maxlength="9" placeholder="6123-4567"><span class="hint">Al tocar el botón azul te llega una solicitud a tu app. Solo se cobra si tú la apruebas (tienes 5 minutos).</span></div><div class="yappy-slot" id="yslot"></div></div>';
-        if (manualOn) h += '<div class="paym" id="m-manual"><p class="pp-t">Pagas ' + money(precio) + ' por Yappy.</p><button class="btn gold" type="button" id="manual-btn">Quiero mi informe</button></div>';
-        if ((yappyOn || manualOn) && paypalOn) h += '<div class="or" role="separator"><span>¿Prefieres tarjeta o PayPal?</span></div>';
-        if (paypalOn) h += '<div class="paym" id="m-paypal">' + '<p class="pp-t">Paga con tarjeta de crédito o débito, o con tu cuenta PayPal.</p><p class="fine-w" style="margin:-4px 0 10px">Para pagar con tarjeta no necesitas cuenta de PayPal: toca «Tarjeta de débito o crédito».</p>' + avisoApp(yappyOn) + '<div class="pp-slot" id="ppslot"></div></div>';
-        h += '</div>';
+          '<p class="fine-w">Tu factura electrónica te llegará a tu correo en un plazo máximo de 7 días. Si no marcas la casilla, sale a tu nombre.</p></details>';
         h += '<details class="promo"><summary>¿Tienes un código de regalo?</summary><div class="promo-row"><input id="promo" maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Código de regalo" placeholder="Escribe tu código"><button class="btn" type="button" id="promo-btn">Usar código</button></div></details>';
-        h += '<div class="alert" id="e-pay" hidden></div><div id="pay-status" aria-live="polite"></div>';
         box.innerHTML = h;
         conectarAvisoApp(ses);
+        var cc = $('#cargo-cambiar');
+        if (cc) cc.addEventListener('click', function () { $('#cargo-f').hidden = false; cc.closest('p').hidden = true; $('#cargo').focus(); });
 
         var tel = $('#tel');
         if (tel) tel.addEventListener('input', function () { var v = tel.value.replace(/\D/g, '').slice(0, 8); tel.value = v.length > 4 ? v.slice(0, 4) + '-' + v.slice(4) : v; });
@@ -928,7 +939,13 @@
             ? '<div class="wait-box"><span class="spinner"></span><b>Confirmando tu pago con PayPal</b><p>Un momento. Apenas PayPal lo confirme, empiezo a redactar tu informe.</p></div>'
             : '<div class="wait-box"><span class="spinner"></span><b>Confirma en tu app de Yappy</b><p>Te enviamos una solicitud de ' + money(precio) + ' al celular terminado en ' + esc(numero().slice(-2)) + '. Apenas la apruebes, empiezo a redactar tu informe.</p></div>';
         }
-        function fallo(msg) { $('#pay-status').innerHTML = ''; alerta('#e-pay', msg); }
+        // El aviso de fallo se muestra dentro del panel del medio elegido, donde la persona está mirando.
+        function fallo(msg) {
+          $('#pay-status').innerHTML = '';
+          var pan = metodoActual && $(PANEL[metodoActual]), al = $('#e-pay');
+          if (pan && al && al.parentNode !== pan) pan.appendChild(al);
+          alerta('#e-pay', msg);
+        }
         function pagado(gratis) {
           track('cv_pago_ok');
           if (gratis !== true && !DEMO && window.mjPixel) window.mjPixel('Purchase', { value: Number(precio) || 0, currency: 'USD', content_name: 'Informe · CV en el Quirófano' }, 'buy-' + ses.id);
@@ -950,27 +967,135 @@
             .catch(function (e) { pbtn.disabled = false; fallo(e.message); });
         });
 
-        var metodosListos = false;
-        function abrirMetodos(auto) {
+        // Medio elegido. Los botones oficiales se montan la primera vez que se abre cada panel.
+        var metodoActual = '';
+        var montado = {};
+        var ops = Array.prototype.slice.call(document.querySelectorAll('#pay-ops .pay-op'));
+        var PANEL = { tarjeta: '#m-tarjeta', yappy: manualOn ? '#m-manual' : '#m-yappy', paypal: '#m-paypal' };
+        // PayPal se descarga desde ya (sin mostrar nada) para que el botón aparezca al instante al elegir.
+        var sdkPayPal = null, tarjetaAparte = true;
+        if (paypalOn && !demoPago) {
+          sdkPayPal = loadScript('https://www.paypal.com/sdk/js?client-id=' + encodeURIComponent(c.paypal.client_id) + '&currency=USD&intent=capture&components=buttons,funding-eligibility&disable-funding=paylater,venmo');
+          sdkPayPal.then(function () {
+            // Si PayPal no ofrece el botón de tarjeta por separado para esta visita, la tarjeta sigue disponible
+            // dentro de PayPal: se deja una sola opción que lo dice claro.
+            var ok = false;
+            try { ok = window.paypal.Buttons({ fundingSource: window.paypal.FUNDING.CARD }).isEligible(); } catch (e) { ok = false; }
+            if (ok) return;
+            tarjetaAparte = false;
+            var t = document.querySelector('.pay-op[data-metodo="tarjeta"]'), pp = document.querySelector('.pay-op[data-metodo="paypal"]');
+            if (t) t.hidden = true;
+            if (pp) { pp.querySelector('.pay-op-t').textContent = 'Tarjeta o PayPal'; pp.querySelector('.pay-op-n').textContent = 'Con tarjeta no necesitas cuenta de PayPal.'; }
+            if (metodoActual === 'tarjeta') elegirMetodo('paypal', true);
+          }).catch(function () { /* el aviso sale al elegir el medio */ });
+        }
+        function elegirMetodo(m, auto) {
           if (!auto && !correoOk()) return;
           alerta('#e-pay', '');
-          $('#pay-gate').hidden = true;
-          $('#pay-metodos').hidden = false;
-          $('#pay-resumen').innerHTML = auto ? '' : '<p><b>Tu informe completo: ' + money(precio) + '</b>, pago único.' + (cargo() ? ' Enfocado en ' + esc(cargo()) + '.' : '') + ' Te llega a <b>' + esc(correo()) + '</b>. <button class="pay-cambiar" type="button" id="pay-cambiar">Cambiar</button></p>';
-          var cb = $('#pay-cambiar');
-          if (cb) cb.addEventListener('click', function () { $('#pay-metodos').hidden = true; $('#pay-gate').hidden = false; $('#mail').focus(); });
-          if (!auto) { track('cv_pago_continuar'); $('#pay-metodos').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-          if (metodosListos) return;
-          metodosListos = true;
-          montarMetodos();
+          metodoActual = m;
+          ops.forEach(function (b) { var on = b.getAttribute('data-metodo') === m; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+          var nota = $('#pay-nota'); if (nota) nota.hidden = true;
+          Object.keys(PANEL).forEach(function (k) { var el = $(PANEL[k]); if (el) el.hidden = k !== m; });
+          if (!auto) {
+            track('cv_pago_continuar', { metodo: m });
+            medirPayPal(ses, 'm_' + m);
+            var pan = $(PANEL[m]);
+            if (pan) setTimeout(function () { try { pan.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }); } catch (e) { /* nada */ } }, 60);
+          }
+          if (montado[m]) return;
+          montado[m] = true;
+          montarMetodo(m);
         }
-        $('#pay-seguir').addEventListener('click', function () { abrirMetodos(false); });
+        ops.forEach(function (b) { b.addEventListener('click', function () { elegirMetodo(b.getAttribute('data-metodo')); }); });
         // Quien ya pidió su código de pago manual vuelve directo a ver sus instrucciones.
-        if (manualOn && store.get('manual') && store.get('manual').id === ses.id) abrirMetodos(true);
+        if (manualOn && store.get('manual') && store.get('manual').id === ses.id) elegirMetodo('yappy', true);
 
-        function montarMetodos() {
-          // Pago manual: Yappy directo a Miguel, que lo confirma desde su panel.
-          if (manualOn) {
+        // Pago simulado (modo demostración o servicio en pruebas)
+        var botonesDemo = [];
+        function simular(btn, metodo) {
+          botonesDemo.push(btn);
+          btn.addEventListener('click', function () {
+            if (!correoOk()) return;
+            if (metodo === 'yappy' && !numeroOk()) return;
+            alerta('#e-pay', ''); botonesDemo.forEach(function (x) { x.disabled = true; }); track('cv_pago_click', { metodo: metodo });
+            var libre = function () { botonesDemo.forEach(function (x) { x.disabled = false; }); };
+            var orden;
+            api(metodo === 'yappy' ? '/api/pago/crear' : '/api/paypal/crear', datosPago(metodo === 'yappy' ? { telefono: numero() } : {}))
+              .then(function (r) {
+                orden = r;
+                esperando(metodo === 'yappy' ? 'yappy' : 'paypal');
+                var sim = metodo === 'yappy' ? window.CVQ_simYappy : window.CVQ_simPayPal;
+                return sim ? sim(metodo === 'yappy' ? numero() : correo(), precio) : true;
+              })
+              .then(function (aprobado) {
+                if (!aprobado) { libre(); fallo(metodo === 'yappy' ? 'El pago no se aprobó en la app. Puedes intentarlo de nuevo.' : 'Cancelaste el pago. Puedes intentarlo de nuevo.'); return; }
+                if (metodo !== 'yappy') return api('/api/paypal/capturar', datosPago({ paypal_id: orden.paypal_id })).then(pagado);
+                return api('/api/pago/demo', { method: 'POST', body: { id: ses.id, key: ses.key } }).then(pagado);
+              })
+              .catch(function (e) { libre(); fallo(e.message); });
+          });
+        }
+        function nuevoBoton(clase, texto, slot) { var b = d.createElement('button'); b.className = clase; b.type = 'button'; b.textContent = texto; $(slot).appendChild(b); return b; }
+        function notaDemo() {
+          if ($('#demo-nota')) return;
+          $('#pay-status').insertAdjacentHTML('beforebegin', '<p class="fine-w" id="demo-nota">Pago simulado. En la web real aquí aparecen los botones oficiales de pago, y el cobro es de verdad.</p>');
+        }
+
+        // Botón oficial de PayPal para un solo medio: tarjeta (formulario en la misma página) o cuenta de PayPal.
+        function botonPayPal(m) {
+          var slot = m === 'tarjeta' ? '#cardslot' : '#ppslot';
+          var fs = m === 'tarjeta' ? 'card' : 'paypal';
+          sdkPayPal.then(function () {
+            var ultimoError = '';
+            var conf = {
+              style: m === 'tarjeta' ? { layout: 'vertical', shape: 'pill', height: 48 } : { layout: 'vertical', color: 'gold', shape: 'pill', label: 'pay', height: 48 },
+              onClick: function (data, actions) {
+                if (!correoOk()) return actions.reject();
+                alerta('#e-pay', ''); ultimoError = '';
+                track('cv_pago_click', { metodo: m });
+                return actions.resolve();
+              },
+              createOrder: function () {
+                return api('/api/paypal/crear', datosPago({})).then(function (r) { return r.paypal_id; })
+                  .catch(function (e) { ultimoError = e.message; throw e; });
+              },
+              onApprove: function (data, actions) {
+                esperando('paypal');
+                return api('/api/paypal/capturar', datosPago({ paypal_id: data.orderID })).then(function (r) {
+                  if (r.pendiente) { enRevision(); return; }
+                  pagado();
+                }).catch(function (e) {
+                  if (e.code === 'paypal_declinado') { fallo(e.message); return actions.restart(); }
+                  fallo(e.message);
+                });
+              },
+              onCancel: function () {
+                medirPayPal(ses, 'pp_cancelo', fs);
+                if (m === 'tarjeta') { fallo('No se completó el pago con tarjeta. Puedes intentarlo de nuevo' + (yappyOn ? ' o pagar con Yappy.' : '.')); ayudaApp(); return; }
+                fallo(NAV ? 'La ventana de PayPal se cerró sin completar el pago. Dentro de esta app suele pasar: paga con tarjeta aquí mismo o abre la página en tu navegador (instrucciones arriba).' : 'Cancelaste el pago en PayPal. Puedes intentarlo de nuevo cuando quieras.');
+              },
+              onError: function () {
+                medirPayPal(ses, 'pp_error', fs);
+                fallo(ultimoError || ((m === 'tarjeta' ? 'No pudimos procesar el pago con tu tarjeta. Revisa los datos o prueba con otra' : 'PayPal no pudo procesar el pago. Intenta de nuevo') + (yappyOn ? ' o paga con Yappy.' : '.')));
+                if (m === 'tarjeta') ayudaApp();
+              }
+            };
+            // Con el botón de tarjeta aparte, cada panel muestra un solo medio. Si no, PayPal trae los dos juntos.
+            if (tarjetaAparte) conf.fundingSource = window.paypal.FUNDING[m === 'tarjeta' ? 'CARD' : 'PAYPAL'];
+            window.paypal.Buttons(conf).render(slot);
+          }).catch(function () {
+            $(slot).innerHTML = '<p class="fine-w">No pudimos cargar el pago con ' + (m === 'tarjeta' ? 'tarjeta' : 'PayPal') + '. Revisa tu conexión' + (yappyOn ? ' o paga con Yappy.' : ' y recarga la página.') + '</p>';
+          });
+        }
+        // Dentro de Instagram o Facebook, si la tarjeta no pasó, se muestra cómo abrir la página en el navegador.
+        function ayudaApp() {
+          var a = $('#app-aviso'), dest = $('#aviso-tarjeta');
+          if (NAV && a && dest && a.parentNode !== dest) dest.appendChild(a);
+        }
+
+        function montarMetodo(m) {
+          if (m === 'yappy' && manualOn) {
+            // Pago manual: Yappy directo a Miguel, que lo confirma desde su panel.
             var wa = C.whatsapp || '50763454868';
             var verCodigo = function (codigo) {
               var yappy = c.manual.yappy;
@@ -994,51 +1119,23 @@
                 verCodigo(r.codigo);
               }).catch(function (e) { btn.disabled = false; fallo(e.message); });
             });
-            // Sin return: si PayPal está activo, su botón se monta abajo (antes quedaba el título sin botón).
-          }
-
-          // Pago simulado (modo demostración o servicio en pruebas)
-          if (demoPago) {
-            var botones = [];
-            var simular = function (btn, metodo) {
-              botones.push(btn);
-              btn.addEventListener('click', function () {
-                if (!correoOk()) return;
-                if (metodo === 'yappy' && !numeroOk()) return;
-                alerta('#e-pay', ''); botones.forEach(function (x) { x.disabled = true; }); track('cv_pago_click', { metodo: metodo });
-                var libre = function () { botones.forEach(function (x) { x.disabled = false; }); };
-                var orden;
-                api(metodo === 'paypal' ? '/api/paypal/crear' : '/api/pago/crear', datosPago(metodo === 'yappy' ? { telefono: numero() } : {}))
-                  .then(function (r) {
-                    orden = r;
-                    esperando(metodo);
-                    var sim = metodo === 'paypal' ? window.CVQ_simPayPal : window.CVQ_simYappy;
-                    return sim ? sim(metodo === 'paypal' ? correo() : numero(), precio) : true;
-                  })
-                  .then(function (aprobado) {
-                    if (!aprobado) { libre(); fallo(metodo === 'paypal' ? 'Cancelaste el pago en PayPal. Puedes intentarlo de nuevo.' : 'El pago no se aprobó en la app. Puedes intentarlo de nuevo.'); return; }
-                    if (metodo === 'paypal') return api('/api/paypal/capturar', datosPago({ paypal_id: orden.paypal_id })).then(pagado);
-                    return api('/api/pago/demo', { method: 'POST', body: { id: ses.id, key: ses.key } }).then(pagado);
-                  })
-                  .catch(function (e) { libre(); fallo(e.message); });
-              });
-            };
-            var nuevoBoton = function (clase, texto, slot) { var b = d.createElement('button'); b.className = clase; b.type = 'button'; b.textContent = texto; $(slot).appendChild(b); return b; };
-            if (yappyOn) simular(nuevoBoton('ybtn', 'Pagar ' + money(precio) + ' con Yappy', '#yslot'), 'yappy');
-            if (paypalOn) simular(nuevoBoton('ppbtn', 'Pagar ' + money(precio) + ' con PayPal', '#ppslot'), 'paypal');
-            $('#pay-status').insertAdjacentHTML('beforebegin', '<p class="fine-w">Pago simulado. En la web real aquí aparecen los botones oficiales de Yappy y PayPal, y el cobro es de verdad.</p>');
             return;
           }
-
-          // Yappy
-          if (yappyOn) {
+          if (demoPago) {
+            if (m === 'yappy') simular(nuevoBoton('ybtn', 'Pagar ' + money(precio) + ' con Yappy', '#yslot'), 'yappy');
+            else if (m === 'tarjeta') simular(nuevoBoton('ppbtn', 'Pagar ' + money(precio) + ' con tarjeta', '#cardslot'), 'tarjeta');
+            else simular(nuevoBoton('ppbtn', 'Pagar ' + money(precio) + ' con PayPal', '#ppslot'), 'paypal');
+            notaDemo();
+            return;
+          }
+          if (m === 'yappy') {
             loadScript(c.yappy.cdn, true).then(function () {
               var btn = d.createElement('btn-yappy');
               btn.setAttribute('theme', 'blue');
               btn.setAttribute('rounded', 'true');
               $('#yslot').appendChild(btn);
               btn.addEventListener('isYappyOnline', function (e) {
-                if (e && e.detail === false) alerta('#e-pay', 'Yappy no está disponible en este momento. Intenta en unos minutos' + (paypalOn ? ' o paga con PayPal.' : ' o escríbeme por WhatsApp.'));
+                if (e && e.detail === false) alerta('#e-pay', 'Yappy no está disponible en este momento. Intenta en unos minutos' + (paypalOn ? ' o paga con tarjeta.' : ' o escríbeme por WhatsApp.'));
               });
               btn.addEventListener('eventClick', function () {
                 if (!correoOk() || !numeroOk()) return;
@@ -1057,48 +1154,10 @@
             }).catch(function () {
               alerta('#e-pay', 'No pudimos cargar el botón de Yappy. Revisa tu conexión y recarga la página.');
             });
+            return;
           }
-
-          // PayPal: el navegador solo aprueba; el servicio captura y verifica el cobro.
-          if (paypalOn) {
-            var sdk = 'https://www.paypal.com/sdk/js?client-id=' + encodeURIComponent(c.paypal.client_id) + '&currency=USD&intent=capture&components=buttons&disable-funding=paylater,venmo';
-            loadScript(sdk).then(function () {
-              var ultimoError = '';
-              window.paypal.Buttons({
-                style: { layout: 'vertical', color: 'gold', shape: 'pill', label: 'pay', height: 48 },
-                onClick: function (data, actions) {
-                  if (!correoOk()) return actions.reject();
-                  alerta('#e-pay', ''); ultimoError = '';
-                  track('cv_pago_click', { metodo: 'paypal' });
-                  return actions.resolve();
-                },
-                createOrder: function () {
-                  return api('/api/paypal/crear', datosPago({})).then(function (r) { return r.paypal_id; })
-                    .catch(function (e) { ultimoError = e.message; throw e; });
-                },
-                onApprove: function (data, actions) {
-                  esperando('paypal');
-                  return api('/api/paypal/capturar', datosPago({ paypal_id: data.orderID })).then(function (r) {
-                    if (r.pendiente) { enRevision(); return; }
-                    pagado();
-                  }).catch(function (e) {
-                    if (e.code === 'paypal_declinado') { fallo(e.message); return actions.restart(); }
-                    fallo(e.message);
-                  });
-                },
-                onCancel: function () {
-                  medirPayPal(ses, 'pp_cancelo');
-                  fallo(NAV ? 'La ventana de PayPal se cerró sin completar el pago. Dentro de esta app suele pasar: abre la página en tu navegador (instrucciones arriba) y paga desde ahí.' : 'Cancelaste el pago en PayPal. Puedes intentarlo de nuevo cuando quieras.');
-                },
-                onError: function () {
-                  medirPayPal(ses, 'pp_error');
-                  fallo(ultimoError || ('PayPal no pudo procesar el pago. Intenta de nuevo' + (yappyOn ? ' o paga con Yappy.' : '.')));
-                }
-              }).render('#ppslot');
-            }).catch(function () {
-              $('#ppslot').innerHTML = '<p class="fine-w">No pudimos cargar PayPal. Revisa tu conexión' + (yappyOn ? ' o paga con Yappy.' : ' y recarga la página.') + '</p>';
-            });
-          }
+          // PayPal (tarjeta o cuenta): el navegador solo aprueba; el servicio captura y verifica el cobro.
+          botonPayPal(m);
         }
       });
     }

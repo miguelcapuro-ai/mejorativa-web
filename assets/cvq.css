@@ -563,3 +563,25 @@ body:has(#p-diag[hidden]) .cta-fija{display:none!important}
 
 /* Factura a nombre de empresa (solo Panamá) */
 .fac{margin:4px 0 14px}.fac-check{display:flex;gap:10px;align-items:center;font-weight:600;cursor:pointer;padding:6px 0}.fac-check input{width:20px;height:20px;accent-color:#D2AE66}.fac-row{display:grid;grid-template-columns:1fr 96px;gap:12px;align-items:end}#fac-datos{margin-top:8px}.fac .fine-w{margin-top:8px}
+
+/* Pago sin vueltas (nov. 2026): medios de pago a la vista, tarjeta primero */
+.cta-valor{margin-top:12px;font-size:.98rem;line-height:1.45;color:var(--ink);font-weight:600}
+.pay-cargo{font-size:.92rem;color:#C3CCDA;margin:-4px 0 0}
+.pay-cargo b{color:#fff}
+.pay-elige{color:#fff!important;font-weight:700;font-size:1.05rem;margin-top:6px}
+.pay-ops{display:grid;gap:10px}
+.pay-op{font:inherit;display:grid;gap:2px;text-align:left;width:100%;min-height:60px;padding:13px 18px;border-radius:16px;border:1.5px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06);color:#fff;cursor:pointer;transition:border-color .2s,background .2s}
+.pay-ops:not(:has(.on)) .pay-op:first-child{border-color:var(--gold-bright);background:rgba(210,174,102,.14)}
+.pay-op:hover,.pay-op:focus-visible{border-color:#fff;outline:none}
+.pay-op.on{border-color:var(--gold-bright);background:rgba(210,174,102,.22);box-shadow:0 0 0 2px var(--gold-bright) inset}
+.pay-op[hidden]{display:none}
+.pay-op-t{font-weight:700;font-size:1.05rem}
+.pay-op-n{font-size:.86rem;color:#C3CCDA}
+.paym[hidden]{display:none}
+.pay .pp-slot{background:#fff;border-radius:16px;padding:12px;min-height:72px}
+.pay .pp-slot:empty{background:transparent;padding:0;min-height:0}
+.pay details.fac{margin:6px 0 0}
+.pay details.fac .fac-check{color:#fff;margin-top:8px}
+.pay .promo summary{color:#C3CCDA}
+.pay-ops .paym{margin:2px 0 8px}
+#pay-ir{scroll-margin-top:92px}
