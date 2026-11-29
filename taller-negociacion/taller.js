@@ -66,7 +66,7 @@
   $('tn-f1').addEventListener('submit', function (ev) {
     ev.preventDefault();
     var correo = $('tn-correo').value.trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(correo)) { error('tn-e1', 'Revisa tu correo: ahí te guardo el bono.'); $('tn-correo').focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(correo)) { error('tn-e1', 'Revisa tu correo: ahí te envío los detalles del taller.'); $('tn-correo').focus(); return; }
     var waN = $('tn-wa').value.replace(/\D/g, '');
     if (waN.length < 8 || waN.length > 15) { error('tn-e1', 'Escribe tu WhatsApp con todos sus números: por ahí te aviso del taller.'); $('tn-wa').focus(); return; }
     // La verificación anti-robots corre sola en segundo plano: si aún no termina, el registro sale apenas termine.

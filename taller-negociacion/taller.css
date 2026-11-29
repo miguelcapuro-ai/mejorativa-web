@@ -1,8 +1,8 @@
+@font-face{font-family:'Nunito Sans';src:url(../assets/fonts/nunito-sans-latin-wght-normal.woff2) format('woff2');font-weight:200 1000;font-style:normal;font-display:swap}
+@font-face{font-family:'Nunito Sans';src:url(../assets/fonts/nunito-sans-latin-wght-italic.woff2) format('woff2');font-weight:200 1000;font-style:italic;font-display:swap}
 /* Página temporal del Taller de Negociación Inteligente (19 dic 2026).
    Estilos propios con prefijo tn-: no usa ni modifica site.css. Solo toma la tipografía y el logo del sitio. */
-@font-face{font-family:'Archivo';src:url(../assets/fonts/archivo-latin-wdth-normal.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-style:normal;font-display:swap}
-@font-face{font-family:'Archivo';src:url(../assets/fonts/archivo-latin-wdth-italic.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-style:italic;font-display:swap}
-:root{color-scheme:light;--ink:#0B1F3A;--navy:#13305A;--text:#26303F;--muted:#5D6677;--line:#E6E8EC;--sky:#EAF3FB;--sky-2:#CFE3F5;--brick:#A8452E;--ok:#1E7A4D;--f:"Archivo","Helvetica Neue",Arial,sans-serif}
+:root{color-scheme:light;--ink:#13305A;--navy:#2D5F90;--text:#26303F;--muted:#5D6677;--line:#E6E8EC;--sky:#F3F8FC;--sky-2:#CFE3F5;--brick:#B4432C;--ok:#1E7A4D;--f:"Nunito Sans","Helvetica Neue",Arial,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 .tn-pay{scroll-margin-top:16px}
@@ -16,7 +16,7 @@ p,h1,h2,ol,ul,figure,blockquote{margin:0;padding:0}
 .tn-top{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1120px;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 16px) 20px 0}
 .tn-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .tn-brand b{font-stretch:110%;font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
-.tn-brand img{width:30px;height:30px}
+.tn-brand img{height:32px;width:auto}
 .tn-chip{background:var(--brick);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:7px 12px;border-radius:999px;white-space:nowrap}
 
 .tn-main{max-width:1120px;margin:0 auto;padding:22px 20px 40px;display:grid;gap:28px}
@@ -46,7 +46,8 @@ h1 span{display:block;margin-top:.32em;font-stretch:100%;font-weight:300;font-st
 .tn-who b{display:block;color:var(--ink)}
 
 .tn-card{border:1.5px solid var(--ink);border-radius:22px;padding:22px 20px;background:#fff;box-shadow:8px 8px 0 var(--sky-2)}
-.tn-bono{display:inline-block;background:#FBF4F1;color:var(--brick);font-weight:700;font-size:.86rem;padding:6px 12px;border-radius:999px}
+.tn-why{margin-top:12px;padding:10px 12px;background:#FBF4F1;border-left:4px solid var(--brick);border-radius:0 10px 10px 0;font-size:.92rem;line-height:1.45;color:var(--ink)}
+.tn-why b{color:var(--brick)}
 .tn-price{margin-top:10px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;color:var(--ink)}
 .tn-price s{font-size:1.35rem;color:var(--muted);text-decoration-thickness:2px;text-decoration-color:var(--brick)}
 .tn-price strong{font-stretch:68%;font-weight:800;font-size:4.2rem;line-height:.9;font-variant-numeric:lining-nums}
@@ -105,3 +106,6 @@ h1 span{display:block;margin-top:.32em;font-stretch:100%;font-weight:300;font-st
   h1{font-size:clamp(3.4rem,6.2vw,5.4rem)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tn-spin{animation:none}.tn-btn{transition:none}}
+
+/* Marca v3: Nunito Sans sin letra condensada */
+.tn-main h1,.tn-price strong{font-weight:900;letter-spacing:-.02em}

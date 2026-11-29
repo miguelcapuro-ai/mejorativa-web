@@ -1,0 +1,35 @@
+# Avisa a Bing, Yandex y los demás buscadores de IndexNow (gratis) cuando cambian páginas de mejorativa.com.
+# Google no usa IndexNow: para Google basta el sitemap en Search Console.
+# La llave pública es el archivo 6f1d2c8a9b3e4f70a5c2d18e9b47f3a1.txt en la raíz del sitio.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths: ['**/*.html', 'sitemap.xml', 'llms.txt', 'propuestas/*.pdf']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Esperar a que GitHub Pages publique
+        run: sleep 120
+      - name: Mandar las URLs del sitemap
+        env:
+          LLAVE: 6f1d2c8a9b3e4f70a5c2d18e9b47f3a1
+        run: |
+          set -euo pipefail
+          curl -fsS "https://mejorativa.com/$LLAVE.txt" | grep -qx "$LLAVE"
+          urls=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<\/\?loc>//g' | jq -R . | jq -sc .)
+          body=$(jq -nc --arg k "$LLAVE" --argjson u "$urls" \
+            '{host:"mejorativa.com", key:$k, keyLocation:("https://mejorativa.com/"+$k+".txt"), urlList:$u}')
+          code=$(curl -sS -o /dev/null -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+            -H 'content-type: application/json; charset=utf-8' --data "$body")
+          echo "IndexNow respondió $code"
+          [ "$code" = 200 ] || [ "$code" = 202 ]
