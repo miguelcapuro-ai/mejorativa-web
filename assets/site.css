@@ -913,3 +913,21 @@ button.link{background:none;border:0;padding:0;font:inherit;color:var(--ink);cur
 .cv-band .price-note{font-size:.92rem;color:#DCE6F2}
 .comm-band{border-top:1px solid var(--line)}
 @media (min-width:1001px){.services>.svc:nth-last-child(-n+2):not(.photo-card):not(.hero-card){grid-column:span 3}}
+
+/* ===== Escala de títulos para Nunito Sans Black (nov 2026) =====
+   Los tamaños anteriores se calcularon para la letra condensada (68%). Con Nunito Black,
+   mucho más ancha, los títulos ocupaban toda la primera pantalla. Se reducen en escritorio;
+   en móvil se mantienen legibles. */
+.hero h1{font-size:clamp(2.5rem,6vw,5.2rem)}
+.phero h1{font-size:clamp(2.4rem,5.2vw,4.5rem)}
+.phero h1.long{font-size:clamp(2.1rem,4.2vw,3.7rem)}
+.guide h1{font-size:clamp(2rem,3.8vw,3.3rem)}
+.legal h1{font-size:clamp(2.1rem,4.4vw,3.5rem)}
+.nf h1,.nf-screw h1{font-size:clamp(2.4rem,6vw,4.6rem)}
+.display,h2.display{font-size:clamp(2rem,3.9vw,3.4rem)}
+.close h2,.about h2{font-size:clamp(2.1rem,4.2vw,3.6rem)}
+.quote-band blockquote{font-size:clamp(2rem,4.4vw,4rem)}
+.fp h3{font-size:clamp(2.2rem,4.6vw,4.2rem)}
+.q.main blockquote{font-size:clamp(1.6rem,2.8vw,2.4rem)}
+.svc.hero-card h3{font-size:clamp(1.8rem,3vw,2.5rem)}
+@media (max-width:640px){.display,h2.display{font-size:clamp(1.9rem,8.4vw,2.4rem)}}
