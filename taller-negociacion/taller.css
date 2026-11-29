@@ -103,7 +103,7 @@ h1 span{display:block;margin-top:.32em;font-stretch:100%;font-weight:300;font-st
   .tn-top{padding-top:26px}
   .tn-main{grid-template-columns:minmax(0,1.15fr) minmax(360px,.85fr);gap:56px;align-items:start;padding-top:34px;padding-bottom:64px}
   .tn-pay{position:sticky;top:24px}
-  h1{font-size:clamp(3.4rem,6.2vw,5.4rem)}
+  h1{font-size:clamp(2.8rem,4.6vw,4rem)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tn-spin{animation:none}.tn-btn{transition:none}}
 

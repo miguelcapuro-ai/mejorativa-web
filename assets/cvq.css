@@ -62,7 +62,7 @@
 /* ---------- Flujo de revisión ---------- */
 .cvq-app{padding-top:calc(env(safe-area-inset-top,0px) + 108px);padding-bottom:clamp(64px,8vw,110px)}
 .cvq-app .wrap{max-width:860px}
-.cvq-app h1.display{font-size:clamp(2.8rem,8vw,5.6rem)}
+.cvq-app h1.display{font-size:clamp(2.4rem,5vw,4.2rem)}
 .cvq-app .intro{margin-top:18px;color:var(--muted);font-size:1.1rem;max-width:52ch}
 .stepper{margin-top:30px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;list-style:none;padding:0}
 .stepper li{display:flex;flex-direction:column;gap:8px;font-size:.82rem;font-weight:600;color:var(--muted)}
