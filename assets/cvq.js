@@ -610,6 +610,8 @@
       return store.get('r') || undefined;
     }
     recordatorioToken();
+    // Cuenta (sin datos de la persona) cuántos abren la página desde el enlace de un recordatorio.
+    if (/[?&]r=[A-Za-z0-9_-]{20,64}/.test(location.search)) paso('llego_correo');
 
     // Turnstile (opcional)
     function prepararTurnstile() {
