@@ -530,7 +530,10 @@
       el.classList.remove('pt-falta'); void el.offsetWidth; el.classList.add('pt-falta');
       setTimeout(function () { el.classList.remove('pt-falta'); }, 2600);
     }
-    [['#pt-luego', 'abrio_luego'], ['#pt-li', 'abrio_linkedin'], ['#pt-pegar', 'abrio_pegar']].forEach(function (x) {
+    // Las tres salidas para quien no tiene el archivo van plegadas en una sola línea (nov. 2026).
+    // Se abren solas cuando hacen falta: si el archivo falló o si la persona intentó seguir sin CV.
+    function abrirMas() { var m = $('#pt-mas'); if (m && !m.open) m.open = true; }
+    [['#pt-mas', 'abrio_mas'], ['#pt-luego', 'abrio_luego'], ['#pt-li', 'abrio_linkedin'], ['#pt-pegar', 'abrio_pegar']].forEach(function (x) {
       var d = $(x[0]); if (d) d.addEventListener('toggle', function () { if (d.open) paso(x[1]); });
     });
 
@@ -569,6 +572,7 @@
         drop.classList.remove('has');
         drop.innerHTML = drop.getAttribute('data-vacio');
         paso('archivo_error', (e && e.motivo) || 'lectura');
+        abrirMas();
         alerta('#e-cv1', e.message);
         senalar(drop);
       });
@@ -589,6 +593,7 @@
       if (t.length >= 200) {
         cv = { tipo: 'texto', texto: t, meta: { paginas: null, caracteres: t.length, nombre_archivo: 'Texto pegado' } };
         paso('cv_listo');
+        paso('cv_texto');
         if (est) { est.textContent = 'Listo: ' + t.length + ' caracteres. Ahora el paso 2: marca la casilla y toca «Ver mi diagnóstico gratis».'; alerta('#e-cv1', ''); est.className = 'pt-pegar-est ok'; }
         var op = $('#operar'); if (op) op.classList.add('listo');
         if (!pegado.dataset.avisado) { pegado.dataset.avisado = '1'; try { if (localStorage.getItem('mj_consent_meta') === 'si' && window.fbq) window.fbq('trackCustom', 'SubioCV', { content_name: 'CV en el Quirófano', modo: 'texto' }); } catch (e3) { /* nada */ } }
@@ -632,7 +637,7 @@
     $('#operar').addEventListener('click', function () {
       var x = datos();
       paso('toco_ver');
-      if (!cv) { paso('bloqueo', 'sin_cv'); alerta('#e-cv', ''); alerta('#e-cv1', 'Te falta el paso 1: sube tu CV, pega su texto o elige «Lo hago después» y te mando el enlace al correo.'); senalar(drop); return; }
+      if (!cv) { paso('bloqueo', 'sin_cv'); abrirMas(); alerta('#e-cv', ''); alerta('#e-cv1', 'Te falta el paso 1: sube tu CV, pega su texto o elige «Lo hago después» y te mando el enlace al correo.'); senalar(drop); return; }
       if (!$('#c-ok').checked) { paso('bloqueo', 'sin_autorizacion'); alerta('#e-cv', 'Te falta un toque: marca la casilla de autorización y vuelve a tocar «Ver mi diagnóstico gratis».'); senalar($('#c-ok').closest('.check')); return; }
       var li = x.li_url.trim();
       if (li && !/linkedin\.com\/in\/[^\s]+/i.test(li)) { alerta('#e-cv', 'El enlace de LinkedIn debe verse como linkedin.com/in/tu-nombre.'); return; }
