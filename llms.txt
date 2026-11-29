@@ -11,6 +11,12 @@
 - [CV en el Quirófano](https://mejorativa.com/cv-en-el-quirofano/): revisión de hoja de vida en línea con inteligencia artificial y el método CV en el Quirófano de Miguel Capuro, para el mercado laboral de Panamá, México, Colombia, Costa Rica y España. Diagnóstico gratis en menos de un minuto; informe completo de $9.99, pagado con tarjeta de crédito o débito (vía PayPal, sin necesidad de cuenta) o PayPal, con cada sección operada, logros reescritos con la fórmula V·Q·L·P, zona roja, revisión ATS, LinkedIn, preguntas de entrevista y receta de 48 horas.
 - [Inteligencia artificial para empresas](https://mejorativa.com/inteligencia-artificial/): capacitación y consultoría para que las empresas en Panamá gobiernen la inteligencia artificial con capacidades propias. Diagnóstico de madurez en IA, metodología de captura de beneficios, gobernanza y uso responsable, y laboratorios de ideación y adopción con casos reales del equipo. Se trabaja en la sede del cliente. Mejorativa no desarrolla soluciones ni pruebas de concepto; para eso refiere a expertos técnicos aliados.
 
+- [Talleres abiertos](https://mejorativa.com/talleres/): calendario de talleres presenciales abiertos en Ciudad de Panamá y lista de espera para las próximas fechas.
+- [Diagnóstico de IA para empresas](https://mejorativa.com/diagnostico-ia/): gratis, 10 preguntas en 3 minutos; da un puntaje de 0 a 100, un nivel (Inicial, En exploración, En orden o Gobernada) y dos prioridades con pasos para la semana. Basado en marcos públicos como NIST AI RMF e ISO/IEC 42001.
+- [Recursos](https://mejorativa.com/recursos/): guías gratis, el diagnóstico de IA y las propuestas en PDF de Negociar sin Romper y Presentar sin Aburrir.
+- [Comunidad Mejorativa](https://mejorativa.com/comunidad/): una frase y un ejercicio por semana, y aviso de talleres antes de publicarlos.
+- [Para ti](https://mejorativa.com/para-ti/): Doctor de CV, talleres abiertos, coaching, guías y tienda.
+
 ## Sobre Miguel Capuro
 - [Miguel Capuro](https://mejorativa.com/miguel-capuro/): instructor, coach y facilitador en Panamá. Ingeniero industrial y de sistemas, MBA en Gerencia Estratégica, Black Belt Lean Six Sigma, Auditor Interno ISO 9001, finalista mundial de los Customer Excellence Awards 2022 y ex Subsecretario Ejecutivo de Digitalización y Simplificación de Procesos de Panamá.
 

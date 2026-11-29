@@ -1,5 +1,5 @@
 /* CV en el Quirófano: monitor clínico, flujo de revisión e informe.
-   Usa los tokens de site.css (navy, dorado, Archivo condensada). */
+   Usa los tokens de site.css (marca v3: navy, azules, ladrillo, Nunito Sans). */
 
 /* ---------- Monitor (tarjeta de signos vitales) ---------- */
 .monitor{position:relative;border-radius:24px;background:var(--ink);color:#fff;padding:clamp(22px,3vw,32px);overflow:hidden;box-shadow:0 40px 80px -48px rgba(11,31,58,.7)}
