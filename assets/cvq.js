@@ -952,7 +952,7 @@
           '<div class="paym" id="m-yappy" hidden><div class="field"><label for="tel">Tu número de Yappy</label><input id="tel" inputmode="numeric" autocomplete="tel-national" maxlength="9" placeholder="6123-4567"><span class="hint">Al tocar el botón azul te llega una solicitud a tu app. Solo se cobra si tú la apruebas (tienes 5 minutos).</span></div><div class="yappy-slot" id="yslot"></div></div>';
         if (manualOn) h += opcion('yappy', 'Yappy', 'Envías el pago por Yappy.') +
           '<div class="paym" id="m-manual" hidden><p class="pp-t">Pagas ' + money(precio) + ' por Yappy.</p><button class="btn gold" type="button" id="manual-btn">Quiero mi informe</button></div>';
-        if (paypalOn) h += opcion('tarjeta', 'Tarjeta de débito o crédito', 'Pagas con tu tarjeta.') +
+        if (paypalOn) h += opcion('tarjeta', 'Tarjeta de débito o crédito', 'El formulario se abre aquí mismo.') +
           '<div class="paym" id="m-tarjeta" hidden><div class="pp-slot" id="cardslot"></div><div id="aviso-tarjeta"></div></div>';
         if (paypalOn) h += opcion('paypal', 'PayPal', 'Con tu cuenta de PayPal.') +
           '<div class="paym" id="m-paypal" hidden>' + avisoApp(yappyOn) + '<div class="pp-slot" id="ppslot"></div></div>';
@@ -1117,17 +1117,24 @@
           var fs = m === 'tarjeta' ? 'card' : 'paypal';
           sdkPayPal.then(function () {
             var ultimoError = '';
+            // Una sola orden por intento (dic. 2026): tocar el botón varias veces mientras carga el formulario creaba
+            // varias órdenes. Se reusa la misma hasta que se cancela, falla o se paga.
+            var ordenEnCurso = null;
+            var limpiarOrden = function () { ordenEnCurso = null; };
             var conf = {
               style: m === 'tarjeta' ? { layout: 'vertical', shape: 'pill', height: 48 } : { layout: 'vertical', color: 'gold', shape: 'pill', label: 'pay', height: 48 },
               onClick: function (data, actions) {
                 if (!correoOk()) return actions.reject();
                 alerta('#e-pay', ''); ultimoError = '';
                 track('cv_pago_click', { metodo: m });
+                if (m === 'tarjeta') cargandoTarjeta();
                 return actions.resolve();
               },
               createOrder: function () {
-                return api('/api/paypal/crear', datosPago({})).then(function (r) { return r.paypal_id; })
-                  .catch(function (e) { ultimoError = e.message; throw e; });
+                if (ordenEnCurso) return ordenEnCurso;
+                ordenEnCurso = api('/api/paypal/crear', datosPago({})).then(function (r) { return r.paypal_id; })
+                  .catch(function (e) { ultimoError = e.message; limpiarOrden(); throw e; });
+                return ordenEnCurso;
               },
               onApprove: function (data, actions) {
                 esperando('paypal');
@@ -1140,11 +1147,13 @@
                 });
               },
               onCancel: function () {
+                limpiarOrden();
                 medirPayPal(ses, 'pp_cancelo', fs);
                 if (m === 'tarjeta') { fallo('No se completó el pago con tarjeta. Puedes intentarlo de nuevo' + (yappyOn ? ' o pagar con Yappy.' : '.')); ayudaApp(); return; }
                 fallo(NAV ? 'La ventana de PayPal se cerró sin completar el pago. Dentro de esta app suele pasar: paga con tarjeta aquí mismo o abre la página en tu navegador (instrucciones arriba).' : 'Cancelaste el pago en PayPal. Puedes intentarlo de nuevo cuando quieras.');
               },
               onError: function () {
+                limpiarOrden();
                 medirPayPal(ses, 'pp_error', fs);
                 fallo(ultimoError || ((m === 'tarjeta' ? 'No pudimos procesar el pago con tu tarjeta. Revisa los datos o prueba con otra' : 'PayPal no pudo procesar el pago. Intenta de nuevo') + (yappyOn ? ' o paga con Yappy.' : '.')));
                 if (m === 'tarjeta') ayudaApp();
@@ -1156,6 +1165,12 @@
           }).catch(function () {
             $(slot).innerHTML = '<p class="fine-w">No pudimos cargar el pago con ' + (m === 'tarjeta' ? 'tarjeta' : 'PayPal') + '. Revisa tu conexión' + (yappyOn ? ' o paga con Yappy.' : ' y recarga la página.') + '</p>';
           });
+        }
+        // El formulario de tarjeta de PayPal tarda unos segundos en abrir: se avisa para que no lo toquen otra vez.
+        function cargandoTarjeta() {
+          var slot = $('#cardslot'); if (!slot || $('#card-cargando')) return;
+          slot.insertAdjacentHTML('beforebegin', '<p class="fine-w card-cargando" id="card-cargando" role="status">Abriendo el formulario de tu tarjeta. Tarda unos segundos; no hace falta tocar otra vez.</p>');
+          setTimeout(function () { var x = $('#card-cargando'); if (x) x.remove(); }, 9000);
         }
         // Dentro de Instagram o Facebook, si la tarjeta no pasó, se muestra cómo abrir la página en el navegador.
         function ayudaApp() {
