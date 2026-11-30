@@ -56,7 +56,7 @@
     api('/taller/api/interes', { correo: correo, whatsapp: wa, permiso_v: 3, turnstile: tsToken }).then(function (r) {
       ses = { id: r.id, key: r.key, wa: wa.replace(/\D/g, '').replace(/^507/, '') }; guardar(ses);
       pixel('Lead', { content_name: 'Taller de Negociación Inteligente 19 dic' }, 'tn19-lead-' + r.id);
-      if (r.agotado || cfg.agotado) { guardar(null); mensaje('<b>Los 14 cupos ya se llenaron.</b> Ya tengo tu correo: si se libera uno, te escribo.'); return; }
+      if (r.agotado || cfg.agotado) { guardar(null); mensaje('<b>Los cupos ya se llenaron.</b> Ya tengo tu correo: si se libera uno, te escribo.'); return; }
       paso2();
     }).catch(function (e) {
       $('tn-b1').disabled = false; error('tn-e1', e.message);
@@ -144,8 +144,7 @@
   api('/taller/api/config').then(function (c) {
     cfg = c;
     if (!c.abierto) { mensaje('<b>La inscripción a este taller ya cerró.</b> Para enterarte de la próxima fecha, ' + enlaceWA('Hola Miguel, quiero saber la próxima fecha del taller de negociación.') + '.'); return; }
-    if (c.quedan !== null && c.quedan > 0) { $('tn-left').textContent = c.quedan === 1 ? 'Queda 1 cupo.' : 'Quedan ' + c.quedan + ' cupos.'; ver('tn-left', true); }
-    if (c.agotado) { $('tn-left').textContent = 'Los 14 cupos ya se llenaron.'; ver('tn-left', true); }
+    if (c.agotado) { $('tn-left').textContent = 'Los cupos ya se llenaron.'; ver('tn-left', true); }
     ses = leer();
     if (!ses) return paso1();
     // Volvió a la página con una inscripción en curso: si ya pagó, se le muestra; si no, sigue en el pago.
