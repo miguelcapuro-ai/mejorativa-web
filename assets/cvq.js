@@ -77,6 +77,23 @@
       try { localStorage.removeItem('cvq:' + k); } catch (e) { /* nada */ }
     }
   };
+  // Etiqueta del anuncio (utm_*) con la que llegó la persona (nov. 2026): viaja con el diagnóstico para que el panel
+  // cuente diagnósticos y pagos por video. Solo letras, números, guion y guion bajo; nada personal.
+  var DURA_UTM = 7 * 24 * 3600 * 1000;
+  function utmLeer() {
+    try {
+      var q = new URLSearchParams(location.search), u = {}, ok = false;
+      [['c', 'utm_content'], ['s', 'utm_source'], ['k', 'utm_campaign']].forEach(function (p) {
+        var v = (q.get(p[1]) || '').slice(0, 40);
+        if (/^[A-Za-z0-9_-]+$/.test(v)) { u[p[0]] = v.toLowerCase(); ok = true; }
+      });
+      if (ok) { localStorage.setItem('cvq:utm', JSON.stringify({ v: u, t: Date.now() })); return u; }
+      var l = JSON.parse(localStorage.getItem('cvq:utm'));
+      if (l && l.t && Date.now() - l.t < DURA_UTM) return l.v;
+    } catch (e) { /* nada */ }
+    return null;
+  }
+  var UTM = utmLeer();
   function loadScript(src, mod) {
     return new Promise(function (ok, ko) {
       var s = d.createElement('script');
@@ -670,7 +687,7 @@
       animarEtapas();
       track('cv_operar', { tipo: cv.tipo, linkedin_pdf: Boolean(liTexto) });
       var body = {
-        form: { vacante: x.vacante, pais: ($('#f-pais') && $('#f-pais').value) || 'panama', pais_otro: ($('#f-pais-otro') && $('#f-pais-otro').value.trim()) || '' },
+        form: { vacante: x.vacante, pais: ($('#f-pais') && $('#f-pais').value) || 'panama', pais_otro: ($('#f-pais-otro') && $('#f-pais-otro').value.trim()) || '', utm: UTM || undefined },
         linkedin: { url: li, texto: liTexto },
         cv: cv,
         consentimiento: { datos: true, ia: true, mayor: true },
