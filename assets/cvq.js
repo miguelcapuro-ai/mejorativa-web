@@ -225,8 +225,8 @@
   function ofertaHasta() {
     try { return new Date(ofertaActual.hasta * 1000).toLocaleString('es-PA', { weekday: 'long', hour: 'numeric', minute: '2-digit' }).replace(/\.$/, ''); } catch (e) { return ''; }
   }
-  // Garantía del informe (dic. 2026): si no te sirve, te devuelvo el dinero.
-  var GARANTIA = 'Si tu informe no te sirve, escríbeme en los 7 días siguientes y te devuelvo tu dinero.';
+  // Compromiso del informe (dic. 2026, pedido de Miguel): si no cumple lo que esperabas, una llamada para revisarlo juntos.
+  var GARANTIA = 'Si sientes que tu informe no cumple tus expectativas, con gusto tenemos una llamada tú y yo para revisarlo en detalle.';
 
   // Vista previa de la hoja de vida nueva (dic. 2026): la persona ve el comienzo de SU CV operado, con su nombre,
   // el cargo al que apunta como titular y una de sus líneas reescrita. Lo demás queda borroso hasta pagar.
