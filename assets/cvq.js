@@ -225,6 +225,29 @@
   function ofertaHasta() {
     try { return new Date(ofertaActual.hasta * 1000).toLocaleString('es-PA', { weekday: 'long', hour: 'numeric', minute: '2-digit' }).replace(/\.$/, ''); } catch (e) { return ''; }
   }
+  // Compromiso del informe (dic. 2026, pedido de Miguel): si no cumple lo que esperabas, una llamada para revisarlo juntos.
+  var GARANTIA = 'Si sientes que tu informe no cumple tus expectativas, con gusto tenemos una llamada tú y yo para revisarlo en detalle.';
+
+  // Vista previa de la hoja de vida nueva (dic. 2026): la persona ve el comienzo de SU CV operado, con su nombre,
+  // el cargo al que apunta como titular y una de sus líneas reescrita. Lo demás queda borroso hasta pagar.
+  function vistaCV(diag, precio) {
+    var n = diag.nombre_detectado || 'Tu nombre';
+    var cargo = diag.cargo_objetivo_inferido || 'El cargo que buscas';
+    var mu = diag.muestra || {};
+    var linea = mu.reescrito ? fmt(mu.reescrito) : '';
+    var raya = function (w) { return '<span class="cvp-r" style="width:' + w + '%"></span>'; };
+    var h = '<div class="cvprev"><span class="label">Tu hoja de vida nueva</span><h3>Así empieza tu CV operado.</h3>';
+    if (mu.original) h += '<p class="cvp-hoy">Hoy tu CV dice: <q>' + esc(mu.original) + '</q></p>';
+    h += '<div class="cvp-hoja" aria-label="Vista previa de tu hoja de vida nueva"><p class="cvp-nom">' + esc(n) + ' <span class="cvp-bl">' + raya(38) + '</span></p>'
+      + '<p class="cvp-tit">' + esc(cargo) + '</p><div class="cvp-bl cvp-con">' + raya(70) + '</div>'
+      + '<p class="cvp-sec">Perfil</p><div class="cvp-bl">' + raya(96) + raya(92) + raya(64) + '</div>'
+      + '<p class="cvp-sec">Experiencia</p>' + (linea ? '<p class="cvp-lin">• ' + linea + '</p>' : '') + '<div class="cvp-bl">' + raya(94) + raya(88) + raya(90) + raya(58) + '</div>'
+      + '<p class="cvp-sec">Formación</p><div class="cvp-bl">' + raya(80) + raya(52) + '</div>'
+      + '<a class="cvp-sello" href="#pay-ir">' + ICO.lock + '<span>Tu CV completo, en Word · ' + precioTxt(precio) + '</span></a></div>'
+      + '<p class="cvp-nota">Donde veas <span class="ph">[corchetes]</span>, va tu dato real. En el informe operamos todas tus líneas, no solo esta.</p></div>';
+    return h;
+  }
+
   function renderDiagnostico(diag, precio) {
     var n = diag.nombre_detectado || '';
     var lat = diag.latidos || [];
@@ -244,35 +267,35 @@
     h += '<span class="label">Diagnóstico listo</span>';
     h += '<h2 id="h-diag" tabindex="-1">' + (n ? esc(n) + ', este' : 'Este') + ' es tu diagnóstico.<span class="soft">Lo que vio el quirófano en tu hoja de vida.</span></h2>';
     h += '<div class="result-head" style="margin-top:24px">' + ring(diag.puntaje_global) + '<div><p class="verdict">' + esc(diag.veredicto) + '</p>' + (diag.lo_que_funciona ? '<p class="good"><b>Lo que ya funciona:</b> ' + esc(diag.lo_que_funciona) + '</p>' : '') + '</div></div>';
-    // Compra, testimonio y «envíamelo al correo» justo debajo del puntaje (nov. 2026): antes el primer botón quedaba
-    // a 2.4 pantallas del celular y el correo a 7.6, debajo del pago; 84 de 162 diagnósticos nunca vieron el precio.
+    // Orden de la pantalla (dic. 2026): puntaje, compra, hallazgos, tu CV nuevo, lo que trae y pago. En el celular el
+    // precio quedaba en la sexta de nueve pantallas y 96 de 180 personas nunca lo vieron; los exámenes en detalle y el
+    // «por qué vale la pena» pasan abajo, plegados.
     var cta = function (extra) { return '<div class="cta-buy' + (extra ? ' ' + extra : '') + '"><a class="btn gold cta-big" href="#pay-ir"><span>Quiero mi informe completo · ' + precioTxt(precio) + '</span> <span class="arr"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span></a><p class="precio-local cta-local" hidden></p>' + (ofertaActual ? '<p class="cta-oferta">Precio especial hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="cta-valor">Te llevas tu hoja de vida nueva en Word, lista para ajustar y enviar, y cada error arreglado con tu propio texto.</p><blockquote class="cta-testimonio" style="margin:16px 0 0;padding:10px 14px;border-left:3px solid currentColor;font-style:italic;font-size:.95rem;line-height:1.45">“Llevaba casi tres años buscando empleo. Con mi nuevo currículum me empezaron a llamar.”<cite style="display:block;margin-top:6px;font-style:normal;font-weight:700;font-size:.85rem">Enrique Cajar, usuario de Dr. CV</cite></blockquote><p class="cta-fomo">⏳ Por tu privacidad, tu diagnóstico se borra en 24 horas. Si pides tu informe hoy, te llega al correo en minutos.</p></div>'; };
     h += cta();
+    h += '<h3 style="margin-top:30px">Lo que hoy te está costando entrevistas</h3><div class="finds">' + (diag.hallazgos_gratis || []).map(function (f) {
+      return '<div class="find"><span class="sev ' + esc(f.severidad) + '">' + esc(f.severidad) + '</span><div><b>' + esc(f.titulo) + '</b>' + (f.detalle ? '<p>' + esc(f.detalle) + '</p>' : '') + '<p class="find-lock">' + ICO.lock + '<span>El arreglo, escrito con tu propio texto: en tu informe.</span></p></div></div>';
+    }).join('') + '</div>';
+    h += vistaCV(diag, precio);
+    // Bloque de pago, con ayuda por WhatsApp si algo se traba (dic. 2026: de 18 órdenes de pago, se cobró 1).
+    h += '<div class="pay" id="pay"><span class="label" style="color:#A9B6CB">Informe completo</span><h3>Tu informe completo te espera.</h3><div class="price" id="pay-ir">' + precioTxt(precio) + '<small>pago único · sin suscripción</small></div>' + (ofertaActual ? '<p class="oferta-nota">Precio especial que te llegó por correo, hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="precio-local" hidden></p><p class="pay-lead"><b>Te llevas tu hoja de vida nueva, en formato Harvard y en Word.</b> La ajustas con tus datos y la envías. Te llega en minutos, aquí mismo y a tu correo.</p><div id="pay-body"></div>'
+      + '<p class="pay-ayuda">¿Se te complicó el pago? <a href="https://wa.me/' + esc(C.whatsapp || '50763454868') + '?text=' + encodeURIComponent('Hola Miguel, quiero pagar mi informe del Doctor de CV y se me complicó el pago.') + '" target="_blank" rel="noopener" data-ayuda-pago>Escríbeme por WhatsApp</a> y lo resolvemos.</p>'
+      + '<p class="fine-w">Al pagar aceptas los <a href="' + ASSETS + '../terminos/" target="_blank" rel="noopener">términos</a>. ' + GARANTIA + '</p><p class="pay-ej"><a href="' + ASSETS + '../cv-en-el-quirofano/informe/?ejemplo=1#ejemplo" target="_blank" rel="noopener">Mira un informe de ejemplo</a> <span>(se abre en otra pestaña; tu diagnóstico sigue aquí)</span></p></div>';
+    // Lo que trae el informe va después del pago y compacto: 4 a la vista y el resto plegado.
+    h += '<div class="locked"><h3>Tu informe completo trae' + (num(co.mejoras) ? ' ' + num(co.mejoras) + ' mejoras concretas' : '') + ':</h3><ul>' + items.slice(0, 4).map(function (t) { return '<li>' + ICO.lock + '<span>' + esc(t) + '</span></li>'; }).join('') + '</ul>' + (items.length > 4 ? '<details class="locked-mas"><summary>Y ' + (items.length - 4) + ' cosas más</summary><ul>' + items.slice(4).map(function (t) { return '<li>' + ICO.lock + '<span>' + esc(t) + '</span></li>'; }).join('') + '</ul></details>' : '') + '</div>';
     h += '<div class="guardar" id="guardar"><b>¿Lo terminas después?</b><p>Te mando tu diagnóstico al correo y te aviso una sola vez antes de que se borre.</p>'
       + '<div class="guardar-f"><label for="g-correo" class="g-sr">Tu correo</label><input type="email" id="g-correo" autocomplete="email" inputmode="email" maxlength="200" placeholder="tucorreo@gmail.com"><button class="btn sm" type="button" id="g-enviar">Envíame mi diagnóstico</button></div>'
       + '<label class="check g-nov"><input type="checkbox" id="g-nov"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="t">También quiero recibir novedades y ofertas de Mejorativa, por correo y en redes sociales.</span></label>'
       + '<p class="g-msg" id="g-msg" role="status" aria-live="polite" hidden></p></div>';
+    h += '<details class="mas-diag"><summary>Ver tus 3 exámenes y los 7 latidos en detalle</summary>';
     if (diag.cargo_objetivo_inferido) h += '<p class="aim">Lo leí pensando en: <b>' + esc(diag.cargo_objetivo_inferido) + '</b></p>';
     h += examenes(diag.examenes);
-    h += '<div class="beats"><div class="dots" aria-hidden="true">' + lat.map(function (l) { return '<i class="' + esc(l.cumple) + '" title="Latido ' + num(l.id) + '"></i>'; }).join('') + '</div><span>' + (si ? 'Cumples <b>' + si + ' de 7</b> latidos completos. El informe te dice cómo cumplir los demás.' : 'Hoy tu CV no cumple <b>ninguno de los 7 latidos</b> completo. Todos tienen arreglo y el informe te dice cómo.') + '</span></div>';
-    h += '<h3 style="margin-top:30px">Tus 3 hallazgos más importantes</h3><div class="finds">' + (diag.hallazgos_gratis || []).map(function (f) {
-      return '<div class="find"><span class="sev ' + esc(f.severidad) + '">' + esc(f.severidad) + '</span><div><b>' + esc(f.titulo) + '</b>' + (f.detalle ? '<p>' + esc(f.detalle) + '</p><p class="find-lock">' + ICO.lock + '<span>Cómo se arregla, con tu propio texto: en tu informe.</span></p>' : '<p class="find-lock">' + ICO.lock + '<span>Qué encontré y cómo se arregla: en tu informe.</span></p>') + '</div></div>';
-    }).join('') + '</div>';
-    var mu = diag.muestra || {};
-    if (mu.original && mu.reescrito) {
-      var resto = num(co.logros_por_reescribir) > 1 ? 'Esta es una sola de tus líneas. En tu informe operamos las ' + num(co.logros_por_reescribir) + ' que hoy cuentan tareas en vez de logros.' : 'Esta es una sola de tus líneas. En tu informe operamos el CV completo.';
-      h += '<div class="muestra"><span class="label">Prueba gratis</span><h3>Mira una de tus líneas, operada.</h3><div class="mu-ab"><div class="mu-a"><small>Hoy dice</small><p>' + esc(mu.original) + '</p></div><div class="mu-b"><small>Después del quirófano</small><p>' + fmt(mu.reescrito) + (mu.recortado ? '… <span class="mu-lock" aria-hidden="true"><span></span><span></span></span></p><p class="find-lock">' + ICO.lock + '<span>La línea completa, en tu informe.</span>' : '') + '</p></div></div><p class="mu-note">' + esc(resto) + ' Donde veas <span class="ph">[corchetes]</span>, va tu dato real.</p></div>';
-    }
-    h += '<div class="locked"><h3>Tu informe completo trae' + (num(co.mejoras) ? ' ' + num(co.mejoras) + ' mejoras concretas' : '') + ':</h3><ul>' + items.map(function (t) { return '<li>' + ICO.lock + '<span>' + esc(t) + '</span></li>'; }).join('') + '</ul><div class="blur" aria-hidden="true"><span style="width:92%"></span><span style="width:78%"></span><span style="width:86%"></span><span style="width:60%"></span></div></div>';
-    // Bloque de pago (nov. 2026): justo después de lo que trae el informe, y con el correo y los medios de pago a la vista.
-    // Antes quedaba casi siete pantallas abajo en un celular, y tras tocar «Quiero mi informe» había que bajar otra pantalla de texto.
-    h += '<div class="pay" id="pay"><span class="label" style="color:#A9B6CB">Informe completo</span><h3>Tu informe completo te espera.</h3><div class="price" id="pay-ir">' + precioTxt(precio) + '<small>pago único · sin suscripción</small></div>' + (ofertaActual ? '<p class="oferta-nota">Precio especial que te llegó por correo, hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="precio-local" hidden></p><p class="pay-lead"><b>Te llevas tu hoja de vida nueva, en formato Harvard y en Word.</b> La ajustas con tus datos y la envías. Te llega en minutos, aquí mismo y a tu correo.</p><div id="pay-body"></div><p class="fine-w">Al pagar aceptas los <a href="' + ASSETS + '../terminos/" target="_blank" rel="noopener">términos</a>. Si tu informe no se entrega, te devolvemos el dinero.</p><p>Además de tu hoja de vida nueva, el informe te explica cómo arreglar cada error con tu propio texto. Cuesta lo que un almuerzo y te ahorra semanas adivinando qué falla.</p><p class="pay-ej"><a href="' + ASSETS + '../cv-en-el-quirofano/informe/?ejemplo=1#ejemplo" target="_blank" rel="noopener">Mira un informe de ejemplo</a> <span>(se abre en otra pestaña; tu diagnóstico sigue aquí)</span></p><p class="fine-w" style="margin-top:-4px">Tu informe lo opera el modelo de inteligencia artificial más avanzado que tenemos, con los rieles del método: guía de Harvard, el mercado y las leyes del país donde buscas trabajo.</p></div>';
-    h += '<div class="why"><span class="label">Por qué vale la pena</span><h3>Si esto fue gratis, imagínate tu informe.</h3><p class="why-lead">Lo que acabas de ver fue el triaje. El informe es la operación completa, línea por línea.</p><div class="why-grid">' + [
+    h += '<div class="beats"><div class="dots" aria-hidden="true">' + lat.map(function (l) { return '<i class="' + esc(l.cumple) + '" title="Latido ' + num(l.id) + '"></i>'; }).join('') + '</div><span>' + (si ? 'Cumples <b>' + si + ' de 7</b> latidos completos. El informe te dice cómo cumplir los demás.' : 'Hoy tu CV no cumple <b>ninguno de los 7 latidos</b> completo. Todos tienen arreglo y el informe te dice cómo.') + '</span></div></details>';
+    h += '<details class="mas-diag why"><summary>Por qué confiar en el informe</summary><div class="why-grid">' + [
       ['Experiencia humana detrás', 'El método lo armé yo, Miguel Capuro, revisando hojas de vida reales en vivo y con lo que dicen los reclutadores. La IA aplica ese mismo criterio a tu hoja de vida.'],
       ['Más de 60 reglas', 'Cada línea de tu CV pasa por las mismas reglas que uso en mi taller CV en el Quirófano: la guía de Harvard, lo que buscan los reclutadores en tu país y los datos que la ley no permite pedirte.'],
       ['La IA más potente que tenemos', 'El diagnóstico lo hizo una IA rápida. Tu informe lo opera uno de los modelos de inteligencia artificial más avanzados del mundo, y se toma su tiempo con tu hoja de vida.'],
       ['Rieles que no se saltan', 'Trabaja solo con los datos de tu CV. No inventa logros ni cifras: donde falta un dato, te lo marca para que pongas el tuyo.']
-    ].map(function (w) { return '<div class="why-i"><b>' + esc(w[0]) + '</b><p>' + esc(w[1]) + '</p></div>'; }).join('') + '</div></div>';
+    ].map(function (w) { return '<div class="why-i"><b>' + esc(w[0]) + '</b><p>' + esc(w[1]) + '</p></div>'; }).join('') + '</div></details>';
     return h;
   }
 
@@ -764,6 +787,8 @@
       montarGuardar(ses);
       medirInteres(ses);
       montarBarraCompra(ses, precio);
+      var ay = $('#diag-body [data-ayuda-pago]');
+      if (ay) ay.addEventListener('click', function () { track('cv_ayuda_pago'); });
     }
 
     // Barra fija de compra en el celular (nov. 2026): 17 de 29 personas leían su diagnóstico y nunca llegaban al
@@ -808,7 +833,7 @@
         api('/api/interes', { method: 'POST', body: { id: ses.id, key: ses.key, que: que } }).catch(function () { /* medir nunca rompe nada */ });
         if (window.mjPixel) window.mjPixel(evMeta, { content_name: 'Informe · CV en el Quirófano', value: Number(diagPrecio) || 0, currency: 'USD' }, que + '-' + ses.id);
       }
-      Array.prototype.forEach.call(document.querySelectorAll('#diag-body .cta-big'), function (a) {
+      Array.prototype.forEach.call(document.querySelectorAll('#diag-body .cta-big, #diag-body .cvp-sello'), function (a) {
         a.addEventListener('click', function () { marcar('quiere', 'InitiateCheckout'); marcar('precio', 'ViewContent'); });
       });
       // La barra fija del celular cuenta igual que los botones (se conecta en montarBarraCompra).

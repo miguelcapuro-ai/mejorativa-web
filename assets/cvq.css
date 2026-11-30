@@ -585,3 +585,30 @@ body:has(#p-diag[hidden]) .cta-fija{display:none!important}
 .pay .promo summary{color:#C3CCDA}
 .pay-ops .paym{margin:2px 0 8px}
 #pay-ir{scroll-margin-top:92px}
+
+/* Vista previa de la hoja de vida nueva (dic. 2026) */
+.cvprev{margin-top:30px;padding:clamp(20px,3vw,28px);border-radius:20px;border:2px solid var(--gold-bright);background:#FFFCF5}
+.cvprev h3{font-size:1.2rem;margin-top:4px}
+.cvp-hoy{margin-top:10px;font-size:.92rem;color:var(--muted)}
+.cvp-hoy q{font-style:italic}
+.cvp-hoja{position:relative;margin-top:16px;padding:22px 20px 26px;background:#fff;border-radius:6px;box-shadow:0 10px 30px rgba(19,48,90,.14),0 0 0 1px rgba(19,48,90,.08);font-family:Georgia,"Times New Roman",serif;color:#1a1a1a;overflow:hidden}
+.cvp-nom{font-size:1.45rem;font-weight:700;text-align:center;letter-spacing:.01em;line-height:1.2}
+.cvp-nom .cvp-bl{display:inline-flex;vertical-align:middle;width:5.5em}
+.cvp-tit{text-align:center;font-size:.98rem;margin-top:4px;color:#13305A;font-weight:700}
+.cvp-con{justify-content:center;margin:8px auto 0;width:80%}
+.cvp-sec{margin-top:16px;padding-bottom:3px;border-bottom:1px solid #222;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.cvp-lin{margin-top:8px;font-size:.93rem;line-height:1.45}
+.cvp-bl{display:flex;flex-direction:column;gap:7px;margin-top:9px;filter:blur(2.5px)}
+.cvp-r{display:block;height:9px;border-radius:4px;background:#C9D0DA}
+.cvp-sello{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:#13305A;color:#fff;font-family:var(--font, "Nunito Sans", system-ui, sans-serif);font-weight:800;font-size:.9rem;text-decoration:none;white-space:nowrap;box-shadow:0 6px 18px rgba(19,48,90,.3)}
+.cvp-sello .ico,.cvp-sello svg{width:16px;height:16px;color:#fff;fill:none;stroke:currentColor}
+.cvp-nota{margin-top:12px;font-size:.85rem;color:var(--muted)}
+.pay-ayuda{margin-top:14px;font-size:.95rem;color:#DCE4EF}
+.pay-ayuda a{color:#6EB7E4;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.mas-diag{margin-top:24px;padding:14px 18px;border-radius:16px;background:var(--surface)}
+.mas-diag>summary{cursor:pointer;font-weight:800;color:var(--navy);list-style-position:inside}
+.mas-diag[open]>summary{margin-bottom:6px}
+.mas-diag.why{background:#EEF2F7}
+.locked-mas{margin-top:8px}
+.locked-mas>summary{cursor:pointer;font-weight:800;color:var(--navy)}
+.locked-mas ul{margin-top:8px}
