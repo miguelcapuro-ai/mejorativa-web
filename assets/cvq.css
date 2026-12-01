@@ -613,3 +613,11 @@ body:has(#p-diag[hidden]) .cta-fija{display:none!important}
 .locked-mas{margin-top:8px}
 .locked-mas>summary{cursor:pointer;font-weight:800;color:var(--navy)}
 .locked-mas ul{margin-top:8px}
+/* Camino directo al informe (dic. 2026): segundo botón bajo «Ver mi diagnóstico gratis». */
+.pt-directo{margin-top:16px;text-align:center;scroll-margin-top:130px}
+.pt-directo .pt-o{display:block;font-size:.85rem;color:var(--muted);margin:0 0 10px}
+.pt-directo .btn{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink);white-space:normal;text-align:left;max-width:100%}
+.pt-directo .btn .arr{background:rgba(19,48,90,.08)}
+.pt-directo .btn.gold{background:var(--gold-bright);box-shadow:none}
+.pt-directo small{display:block;margin:8px auto 0;max-width:34em;font-size:.85rem;line-height:1.45;color:var(--muted)}
+.directo-punt{margin:14px 0 20px;font-size:1.05rem;line-height:1.5}
