@@ -912,10 +912,12 @@
       });
     }
     // Por qué no terminó un pago con PayPal (una vez por revisión y motivo; sin datos de la persona).
-    function medirPayPal(ses, que, fs) {
+    // seg (dic. 2026): segundos entre tocar el botón y que se cerró; dice si se cerró solo o si la persona desistió.
+    function medirPayPal(ses, que, fs, seg) {
       if (DEMO) return;
       var b = { id: ses.id, key: ses.key, que: que };
       if (fs) b.fs = fs;
+      if (typeof seg === 'number' && seg >= 0) b.seg = Math.round(seg);
       if (NAV) b.nav = NAV;
       api('/api/interes', { method: 'POST', body: b }).catch(function () { /* medir nunca rompe nada */ });
     }
@@ -1121,12 +1123,15 @@
             // varias órdenes. Se reusa la misma hasta que se cancela, falla o se paga.
             var ordenEnCurso = null;
             var limpiarOrden = function () { ordenEnCurso = null; };
+            var abiertoDesde = 0;
+            var segAbierto = function () { return abiertoDesde ? (Date.now() - abiertoDesde) / 1000 : undefined; };
             var conf = {
               style: m === 'tarjeta' ? { layout: 'vertical', shape: 'pill', height: 48 } : { layout: 'vertical', color: 'gold', shape: 'pill', label: 'pay', height: 48 },
               onClick: function (data, actions) {
                 if (!correoOk()) return actions.reject();
                 alerta('#e-pay', ''); ultimoError = '';
                 track('cv_pago_click', { metodo: m });
+                abiertoDesde = Date.now();
                 if (m === 'tarjeta') cargandoTarjeta();
                 return actions.resolve();
               },
@@ -1148,13 +1153,13 @@
               },
               onCancel: function () {
                 limpiarOrden();
-                medirPayPal(ses, 'pp_cancelo', fs);
+                medirPayPal(ses, 'pp_cancelo', fs, segAbierto());
                 if (m === 'tarjeta') { fallo('No se completó el pago con tarjeta. Puedes intentarlo de nuevo' + (yappyOn ? ' o pagar con Yappy.' : '.')); ayudaApp(); return; }
                 fallo(NAV ? 'La ventana de PayPal se cerró sin completar el pago. Dentro de esta app suele pasar: paga con tarjeta aquí mismo o abre la página en tu navegador (instrucciones arriba).' : 'Cancelaste el pago en PayPal. Puedes intentarlo de nuevo cuando quieras.');
               },
               onError: function () {
                 limpiarOrden();
-                medirPayPal(ses, 'pp_error', fs);
+                medirPayPal(ses, 'pp_error', fs, segAbierto());
                 fallo(ultimoError || ((m === 'tarjeta' ? 'No pudimos procesar el pago con tu tarjeta. Revisa los datos o prueba con otra' : 'PayPal no pudo procesar el pago. Intenta de nuevo') + (yappyOn ? ' o paga con Yappy.' : '.')));
                 if (m === 'tarjeta') ayudaApp();
               }
