@@ -15,7 +15,7 @@
 - [Diagnóstico de IA para empresas](https://mejorativa.com/diagnostico-ia/): gratis, 10 preguntas en 3 minutos; da un puntaje de 0 a 100, un nivel (Inicial, En exploración, En orden o Gobernada) y dos prioridades con pasos para la semana. Basado en marcos públicos como NIST AI RMF e ISO/IEC 42001.
 - [Recursos](https://mejorativa.com/recursos/): guías gratis, el diagnóstico de IA y las propuestas en PDF de Negociar sin Romper y Presentar sin Aburrir.
 - [Comunidad Mejorativa](https://mejorativa.com/comunidad/): una frase y un ejercicio por semana, y aviso de talleres antes de publicarlos.
-- [Para ti](https://mejorativa.com/para-ti/): Doctor de CV, talleres abiertos, coaching, guías y tienda.
+- [Para ti](https://mejorativa.com/para-ti/): CV en el Quirófano (revisión de CV con IA), talleres abiertos, coaching, guías y tienda.
 
 ## Sobre Miguel Capuro
 - [Miguel Capuro](https://mejorativa.com/miguel-capuro/): instructor, coach y facilitador en Panamá. Ingeniero industrial y de sistemas, MBA en Gerencia Estratégica, Black Belt Lean Six Sigma, Auditor Interno ISO 9001, finalista mundial de los Customer Excellence Awards 2022 y ex Subsecretario Ejecutivo de Digitalización y Simplificación de Procesos de Panamá.
