@@ -116,7 +116,7 @@
   function demoApi(path, o) {
     var D = window.CVQ_DEMO;
     var st = demoState();
-    if (path === '/api/config') return Promise.resolve({ ok: true, precio: C.precio || 9.99, demo_pago: true, yappy: { activo: false }, turnstile: null });
+    if (path === '/api/config') return Promise.resolve({ ok: true, precio: C.precio || 9.99, demo_pago: true, yappy: { activo: false }, turnstile: null, seg30: 'Escríbanme en 30 días para preguntarme si me llamaron a entrevistas. Mi correo se guarda solo para eso y se borra a los 60 días.' });
     if (path === '/api/diagnostico') return wait(5200).then(function () { store.set('demo', { status: 'diagnosed' }); return { ok: true, id: 'demo', key: 'demo', precio: C.precio || 9.99, diagnostico: D.diagnostico }; });
     if (path === '/api/estado') {
       if (!st.status) return Promise.reject(Object.assign(new Error('No encontramos tu revisión.'), { status: 404 }));
@@ -946,6 +946,8 @@
           return '<button class="pay-op" type="button" data-metodo="' + m + '" aria-pressed="false"><span class="pay-op-t">' + titulo + '</span><span class="pay-op-n">' + nota + '</span></button>';
         };
         var h = '<div class="field"><label for="mail">¿A qué correo te envío el informe?</label><input id="mail" type="email" inputmode="email" autocomplete="email" maxlength="200" placeholder="nombre.apellido@gmail.com"></div>';
+        // Seguimiento a los 30 días (dic. 2026): opcional y desmarcado. El texto lo manda el servidor, que guarda ese mismo texto.
+        if (c.seg30) h += '<label class="check seg30"><input type="checkbox" id="seg30"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="t">' + esc(c.seg30) + '<small>Opcional.</small></span></label>';
         if (cargoInf) h += '<p class="pay-cargo">Enfocado en: <b>' + esc(cargoInf) + '</b> <button class="pay-cambiar" type="button" id="cargo-cambiar">Cambiar</button></p>' +
           '<div class="field" id="cargo-f" hidden><label for="cargo">Tu informe se enfoca en este cargo</label><input id="cargo" maxlength="120" value="' + esc(cargoInf) + '"><span class="hint">Lo deduje de tu CV. Si apuntas a otro, cámbialo antes de pagar.</span></div>';
         // Cada opción abre su panel justo debajo (acordeón): el botón de pago queda a la vista sin bajar.
@@ -1002,6 +1004,8 @@
         function datosPago(extra) {
           var b = { id: ses.id, key: ses.key, email: correo(), cargo: cargo() };
           if (factura()) b.factura = factura();
+          var s30 = $('#seg30');
+          if (s30 && s30.checked) b.seg30 = true;
           if (NAV) b.nav = NAV;
           for (var k in extra) b[k] = extra[k];
           return { method: 'POST', body: b };
