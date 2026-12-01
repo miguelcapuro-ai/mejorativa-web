@@ -463,6 +463,7 @@ html{scroll-behavior:smooth}
 .guardar-f input:focus{outline:2px solid #1E4FD8;outline-offset:1px;border-color:#1E4FD8}
 .g-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .g-nov{margin-top:10px;font-size:.88rem}
+.seg30{margin:2px 0 16px;font-size:.88rem}
 .g-msg{margin:10px 0 0;font-size:.92rem;font-weight:600}
 .g-msg.ok{color:#1B6B3A}.g-msg.err{color:#A3261B}
 .unico{display:block;margin-top:4px;font-size:.85rem;opacity:.85;font-weight:500}
