@@ -2,6 +2,8 @@
 
 > Mejorativa es la marca de desarrollo profesional de Miguel Capuro en Panamá. Ofrece talleres de negociación y de presentaciones efectivas para empresas (in-house), talleres abiertos, coaching ejecutivo y sesiones 1 a 1, consultoría e inteligencia artificial. Atiende en Panamá de forma presencial y en cualquier país de forma virtual. Todas las sesiones son en español. Lema: "Damos lo que somos. Ni más, ni menos."
 
+Contenido completo en Markdown: https://mejorativa.com/llms-full.txt. Cada página también tiene su versión en Markdown agregando index.md a la URL (por ejemplo https://mejorativa.com/negociacion/index.md). Para buscar dentro del sitio: https://mejorativa.com/.well-known/search?q={consulta}
+
 ## Programas y servicios
 - [Negociar sin Romper](https://mejorativa.com/negociacion/): taller de negociación colaborativa y resolución de conflictos para empresas en Panamá. Planes Express (4 horas, hasta 20 personas), Intensivo (8 a 10 horas en 2 jornadas, hasta 14, el recomendado) e Integral (8 horas más seguimiento individual, hasta 10). Desde USD 1,490 más ITBMS por grupo (Express); Intensivo desde USD 2,290.
 - [Taller de Negociación Inteligente](https://mejorativa.com/taller-negociacion/): taller abierto y presencial de negociación, sábado 19 de diciembre de 2026, de 9:00 a. m. a 1:00 p. m., en Sitio Cürrao (Bella Vista, Ciudad de Panamá). $80 por persona (precio de fundadores), pago por Yappy, con certificado.
