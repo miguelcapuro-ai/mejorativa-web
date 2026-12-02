@@ -1,0 +1,42 @@
+# Regenera la versión en Markdown de cada página (index.md) y llms-full.txt
+# cada vez que cambia una página, el sitemap o llms.txt. Gratis: corre en GitHub Actions.
+# El commit que hace este flujo usa GITHUB_TOKEN, así que no vuelve a disparar flujos (no hay bucle).
+name: Markdown para agentes
+
+on:
+  push:
+    branches: [main]
+    paths: ['**/*.html', 'sitemap.xml', 'llms.txt', 'scripts/llms_full.py']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: markdown-agentes
+  cancel-in-progress: false
+
+jobs:
+  regenerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Instalar dependencias
+        run: pip install beautifulsoup4==4.15.0 markdownify==1.2.3
+      - name: Generar Markdown
+        run: python3 scripts/llms_full.py
+      - name: Guardar cambios si los hay
+        run: |
+          git config user.name "Mejorativa (automático)"
+          git config user.email "miguelcapuro@mejorativa.com"
+          git add -A -- '*.md' llms-full.txt '*.html'
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Actualiza versiones Markdown y llms-full.txt"
+            git push
+          fi
