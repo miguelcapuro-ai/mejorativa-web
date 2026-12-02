@@ -2,7 +2,7 @@
   "_nota": "Fuente: Perfil de Negocio de Google de Mejorativa. Actualizar 'total' y 'calificacion' y agregar reseñas nuevas con texto; luego correr: python3 scripts/resenas.py",
   "total": 21,
   "calificacion": "5.0",
-  "actualizado": "2026-11-19",
+  "actualizado": "2026-12-01",
   "banner": [
     {"autor": "Zeylineth C.", "texto": "Darle a la contraparte lo que quiere en mis términos."},
     {"autor": "Omar G.", "texto": "Muchas veces solo manejas una pequeña parte del problema."},
