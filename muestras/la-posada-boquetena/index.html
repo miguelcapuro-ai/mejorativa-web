@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="La Posada Boqueteña · Muestra de web">
+<meta property="og:description" content="Parrilla argentina con alma chiricana en Bajo Boquete. Muestra hecha por Mejorativa.">
+<meta property="og:image" content="https://mejorativa.com/muestras/la-posada-boquetena/img/og.jpg">
+<meta property="og:url" content="https://mejorativa.com/muestras/la-posada-boquetena/">
+<meta property="og:type" content="website">
+
+<title>La Posada Boqueteña</title>
+<link rel="preload" href="fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* VOICE: smoky, proud, cinematic; a highland grill at nightfall, said in two languages
+   IDEA: a film title sequence: fire, fog and mountains, the name set like a tavern's painted sign
+   PICTURE: full-bleed looping video of the grill glowing above Boquete's valleys, sparks drifting over the type
+   COLOUR and TYPE: char black, ember orange, highland green, bone white; Big Shoulders Display 900 + DM Sans
+   LAYOUT: cinematic hero, ember marquee, split image bands that alternate, hours and booking on dark glass */
+@font-face{font-family:"Big Shoulders Display";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/big-shoulders-display-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Big Shoulders Display";font-weight:900;font-style:normal;font-display:swap;src:url(fonts/big-shoulders-display-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/dm-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/dm-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/dm-sans-latin-700-normal.woff2) format("woff2")}
+
+:root{--char:#0b0806;--char2:#15100c;--ember:#ff7a2f;--ember2:#ffb15c;--green:#7fb48a;--bone:#f3ebe0;--mute:#b9aa98;--line:#ffffff1f;color-scheme:dark}
+:root[data-theme=light]{--char:#0b0806}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--char);color:var(--bone);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.disp{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;line-height:.92;letter-spacing:.005em;margin:0;text-wrap:balance}
+a{color:inherit}
+img{display:block;max-width:100%}
+.ribbon{position:relative;z-index:40;background:var(--ember);color:#1a0d05;font-weight:700;font-size:13px;text-align:center;padding:7px 16px}
+nav{position:fixed;top:34px;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px max(4vw,16px);transition:background .4s,top .4s,backdrop-filter .4s}
+nav.solid{top:0;background:#0b0806e6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:24px;text-decoration:none;letter-spacing:.02em}
+.brand span{color:var(--ember)}
+.links{display:flex;gap:26px;font-weight:500;font-size:15px}
+.links a{text-decoration:none;opacity:.8;padding:10px 0}.links a:hover{opacity:1;color:var(--ember2)}
+.right{display:flex;gap:10px;align-items:center}
+.lang{display:flex;border:1px solid #ffffff40;border-radius:99px;overflow:hidden;background:#0006}
+.lang button{all:unset;cursor:pointer;padding:9px 14px;font-weight:700;font-size:13px}
+.lang button[aria-pressed=true]{background:var(--bone);color:#140d08}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:999px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,background .25s,box-shadow .25s}
+.btn.fire{background:var(--ember);color:#1a0d05;box-shadow:0 10px 40px #ff7a2f55}.btn.fire:hover{background:var(--ember2);transform:translateY(-2px)}
+.btn.line{border:1.5px solid #ffffff66;color:var(--bone);background:#0004;backdrop-filter:blur(6px)}.btn.line:hover{border-color:var(--ember2)}
+.btn.sm{min-height:44px;padding:10px 18px;font-size:14px}
+:focus-visible{outline:3px solid var(--ember2);outline-offset:3px}
+[hidden]{display:none!important}
+
+.hero{position:relative;min-height:min(100svh,980px);display:grid;align-items:end;overflow:hidden;isolation:isolate}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0b080699 0%,#0b080622 35%,#0b0806aa 72%,#0b0806 100%),radial-gradient(ellipse at 15% 90%,#0b0806cc,transparent 60%)}
+#sparks{position:absolute;inset:0;z-index:-2;pointer-events:none}
+.hero .in{padding:140px max(4vw,16px) clamp(48px,8vh,96px);max-width:1320px;width:100%;margin:0 auto}
+.kick{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:14px;letter-spacing:.04em;color:var(--ember2);margin-bottom:22px}
+.kick::before{content:"";width:34px;height:2px;background:var(--ember)}
+.hero h1{font-size:clamp(64px,12.5vw,190px);text-transform:uppercase}
+.hero h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--bone)}
+.hero h1 .e{color:var(--ember)}
+.hero p{max-width:34em;font-size:clamp(17px,1.5vw,20px);color:#e6dbcd;margin:26px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:10px;margin-left:8px;font-size:14px;color:#e6dbcd}
+.chip b{font-size:22px;color:var(--bone);font-family:"Big Shoulders Display",sans-serif}
+.stars{color:var(--ember2);letter-spacing:2px}
+.scroll{position:absolute;right:max(4vw,16px);bottom:40px;writing-mode:vertical-rl;font-size:12px;letter-spacing:.2em;color:#ffffffaa}
+
+.marq{background:var(--ember);color:#160b04;overflow:hidden;white-space:nowrap;padding:14px 0;border-block:1px solid #0003}
+.marq .t{display:inline-flex;gap:38px;font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:30px;text-transform:uppercase;padding-right:38px}
+.marq .t span::after{content:"✦";margin-left:38px;font-size:18px;vertical-align:middle}
+
+.band{padding:clamp(64px,10vw,140px) max(4vw,16px)}
+.wrap{max-width:1320px;margin:0 auto}
+.eyebrow{font-weight:700;font-size:14px;color:var(--ember2);margin:0 0 16px;letter-spacing:.04em}
+h2{font-size:clamp(48px,7vw,104px);text-transform:uppercase}
+.lead{font-size:clamp(17px,1.4vw,20px);color:var(--mute);max-width:36em;margin:22px 0 0}
+
+.split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,80px);align-items:center}
+.fire-wrap{position:relative;margin-bottom:34px}
+.fire-img{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:16/11}
+.fire-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.fire-img.on img{transform:scale(1)}
+.polaroid{position:absolute;right:18px;margin:0;bottom:-34px;width:clamp(150px,30%,240px);background:#f3ebe0;padding:10px 10px 34px;border-radius:6px;transform:rotate(4deg);box-shadow:0 30px 60px #000a}
+.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.polaroid small{position:absolute;left:12px;right:12px;bottom:9px;color:#3b2a1e;font-size:11px;line-height:1.2}
+.menu{display:grid;gap:0;margin-top:34px;border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.item .dot{grid-row:span 2;width:12px;height:12px;border-radius:50%;background:var(--ember);margin-top:12px;box-shadow:0 0 18px var(--ember)}
+.item h3{font-size:clamp(28px,2.6vw,38px);text-transform:uppercase}
+.item p{margin:0;color:var(--mute)}
+
+.farm{background:linear-gradient(180deg,var(--char) 0%,#0f1a12 14%,#0f1a12 86%,var(--char) 100%)}
+.farm .split{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.tall{border-radius:28px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.tall img{width:100%;height:100%;object-fit:cover}
+.farm h2 .g{color:var(--green)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}
+.fact{border:1px solid #7fb48a40;border-radius:18px;padding:18px;background:#7fb48a10}
+.fact b{display:block;font-family:"Big Shoulders Display",sans-serif;font-size:30px;color:var(--green);text-transform:uppercase;line-height:1}
+.fact span{font-size:14px;color:#cfdccf}
+
+.nights .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.nlist{display:grid;gap:14px;margin-top:34px}
+.n{display:flex;gap:18px;align-items:center;padding:20px 22px;border-radius:20px;background:linear-gradient(90deg,#ff7a2f14,transparent);border:1px solid var(--line);transition:border-color .3s,transform .3s}
+.n:hover{border-color:#ff7a2f88;transform:translateX(6px)}
+.n svg{flex:none;width:42px;height:42px}
+.n h3{font-size:28px;text-transform:uppercase}
+.n p{margin:2px 0 0;color:var(--mute);font-size:15px}
+
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.card{border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,36px);background:var(--char2)}
+table{width:100%;border-collapse:collapse;margin-top:18px}
+td{padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mute)}
+tr.today td{color:var(--ember2);font-weight:700}
+tr.today td:first-child::after{content:" · hoy";font-weight:500;font-size:13px}
+html[lang=en] tr.today td:first-child::after{content:" · today"}
+.addr{font-family:"Big Shoulders Display",sans-serif;font-size:clamp(34px,3.6vw,52px);text-transform:uppercase;line-height:.95;margin:16px 0}
+.meta{display:grid;gap:8px;color:var(--mute);margin-bottom:24px}
+
+.res{position:relative;overflow:hidden;isolation:isolate}
+.res::before{content:"";position:absolute;inset:0;z-index:-1;background:url(img/brasa.jpg) center/cover;opacity:.28;filter:saturate(1.2)}
+.res::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--char) 20%,#0b080688)}
+.res .split{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+form{display:grid;gap:14px;background:#0b0806b3;backdrop-filter:blur(14px);border:1px solid #ffffff26;border-radius:26px;padding:clamp(20px,3vw,34px)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:14px}
+label{display:grid;gap:7px;font-weight:500;font-size:14px;color:#e6dbcd}
+input,select{font:inherit;font-size:16px;min-height:52px;padding:12px 14px;border-radius:14px;border:1px solid #ffffff2e;background:#ffffff0d;color:var(--bone)}
+select option{color:#111}
+.hp{position:absolute;left:-9999px}
+.err{color:#ffb4a0;font-size:14px;min-height:1em;margin:0}
+.msg{white-space:pre-wrap;background:#00000080;border:1px dashed #ff7a2f88;border-radius:16px;padding:16px;font-size:15px}
+
+footer{border-top:1px solid var(--line);padding:40px max(4vw,16px);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+.seal{border:1px dashed #ff7a2faa;border-radius:12px;padding:10px 14px;color:var(--bone)}.seal b{color:var(--ember2)}
+.note{font-size:13px;color:#8d7f70;margin-top:14px}
+
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+.hero .rv{transition-duration:1.2s}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+
+@media(max-width:960px){.links{display:none}.split,.farm .split,.nights .split,.res .split,.visit{grid-template-columns:minmax(0,1fr)}.polaroid{right:10px}.facts{grid-template-columns:minmax(0,1fr)}.scroll{display:none}}
+@media(max-width:600px){nav{top:52px}.ribbon{font-size:12px}.right .btn{display:none}.marq .t{font-size:24px}.chip{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.marq .t{animation:none!important}.fire-img img{transform:none}}
+@media(prefers-reduced-motion:no-preference){.marq .t{animation:mq 38s linear infinite}@keyframes mq{to{transform:translateX(-100%)}}}
+</style>
+</head>
+<body>
+<div class="ribbon" data-es="Muestra de propuesta hecha por Mejorativa · no es el sitio oficial del restaurante" data-en="Proposal mock-up by Mejorativa · not the restaurant's official site">Muestra de propuesta hecha por Mejorativa · no es el sitio oficial del restaurante</div>
+
+<nav id="nav" aria-label="Principal">
+  <a class="brand" href="#top">LA POSADA <span>BOQUETEÑA</span></a>
+  <div class="links">
+    <a href="#brasa" data-es="La brasa" data-en="The grill">La brasa</a>
+    <a href="#finca" data-es="La finca" data-en="The farm">La finca</a>
+    <a href="#noches" data-es="Noches" data-en="Nights">Noches</a>
+    <a href="#visita" data-es="Visítanos" data-en="Visit">Visítanos</a>
+  </div>
+  <div class="right">
+    <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" id="l-es" aria-pressed="true">ES</button><button type="button" id="l-en" aria-pressed="false">EN</button></div>
+    <a class="btn fire sm" href="#reservar" data-es="Reservar" data-en="Book">Reservar</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img class="poster" src="img/boquete.jpg" alt="">
+  <video id="vid" autoplay muted loop playsinline preload="auto" poster="img/boquete.jpg" aria-hidden="true"><source src="img/hero.mp4" type="video/mp4"></video>
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <div class="in">
+    <div class="kick rv" data-es="Bajo Boquete · Chiriquí · Panamá" data-en="Bajo Boquete · Chiriquí · Panama">Bajo Boquete · Chiriquí · Panamá</div>
+    <h1 class="rv d1"><span data-es="Fuego" data-en="Argentine">Fuego</span> <span class="e" data-es="argentino." data-en="fire.">argentino.</span><br><em data-es="Alma chiricana." data-en="Chiricano soul.">Alma chiricana.</em></h1>
+    <p class="rv d2" data-es="Parrilla a la brasa, pizzería y bar frente a las montañas de Boquete. Lo que sale de nuestra finca llega directo a tu mesa." data-en="Wood-fire grill, pizzeria and bar facing the mountains of Boquete. What grows on our farm goes straight to your table.">Parrilla a la brasa, pizzería y bar frente a las montañas de Boquete. Lo que sale de nuestra finca llega directo a tu mesa.</p>
+    <div class="cta rv d3">
+      <a class="btn fire" href="#reservar" data-es="Reservar mesa" data-en="Book a table">Reservar mesa</a>
+      <a class="btn line" href="tel:+5077309440">+507 730-9440</a>
+      <span class="chip"><b>4.3</b><span class="stars" aria-hidden="true">★★★★☆</span><span data-es="2,282 reseñas en Google" data-en="2,282 Google reviews">2,282 reseñas en Google</span></span>
+    </div>
+  </div>
+  <div class="scroll" aria-hidden="true">SCROLL</div>
+</header>
+
+<div class="marq" aria-hidden="true"><div class="t" id="mq"></div><div class="t" id="mq2"></div></div>
+
+<section class="band" id="brasa">
+  <div class="wrap split">
+    <div class="fire-wrap rv"><div class="fire-img" id="fi">
+      <img src="img/brasa.jpg" alt="" loading="lazy"></div>
+      <figure class="polaroid"><img src="img/parrillada.jpg" alt="Parrillada con chorizo y papas servida en tabla de madera" loading="lazy"><small data-es="De nuestra cocina · @laposadadeboquete" data-en="From our kitchen · @laposadadeboquete">De nuestra cocina · @laposadadeboquete</small></figure>
+    </div>
+    <div>
+      <p class="eyebrow rv" data-es="La brasa manda" data-en="The fire leads">La brasa manda</p>
+      <h2 class="rv d1" data-es="Hecho para compartir" data-en="Made to share">Hecho para compartir</h2>
+      <p class="lead rv d2" data-es="Pide la parrillada al centro, sirve el vino y deja que la noche haga lo suyo." data-en="Order the mixed grill for the table, pour the wine and let the night do the rest.">Pide la parrillada al centro, sirve el vino y deja que la noche haga lo suyo.</p>
+      <div class="menu">
+        <div class="item rv"><span class="dot"></span><h3 data-es="Parrilla argentina" data-en="Argentine grill">Parrilla argentina</h3><p data-es="La especialidad de la casa: cortes y parrillada a la brasa." data-en="The house specialty: cuts and mixed grill over embers.">La especialidad de la casa: cortes y parrillada a la brasa.</p></div>
+        <div class="item rv"><span class="dot"></span><h3 data-es="Pizzería" data-en="Pizzeria">Pizzería</h3><p data-es="Para abrir la mesa mientras empieza la música." data-en="To open the table while the music starts.">Para abrir la mesa mientras empieza la música.</p></div>
+        <div class="item rv"><span class="dot"></span><h3 data-es="Bar y limonadas" data-en="Bar &amp; lemonades">Bar y limonadas</h3><p data-es="Vino y limonadas de la casa: menta y coco." data-en="Wine and house lemonades: mint and coconut.">Vino y limonadas de la casa: menta y coco.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band farm" id="finca">
+  <div class="wrap split">
+    <div class="tall rv"><img src="img/finca.jpg" alt="" loading="lazy"></div>
+    <div>
+      <p class="eyebrow rv" style="color:var(--green)" data-es="Finca La Patrona" data-en="Finca La Patrona">Finca La Patrona</p>
+      <h2 class="rv d1"><span data-es="Del campo" data-en="From our farm">Del campo</span><br><span class="g" data-es="a tu mesa" data-en="to your table">a tu mesa</span></h2>
+      <p class="lead rv d2" data-es="Cultivamos con dedicación y de manera natural, sin químicos. La yuca, el plátano y más salen de nuestra tierra y terminan en tu plato." data-en="We grow with care and naturally, without chemicals. Cassava, plantain and more come from our land and end up on your plate.">Cultivamos con dedicación y de manera natural, sin químicos. La yuca, el plátano y más salen de nuestra tierra y terminan en tu plato.</p>
+      <div class="facts">
+        <div class="fact rv"><b data-es="Natural" data-en="Natural">Natural</b><span data-es="sin químicos" data-en="no chemicals">sin químicos</span></div>
+        <div class="fact rv d1"><b data-es="Propia" data-en="Our own">Propia</b><span data-es="nuestra finca en Chiriquí" data-en="our farm in Chiriquí">nuestra finca en Chiriquí</span></div>
+        <div class="fact rv d2"><b data-es="Directo" data-en="Direct">Directo</b><span data-es="de la tierra a la cocina" data-en="from soil to kitchen">de la tierra a la cocina</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band nights" id="noches">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow rv" data-es="Cuando cae la noche" data-en="When night falls">Cuando cae la noche</p>
+      <h2 class="rv d1" data-es="La casa se mueve" data-en="The house comes alive">La casa se mueve</h2>
+      <div class="nlist">
+        <div class="n rv"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="10" r="4" fill="#ff7a2f"/><path d="M18 15l-4 12 6 4-2 12M18 15l8 8 10-6M20 31l8 12" stroke="#ff7a2f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div><h3 data-es="Clases de salsa" data-en="Salsa classes">Clases de salsa</h3><p data-es="Ven solo o en pareja y aprende a bailar." data-en="Come alone or as a couple and learn to dance.">Ven solo o en pareja y aprende a bailar.</p></div></div>
+        <div class="n rv d1"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 36V10l20-4v26" stroke="#ff7a2f" stroke-width="3" fill="none"/><circle cx="13" cy="36" r="6" fill="#ff7a2f"/><circle cx="33" cy="32" r="6" fill="#ff7a2f"/></svg><div><h3 data-es="Orquesta en vivo" data-en="Live bands">Orquesta en vivo</h3><p data-es="Noches de clásicos y artistas invitados." data-en="Classic-hits nights and guest artists.">Noches de clásicos y artistas invitados.</p></div></div>
+        <div class="n rv d2"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="24" rx="3" stroke="#ff7a2f" stroke-width="3" fill="none"/><path d="M16 42h16M24 34v8" stroke="#ff7a2f" stroke-width="3"/><circle cx="24" cy="22" r="5" fill="#ff7a2f"/></svg><div><h3 data-es="Partidos y eventos" data-en="Games &amp; events">Partidos y eventos</h3><p data-es="Los grandes partidos se viven en pantalla." data-en="Watch the big games on screen.">Los grandes partidos se viven en pantalla.</p></div></div>
+      </div>
+    </div>
+    <div class="tall rv d1"><img src="img/salsa.jpg" alt="" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="band" id="visita" style="padding-top:0">
+  <div class="wrap visit">
+    <div class="card rv">
+      <p class="eyebrow" data-es="Horario" data-en="Opening hours">Horario</p>
+      <table aria-label="Horario"><tbody id="hours"></tbody></table>
+    </div>
+    <div class="card rv d1">
+      <p class="eyebrow" data-es="Dónde estamos" data-en="Find us">Dónde estamos</p>
+      <div class="addr">Av. Central,<br>Bajo Boquete</div>
+      <div class="meta"><span>Chiriquí, Panamá</span><a href="tel:+5077309440">+507 730-9440</a><a href="https://www.instagram.com/laposadadeboquete/">@laposadadeboquete</a></div>
+      <a class="btn fire" href="https://www.google.com/maps/place/?q=place_id:ChIJOeY-9N_spY8R0L7SyFh2_ek" data-es="Cómo llegar" data-en="Get directions">Cómo llegar</a>
+    </div>
+  </div>
+</section>
+
+<section class="band res" id="reservar">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow rv" data-es="Reservas" data-en="Bookings">Reservas</p>
+      <h2 class="rv d1" data-es="Tu mesa junto al fuego" data-en="Your table by the fire">Tu mesa junto al fuego</h2>
+      <p class="lead rv d2" data-es="Tres datos y tu reserva sale lista por WhatsApp. Sin apps, sin comisiones." data-en="Three details and your booking goes out ready on WhatsApp. No apps, no fees.">Tres datos y tu reserva sale lista por WhatsApp. Sin apps, sin comisiones.</p>
+    </div>
+    <form id="f" class="rv d1" novalidate>
+      <div class="row">
+        <label><span data-es="Nombre" data-en="Name">Nombre</span><input id="n" autocomplete="name" required></label>
+        <label><span data-es="Personas" data-en="Guests">Personas</span><select id="p"></select></label>
+      </div>
+      <div class="row">
+        <label><span data-es="Fecha" data-en="Date">Fecha</span><input id="d" type="date" required></label>
+        <label><span data-es="Hora" data-en="Time">Hora</span><input id="t" type="time" value="19:00" required></label>
+      </div>
+      <input class="hp" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label><span id="qlab"></span><input id="q" inputmode="numeric" required></label>
+      <p class="err" id="e" role="alert"></p>
+      <button class="btn fire" type="submit" data-es="Ver mi reserva" data-en="Review my booking">Ver mi reserva</button>
+      <div class="msg" id="m" hidden aria-live="polite"></div>
+      <a class="btn fire" id="wa" hidden href="#" target="_blank" rel="noopener" data-es="Enviar por WhatsApp" data-en="Send on WhatsApp">Enviar por WhatsApp</a>
+      <button class="btn line" type="button" id="cp" hidden data-es="Copiar mensaje" data-en="Copy message">Copiar mensaje</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© La Posada Boqueteña · Bajo Boquete, Chiriquí</div>
+    <div class="seal"><b>Muestra</b> hecha por Mejorativa · mejorativa.com</div>
+  </div>
+  <div class="wrap"><p class="note" data-es="Datos tomados de su ficha de Google y su Instagram (2 dic 2026). Las imágenes de ambiente se generaron para esta muestra; en la web final van fotos reales del restaurante." data-en="Details from their Google listing and Instagram (Dec 2, 2026). Mood images were generated for this mock-up; the live site uses the restaurant's real photos.">Datos tomados de su ficha de Google y su Instagram (2 dic 2026). Las imágenes de ambiente se generaron para esta muestra; en la web final van fotos reales del restaurante.</p></div>
+</footer>
+
+<script>
+{
+const H=[["Lunes","Monday",null],["Martes","Tuesday","11:30 a. m. – 10:00 p. m."],["Miércoles","Wednesday","11:30 a. m. – 10:00 p. m."],["Jueves","Thursday","11:30 a. m. – 10:00 p. m."],["Viernes","Friday","11:30 a. m. – 11:00 p. m."],["Sábado","Saturday","11:00 a. m. – 11:30 p. m."],["Domingo","Sunday","11:30 a. m. – 10:30 p. m."]];
+const MQ={es:["Parrilla","Pizzería","Bar","Salsa","Orquesta","Finca La Patrona","Boquete"],en:["Grill","Pizzeria","Bar","Salsa","Live music","Finca La Patrona","Boquete"]};
+let L='es';const $=id=>document.getElementById(id);
+const today=(new Date().getDay()+6)%7;
+const drawH=()=>{$('hours').innerHTML=H.map((h,i)=>`<tr${i===today?' class="today"':''}><td>${L==='es'?h[0]:h[1]}</td><td>${h[2]||(L==='es'?'Cerrado':'Closed')}</td></tr>`).join('')};
+const drawM=()=>{const s=MQ[L].concat(MQ[L]).map(w=>`<span>${w}</span>`).join('');$('mq').innerHTML=s;$('mq2').innerHTML=s};
+$('p').innerHTML=Array.from({length:12},(_,i)=>`<option>${i+1}</option>`).join('');$('p').value='2';
+const di=$('d');di.min=new Date().toISOString().slice(0,10);di.value=di.min;
+let a=0,b=0;const newQ=()=>{a=2+Math.floor(Math.random()*7);b=1+Math.floor(Math.random()*8);$('qlab').textContent=(L==='es'?'Verificación: ¿cuánto es ':'Quick check: what is ')+a+' + '+b+'?';$('q').value=''};
+const setL=l=>{L=l;document.documentElement.lang=l;document.querySelectorAll('[data-es]').forEach(el=>{el.textContent=el.dataset[l]});$('l-es').setAttribute('aria-pressed',l==='es');$('l-en').setAttribute('aria-pressed',l==='en');drawH();drawM();newQ();try{localStorage.setItem('lpb-lang',l)}catch(x){}};
+$('l-es').addEventListener('click',()=>setL('es'));$('l-en').addEventListener('click',()=>setL('en'));
+const f=$('f'),m=$('m'),e=$('e'),cp=$('cp');
+f.addEventListener('submit',ev=>{ev.preventDefault();e.textContent='';if($('hp').value)return;
+  const n=$('n').value.trim();if(!n||!di.value){e.textContent=L==='es'?'Escribe tu nombre y la fecha.':'Please add your name and date.';return}
+  const wd=(new Date(di.value+'T12:00').getDay()+6)%7;if(!H[wd][2]){e.textContent=L==='es'?'Los lunes estamos cerrados. Elige otro día.':'We are closed on Mondays. Please pick another day.';return}
+  if(+$('q').value!==a+b){e.textContent=L==='es'?'La verificación no coincide. Prueba de nuevo.':'That check did not match. Try again.';newQ();return}
+  const txt=L==='es'?`Hola, La Posada Boqueteña. Quiero reservar una mesa.\nNombre: ${n}\nPersonas: ${$('p').value}\nFecha: ${di.value}\nHora: ${$('t').value}\n(vengo de la web)`:`Hello, La Posada Boqueteña. I'd like to book a table.\nName: ${n}\nGuests: ${$('p').value}\nDate: ${di.value}\nTime: ${$('t').value}\n(from the website)`;
+  m.textContent=txt;m.hidden=false;const wa=$('wa');wa.href='https://wa.me/50763787890?text='+encodeURIComponent(txt);wa.hidden=false;cp.hidden=false;cp.dataset.txt=txt;newQ()});
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(cp.dataset.txt);cp.textContent=L==='es'?'Copiado':'Copied'}catch(x){cp.textContent=L==='es'?'No se pudo copiar':'Could not copy'}});
+const nav=$('nav');const onS=()=>nav.classList.toggle('solid',scrollY>60);addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.rv,#fi').forEach(el=>io.observe(el));
+requestAnimationFrame(()=>document.querySelectorAll('.hero .rv').forEach(el=>el.classList.add('on')));
+const v=$('vid');v.addEventListener('error',()=>{v.remove()},true);try{const pr=v.play();pr&&pr.catch(()=>{})}catch(x){}
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const c=$('sparks'),g=c.getContext('2d');let W=0,Hh=0,P=[];
+const size=()=>{const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;Hh=r.height;c.width=W*d;c.height=Hh*d;g.setTransform(d,0,0,d,0,0)};
+const ro=new ResizeObserver(size);ro.observe(c);size();
+const spawn=()=>({x:W*(.25+Math.random()*.6),y:Hh+10,vx:(Math.random()-.3)*.6,vy:-(.6+Math.random()*1.6),r:.6+Math.random()*1.8,l:0,m:160+Math.random()*220});
+const tick=()=>{g.clearRect(0,0,W,Hh);if(P.length<70)P.push(spawn());
+  P=P.filter(p=>{p.l++;p.x+=p.vx+Math.sin(p.l/30)*.3;p.y+=p.vy;const k=1-p.l/p.m;if(k<=0)return false;g.beginPath();g.arc(p.x,p.y,p.r,0,7);g.fillStyle=`rgba(255,${140+Math.floor(80*k)},60,${k*.9})`;g.shadowBlur=10;g.shadowColor='#ff7a2f';g.fill();return true});
+  requestAnimationFrame(tick)};
+if(!red)tick();
+let s='es';try{s=localStorage.getItem('lpb-lang')||'es'}catch(x){}
+setL(s);
+}
+</script>
+</body>
+</html>
