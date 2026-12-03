@@ -46,6 +46,11 @@ Seis cosas que debe tener un taller para que tu equipo presente mejor desde la s
 Capacitación en IA para empresas en Panamá: qué enseñar primero
 
 Uso responsable, criterio para decidir y cómo medir si de verdad ayudó.](https://mejorativa.com/guias/capacitacion-ia-empresas/)
+[### Presentaciones
+
+Cómo responder preguntas difíciles en una presentación
+
+Anticipa, haz una pausa, responde corto y vuelve a tu mensaje. Y qué hacer si no sabes.](https://mejorativa.com/guias/preguntas-dificiles/)
 
 ## Para empresas: propuestas en PDF
 
