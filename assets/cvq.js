@@ -234,17 +234,17 @@
     var n = diag.nombre_detectado || 'Tu nombre';
     var cargo = diag.cargo_objetivo_inferido || 'El cargo que buscas';
     var mu = diag.muestra || {};
-    var linea = mu.reescrito ? fmt(mu.reescrito) : '';
+    var linea = Boolean(mu.reescrito || mu.recortado);
     var raya = function (w) { return '<span class="cvp-r" style="width:' + w + '%"></span>'; };
     var h = '<div class="cvprev"><span class="label">Tu hoja de vida nueva</span><h3>Así empieza tu CV operado.</h3>';
     if (mu.original) h += '<p class="cvp-hoy">Hoy tu CV dice: <q>' + esc(mu.original) + '</q></p>';
     h += '<div class="cvp-hoja" aria-label="Vista previa de tu hoja de vida nueva"><p class="cvp-nom">' + esc(n) + ' <span class="cvp-bl">' + raya(38) + '</span></p>'
       + '<p class="cvp-tit">' + esc(cargo) + '</p><div class="cvp-bl cvp-con">' + raya(70) + '</div>'
       + '<p class="cvp-sec">Perfil</p><div class="cvp-bl">' + raya(96) + raya(92) + raya(64) + '</div>'
-      + '<p class="cvp-sec">Experiencia</p>' + (linea ? '<p class="cvp-lin">• ' + linea + '</p>' : '') + '<div class="cvp-bl">' + raya(94) + raya(88) + raya(90) + raya(58) + '</div>'
+      + '<p class="cvp-sec">Experiencia</p>' + (linea ? '<p class="cvp-lin cvp-lin-lock">' + ICO.lock + '<span>Tu primera línea ya está reescrita. La ves en tu informe.</span></p>' : '') + '<div class="cvp-bl">' + raya(94) + raya(88) + raya(90) + raya(58) + '</div>'
       + '<p class="cvp-sec">Formación</p><div class="cvp-bl">' + raya(80) + raya(52) + '</div>'
       + '<a class="cvp-sello" href="#pay-ir">' + ICO.lock + '<span>Tu CV completo, en Word · ' + precioTxt(precio) + '</span></a></div>'
-      + '<p class="cvp-nota">Donde veas <span class="ph">[corchetes]</span>, va tu dato real. En el informe operamos todas tus líneas, no solo esta.</p></div>';
+      + '<p class="cvp-nota">En tu informe operamos todas tus líneas, con tu propio texto.</p></div>';
     return h;
   }
 
@@ -262,13 +262,24 @@
     items.push('Tu receta para las próximas 48 horas');
     return items;
   }
+  // Cuánto trae el informe, con los números de este CV (dic. 2026): va justo debajo del puntaje.
+  function conteosInforme(co) {
+    co = co || {};
+    var c = [];
+    if (num(co.mejoras)) c.push('<li><b>' + num(co.mejoras) + '</b><span>mejoras concretas</span></li>');
+    if (num(co.logros_por_reescribir)) c.push('<li><b>' + num(co.logros_por_reescribir) + '</b><span>logros reescritos</span></li>');
+    if (num(co.alertas_zona_roja)) c.push('<li><b>' + num(co.alertas_zona_roja) + '</b><span>alertas de zona roja</span></li>');
+    if (num(co.palabras_clave_faltantes)) c.push('<li><b>' + num(co.palabras_clave_faltantes) + '</b><span>palabras clave que te faltan</span></li>');
+    if (!c.length) return '';
+    return '<div class="conteos"><p class="conteos-t">Tu informe completo trae, para este CV:</p><ul>' + c.join('') + '</ul></div>';
+  }
   function bloqueLocked(co) {
     var items = itemsInforme(co);
     return '<div class="locked"><h3>Tu informe completo trae' + (num((co || {}).mejoras) ? ' ' + num(co.mejoras) + ' mejoras concretas' : '') + ':</h3><ul>' + items.slice(0, 4).map(function (t) { return '<li>' + ICO.lock + '<span>' + esc(t) + '</span></li>'; }).join('') + '</ul>' + (items.length > 4 ? '<details class="locked-mas"><summary>Y ' + (items.length - 4) + ' cosas más</summary><ul>' + items.slice(4).map(function (t) { return '<li>' + ICO.lock + '<span>' + esc(t) + '</span></li>'; }).join('') + '</ul></details>' : '') + '</div>';
   }
   // Bloque de pago: lo usan el diagnóstico gratis y el camino directo al informe (dic. 2026).
   function bloquePago(precio, titulo, ejNota) {
-    return '<div class="pay" id="pay"><span class="label" style="color:#A9B6CB">Informe completo</span><h3>' + esc(titulo || 'Tu informe completo te espera.') + '</h3><div class="price" id="pay-ir">' + precioTxt(precio) + '<small>pago único · sin suscripción</small></div>' + (ofertaActual ? '<p class="oferta-nota">Precio especial que te llegó por correo, hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="precio-local" hidden></p><p class="pay-lead"><b>Te llevas tu hoja de vida nueva, en formato Harvard y en Word.</b> La ajustas con tus datos y la envías. Te llega en minutos, aquí mismo y a tu correo.</p><div id="pay-body"></div>'
+    return '<div class="pay" id="pay"><span class="label" style="color:#A9B6CB">Informe completo</span><h3>' + esc(titulo || 'Tu informe completo te espera.') + '</h3><div class="price" id="pay-ir">' + precioTxt(precio) + '<small>pago único · sin suscripción</small></div>' + (ofertaActual ? '<p class="oferta-nota">Precio especial que te llegó por correo, hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="precio-local" hidden></p><p class="pay-lead"><b>Te llevas tu hoja de vida nueva, en formato Harvard y en Word.</b> La ajustas con tus datos y la envías. Te llega en minutos, aquí mismo y a tu correo.</p><p class="pay-24">⏳ Por tu privacidad, tu CV y este diagnóstico se borran en 24 horas.</p><div id="pay-body"></div>'
       + '<p class="pay-ayuda">¿Se te complicó el pago? <a href="https://wa.me/' + esc(C.whatsapp || '50763454868') + '?text=' + encodeURIComponent('Hola Miguel, quiero pagar mi informe de CV en el Quirófano y se me complicó el pago.') + '" target="_blank" rel="noopener" data-ayuda-pago>Escríbeme por WhatsApp</a> y lo resolvemos.</p>'
       + '<p class="fine-w">Al pagar aceptas los <a href="' + ASSETS + '../terminos/" target="_blank" rel="noopener">términos</a>. ' + GARANTIA + '</p><p class="pay-ej"><a href="' + ASSETS + '../cv-en-el-quirofano/informe/?ejemplo=1#ejemplo" target="_blank" rel="noopener">Mira un informe de ejemplo</a> <span>(' + esc(ejNota || 'se abre en otra pestaña; tu diagnóstico sigue aquí') + ')</span></p></div>';
   }
@@ -290,14 +301,17 @@
     var h = '';
     h += '<span class="label">Diagnóstico listo</span>';
     h += '<h2 id="h-diag" tabindex="-1">' + (n ? esc(n) + ', este' : 'Este') + ' es tu diagnóstico.<span class="soft">Lo que vio el quirófano en tu hoja de vida.</span></h2>';
-    h += '<div class="result-head" style="margin-top:24px">' + ring(diag.puntaje_global) + '<div><p class="verdict">' + esc(diag.veredicto) + '</p>' + (diag.lo_que_funciona ? '<p class="good"><b>Lo que ya funciona:</b> ' + esc(diag.lo_que_funciona) + '</p>' : '') + '</div></div>';
+    // Diagnóstico corto (aprobado por Miguel el 4 dic 2026): puntaje, veredicto, cuánto trae el informe y solo los
+    // títulos de los hallazgos. El porqué de cada hallazgo y la línea reescrita quedan para el informe de pago.
+    h += '<div class="result-head" style="margin-top:24px">' + ring(diag.puntaje_global) + '<div><p class="verdict">' + esc(diag.veredicto) + '</p></div></div>';
+    h += conteosInforme(co);
     // Orden de la pantalla (dic. 2026): puntaje, compra, hallazgos, tu CV nuevo, lo que trae y pago. En el celular el
     // precio quedaba en la sexta de nueve pantallas y 96 de 180 personas nunca lo vieron; los exámenes en detalle y el
     // «por qué vale la pena» pasan abajo, plegados.
     var cta = function (extra) { return '<div class="cta-buy' + (extra ? ' ' + extra : '') + '"><a class="btn gold cta-big" href="#pay-ir"><span>Quiero mi informe completo · ' + precioTxt(precio) + '</span> <span class="arr"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span></a><p class="precio-local cta-local" hidden></p>' + (ofertaActual ? '<p class="cta-oferta">Precio especial hasta el ' + esc(ofertaHasta()) + '.</p>' : '') + '<p class="cta-valor">Te llevas tu hoja de vida nueva en Word, lista para ajustar y enviar, y cada error arreglado con tu propio texto.</p><blockquote class="cta-testimonio" style="margin:16px 0 0;padding:10px 14px;border-left:3px solid currentColor;font-style:italic;font-size:.95rem;line-height:1.45">“Llevaba casi tres años buscando empleo. Con mi nuevo currículum me empezaron a llamar.”<cite style="display:block;margin-top:6px;font-style:normal;font-weight:700;font-size:.85rem">Enrique Cajar, usuario de CV en el Quirófano</cite></blockquote><p class="cta-fomo">⏳ Por tu privacidad, tu diagnóstico se borra en 24 horas. Si pides tu informe hoy, te llega al correo en minutos.</p></div>'; };
     h += cta();
     h += '<h3 style="margin-top:30px">Lo que hoy te está costando entrevistas</h3><div class="finds">' + (diag.hallazgos_gratis || []).map(function (f) {
-      return '<div class="find"><span class="sev ' + esc(f.severidad) + '">' + esc(f.severidad) + '</span><div><b>' + esc(f.titulo) + '</b>' + (f.detalle ? '<p>' + esc(f.detalle) + '</p>' : '') + '<p class="find-lock">' + ICO.lock + '<span>El arreglo, escrito con tu propio texto: en tu informe.</span></p></div></div>';
+      return '<div class="find"><span class="sev ' + esc(f.severidad) + '">' + esc(f.severidad) + '</span><div><b>' + esc(f.titulo) + '</b><p class="find-lock">' + ICO.lock + '<span>Por qué te resta y cómo arreglarlo con tu propio texto: en tu informe.</span></p></div></div>';
     }).join('') + '</div>';
     h += vistaCV(diag, precio);
     // Bloque de pago, con ayuda por WhatsApp si algo se traba (dic. 2026: de 18 órdenes de pago, se cobró 1).
@@ -308,10 +322,6 @@
       + '<div class="guardar-f"><label for="g-correo" class="g-sr">Tu correo</label><input type="email" id="g-correo" autocomplete="email" inputmode="email" maxlength="200" placeholder="tucorreo@gmail.com"><button class="btn sm" type="button" id="g-enviar">Envíame mi diagnóstico</button></div>'
       + '<label class="check g-nov"><input type="checkbox" id="g-nov"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="t">También quiero recibir novedades y ofertas de Mejorativa, por correo y en redes sociales.</span></label>'
       + '<p class="g-msg" id="g-msg" role="status" aria-live="polite" hidden></p></div>';
-    h += '<details class="mas-diag"><summary>Ver tus 3 exámenes y los 7 latidos en detalle</summary>';
-    if (diag.cargo_objetivo_inferido) h += '<p class="aim">Lo leí pensando en: <b>' + esc(diag.cargo_objetivo_inferido) + '</b></p>';
-    h += examenes(diag.examenes);
-    h += '<div class="beats"><div class="dots" aria-hidden="true">' + lat.map(function (l) { return '<i class="' + esc(l.cumple) + '" title="Latido ' + num(l.id) + '"></i>'; }).join('') + '</div><span>' + (si ? 'Cumples <b>' + si + ' de 7</b> latidos completos. El informe te dice cómo cumplir los demás.' : 'Hoy tu CV no cumple <b>ninguno de los 7 latidos</b> completo. Todos tienen arreglo y el informe te dice cómo.') + '</span></div></details>';
     h += '<details class="mas-diag why"><summary>Por qué confiar en el informe</summary><div class="why-grid">' + [
       ['Experiencia humana detrás', 'El método lo armé yo, Miguel Capuro, revisando hojas de vida reales en vivo y con lo que dicen los reclutadores. La IA aplica ese mismo criterio a tu hoja de vida.'],
       ['Más de 60 reglas', 'Cada línea de tu CV pasa por las mismas reglas que uso en mi taller CV en el Quirófano: la guía de Harvard, lo que buscan los reclutadores en tu país y los datos que la ley no permite pedirte.'],
@@ -727,7 +737,7 @@
       var BTN = directo ? '«Quiero el informe completo de una vez»' : '«Ver mi diagnóstico gratis»';
       var x = datos();
       paso('toco_ver');
-      if (directo) track('cv_directo_toco');
+      if (directo) { track('cv_directo_toco'); paso('toco_directo'); }
       if (!cv) { paso('bloqueo', 'sin_cv'); abrirMas(); alerta('#e-cv', ''); alerta('#e-cv1', 'Te falta el paso 1: sube tu CV, pega su texto o elige «Lo hago después» y te mando el enlace al correo.'); senalar(drop); return; }
       if (!$('#c-ok').checked) { paso('bloqueo', 'sin_autorizacion'); alerta('#e-cv', 'Te falta un toque: marca la casilla de autorización y vuelve a tocar ' + BTN + '.'); senalar($('#c-ok').closest('.check')); return; }
       var li = x.li_url.trim();
@@ -822,7 +832,11 @@
       medirInteres(ses);
       montarBarraCompra(ses, precio);
       // Quien eligió el camino directo ya dijo «lo quiero»: cuenta igual que tocar el botón de compra.
-      if (directo) { var bq = $('#cta-fija'); if (bq && bq._marcar) bq._marcar(); }
+      if (directo) {
+        var bq = $('#cta-fija'); if (bq && bq._marcar) bq._marcar();
+        // Se cuenta en el panel como «llegó al pago por el camino directo» (dic. 2026). Umami no está cargado en el sitio.
+        if (!DEMO) api('/api/interes', { method: 'POST', body: { id: ses.id, key: ses.key, que: 'directo' } }).catch(function () { /* medir nunca rompe nada */ });
+      }
       var ay = $('#diag-body [data-ayuda-pago]');
       if (ay) ay.addEventListener('click', function () { track('cv_ayuda_pago'); });
     }

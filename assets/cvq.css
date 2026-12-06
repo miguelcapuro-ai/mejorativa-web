@@ -621,3 +621,13 @@ body:has(#p-diag[hidden]) .cta-fija{display:none!important}
 .pt-directo .btn.gold{background:var(--gold-bright);box-shadow:none}
 .pt-directo small{display:block;margin:8px auto 0;max-width:34em;font-size:.85rem;line-height:1.45;color:var(--muted)}
 .directo-punt{margin:14px 0 20px;font-size:1.05rem;line-height:1.5}
+/* Diagnóstico corto (dic. 2026): conteos de lo que trae el informe, línea reescrita bloqueada y aviso de 24 h junto al pago. */
+.conteos{margin:18px 0 6px;padding:16px 18px;border-radius:14px;background:rgba(19,48,90,.06)}
+.conteos-t{margin:0 0 10px;font-weight:700;font-size:.95rem}
+.conteos ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.conteos li{display:flex;flex-direction:column;gap:2px}
+.conteos li b{font-size:1.7rem;line-height:1.1}
+.conteos li span{font-size:.88rem;line-height:1.3;color:var(--muted)}
+.cvp-lin-lock{display:flex;gap:8px;align-items:flex-start;font-size:.9rem;font-style:italic;opacity:.85}
+.cvp-lin-lock svg{width:16px;height:16px;flex:none;margin-top:3px}
+.pay-24{margin:10px 0 0;font-size:.92rem;line-height:1.45;color:#E8EDF5}
