@@ -170,7 +170,7 @@ Grupo de hasta 10 personas
 
 [Pedir propuesta](https://wa.me/50763454868?text=Hola%20Miguel%2C%20me%20interesa%20el%20plan%20Integral%20de%20Negociar%20sin%20Romper.)
 
-[Descarga la propuesta en PDF](https://mejorativa.com/propuestas/mejorativa-propuesta-negociar-sin-romper.pdf) (5 páginas, para compartir con tu equipo o con compras)
+[Descarga la propuesta en PDF](https://mejorativa.com/propuestas/mejorativa-propuesta-negociar-sin-romper.pdf) (4 páginas, para compartir con tu equipo o con compras)
 
 **¿No sabes cuál elegir?** La mayoría de los equipos empieza por el Intensivo. Precios en USD, más ITBMS, para programas contratados hasta el 31 de diciembre de 2026. El precio final depende del plan y del tamaño del grupo: escríbeme y te envío la propuesta con fechas.
 

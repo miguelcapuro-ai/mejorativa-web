@@ -148,7 +148,7 @@ por persona · desde USD 1,200 por grupo de 6
 - Las grabaciones son solo para el aprendizaje de cada participante: se le entregan a él y no se comparten con la empresa sin su consentimiento.
 - Seguimiento por WhatsApp o por el canal que prefiera tu empresa (Teams o correo).
 
-[Descarga la propuesta en PDF](https://mejorativa.com/propuestas/mejorativa-propuesta-presentar-sin-aburrir.pdf) (5 páginas, para compartir con tu equipo o con compras)
+[Descarga la propuesta en PDF](https://mejorativa.com/propuestas/mejorativa-propuesta-presentar-sin-aburrir.pdf) (4 páginas, para compartir con tu equipo o con compras)
 
 Precios en USD, más ITBMS, para programas contratados hasta el 31 de diciembre de 2026. Al contratar, autorizas a Mejorativa a mencionar a tu empresa como referencia, sin compartir información confidencial.
 

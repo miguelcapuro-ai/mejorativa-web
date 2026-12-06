@@ -56,13 +56,13 @@ Anticipa, haz una pausa, responde corto y vuelve a tu mensaje. Y qué hacer si n
 
 Para compartir con tu equipo o con compras: método, jornada, retorno estimado, precios y condiciones.
 
-[### PDF · 5 páginas
+[### PDF · 4 páginas
 
 Negociar sin Romper
 
 Desde USD 1,490 más ITBMS por grupo.](https://mejorativa.com/propuestas/mejorativa-propuesta-negociar-sin-romper.pdf)
-[### PDF · 5 páginas
+[### PDF · 4 páginas
 
-Presentar sin Aburrir
+Presentar para Decidir
 
-USD 200 por persona más ITBMS, grupos de 6 a 8.](https://mejorativa.com/propuestas/mejorativa-propuesta-presentar-sin-aburrir.pdf)
+Desde USD 1,490 más ITBMS por grupo.](https://mejorativa.com/propuestas/mejorativa-propuesta-presentar-sin-aburrir.pdf)
