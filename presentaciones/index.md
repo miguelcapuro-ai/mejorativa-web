@@ -14,7 +14,7 @@ Presentaciones que se alargan. Temas que vuelven a la agenda porque “no quedó
 
 Desde USD 1,490 + ITBMS por grupo 1 o 2 sesiones de 4 horas Grupos de hasta 8 o 10 En tu sede o virtual i-STAR-I y Pirámide Minto
 
-[Pedir fechas por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Presentar%20para%20Decidir%20en%20mi%20empresa.)
+[Pedir propuesta por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Presentar%20para%20Decidir%20en%20mi%20empresa.)
 [Ver planes y precios](https://mejorativa.com/presentaciones/#planes)
 
 Lo que trabajamos
@@ -58,6 +58,20 @@ Abrir con la conclusión ante quien decide, con la Pirámide Minto.
 3
 
 Responder preguntas difíciles sin perder el hilo ni la calma.
+
+Míralo en una lámina
+
+## La misma reunión, dos láminas. Una informa. La otra pide una decisión.
+
+Hoy necesitamos su aprobación para arrancar la fase 1.
+
+1. *Inspiración* Cada semana se nos enfrían clientes que ya habían dicho que sí.
+2. *Situación* Las ventas viven en tres hojas distintas y nadie ve el pedido completo.
+3. *Acciones* Unificar el registro en un solo sistema, en dos fases.
+4. *Resultados* Un solo lugar para seguir cada pedido, de la venta a la entrega.
+5. *Invitación* Aprobar hoy la fase 1 para empezar este mes.
+
+Ejemplo ilustrativo. En la sala lo construyes con un caso real de tu empresa.
 
 La jornada
 
@@ -153,9 +167,9 @@ Grupo de hasta 8 personas · aprox. USD 436 por persona
 
 [Descarga la propuesta en PDF](https://mejorativa.com/propuestas/mejorativa-propuesta-presentar-sin-aburrir.pdf) (4 páginas, para compartir con tu equipo o con compras)
 
-**¿No sabes cuál elegir?** El Intensivo es el que recomiendo: el hábito se forma entre las dos sesiones. Tarifas por grupo completo, en USD, más ITBMS, vigentes para jornadas realizadas en el primer semestre de 2027. Los grupos son pequeños porque cada participante presenta varias veces.
+**¿No sabes cuál elegir?** El Intensivo es el que recomendamos: el hábito se forma entre las dos sesiones. Tarifas por grupo completo, en USD, más ITBMS, vigentes para jornadas realizadas en el primer semestre de 2027. Los grupos son pequeños porque cada participante presenta varias veces.
 
-### Condiciones
+Condiciones de contratación
 
 Formato in-house: tu empresa pone el salón, internet, proyector, audio y coffee breaks. También disponible en formato virtual, con dinámicas diseñadas para que todos participen.
 
@@ -239,11 +253,11 @@ No. Trabajamos cómo tu gente entrega un mensaje: estructura, presencia y respue
 
 ¿Cuánto cuesta?
 
-Desde USD 1,490 más ITBMS por grupo, con el plan Express de una sesión de 4 horas para hasta 10 personas. El Intensivo, el que recomiendo, va desde USD 2,290 y el Integral desde USD 3,490. Son tarifas por grupo completo, vigentes para jornadas del primer semestre de 2027.
+Desde USD 1,490 más ITBMS por grupo, con el plan Express de una sesión de 4 horas para hasta 10 personas. El Intensivo, el que recomendamos, va desde USD 2,290 y el Integral desde USD 3,490. Son tarifas por grupo completo, vigentes para jornadas del primer semestre de 2027.
 
 ¿Qué plan me conviene?
 
-El Intensivo es el que recomiendo: dos sesiones con dos semanas de práctica entre ambas, que es donde se forma el hábito. El Express cubre estructura y presencia en una sola sesión, y el Integral suma una sesión 1 a 1 para cada participante.
+El Intensivo es el que recomendamos: dos sesiones con dos semanas de práctica entre ambas, que es donde se forma el hábito. El Express cubre estructura y presencia en una sola sesión, y el Integral suma una sesión 1 a 1 para cada participante.
 
 ¿Por qué el plan recomendado tiene dos sesiones?
 
@@ -251,7 +265,7 @@ Porque el hábito se forma entre sesiones. Durante 2 semanas cada participante c
 
 ¿Es presencial o virtual?
 
-Los dos. Voy a tu sede o lo hacemos en formato virtual, con dinámicas diseñadas para que todos participen.
+Los dos. Vamos a tu sede o lo hacemos en formato virtual, con dinámicas diseñadas para que todos participen.
 
 ¿Quién ve las grabaciones?
 
@@ -297,8 +311,10 @@ Siguiente paso
 
 ## Hablemos. Presentar es lograr que el otro decida.
 
-Escríbeme y te propongo fechas.
+Escríbenos y te proponemos fechas.
 
-[Pedir fechas por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Presentar%20para%20Decidir%20en%20mi%20empresa.) [+507 6345-4868](https://wa.me/50763454868)
+[Pedir propuesta por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Presentar%20para%20Decidir%20en%20mi%20empresa.) [Pedir propuesta por correo](mailto:miguelcapuro@mejorativa.com?subject=Propuesta%20de%20Presentar%20para%20Decidir&body=Hola%2C%20equipo%20de%20Mejorativa%3A%0A%0AEmpresa%3A%0ACantidad%20de%20personas%3A%0AFechas%20o%20mes%20tentativo%3A%0ALo%20que%20queremos%20lograr%3A%0A%0AGracias.)
+
+[+507 6345-4868](https://wa.me/50763454868)
 [miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
 [@mejorativa](https://www.instagram.com/mejorativa/)

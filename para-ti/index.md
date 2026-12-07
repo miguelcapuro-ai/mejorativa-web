@@ -6,6 +6,8 @@ URL: https://mejorativa.com/para-ti/
 
 # Para ti. Tu próxima entrevista, negociación o presentación, mejor preparada.
 
+## Opciones para ti
+
 [### CV en el Quirófano
 
 Mira lo que ve el reclutador
@@ -34,13 +36,6 @@ Pruébalo hoy
 Guías con ejercicios para negociar, pedir un aumento y presentar ante la junta directiva.
 
 Ver recursos](https://mejorativa.com/recursos/)
-[### Tienda
-
-Llévala puesta
-
-Camisetas y sudaderas con las frases de Mejorativa.
-
-Ir a la tienda](https://tienda.mejorativa.com)
 [### Comunidad
 
 Una frase por semana
@@ -48,6 +43,13 @@ Una frase por semana
 Un ejercicio corto cada semana y el aviso de los talleres antes que nadie.
 
 Unirme](https://mejorativa.com/comunidad/)
+[### Tienda
+
+Llévala puesta
+
+Camisetas y sudaderas con las frases de Mejorativa.
+
+Ir a la tienda](https://tienda.mejorativa.com)
 
 Siguiente paso
 

@@ -6,11 +6,11 @@ URL: https://mejorativa.com/empresas/
 
 Capacitación in-house para empresas en Panamá
 
-# Voy a tu empresa.
+# Vamos a tu empresa.
 
 Tu capacitación se diseña con los casos reales de tu equipo.
 
-Llevo a tu sede talleres de negociación, presentaciones efectivas, comunicación y trabajo en equipo, diseñados con los casos reales de tu gente. Primero escucho, después diseñamos juntos y luego lo vivimos en sala.
+Llevamos a tu sede talleres de negociación, presentaciones efectivas, comunicación y trabajo en equipo, diseñados con los casos reales de tu gente. Primero escuchamos, después diseñamos juntos y luego lo vivimos en sala.
 
 Desde USD 1,490 + ITBMS por grupo En tu sede o virtual Medias jornadas Grupos reducidos
 
@@ -110,17 +110,17 @@ Más allá de la sala
 
 ## Lo dicen ellos. Tal cual lo escribieron en Google.
 
-> Los casos de la vida real ayudaron a abrir la perspectiva a la negociación para darle a la contraparte lo que quiere en mis términos.
+> Excelente el trabajo y presentación de Miguel y el equipo.
 
- **Zeylineth C.** Reseña en Google
+ **Federico V.** Reseña en Google
 
-> Te permite entender que muchas veces solo manejas una pequeña parte del problema.
+> Muy dinámico y muy sincero.
 
- **Omar G.** Reseña en Google
+ **Jaime E.** Reseña en Google
 
-> Ejemplos claros y cotidianos que nos invitan a reflexionar.
+> Se recomienda al 1000 porciento.
 
- **Safety Garage** Reseña en Google
+ **Jonathan V.** Reseña en Google
 
  [**Faustino** Participante de Negociar sin Romper *“Nadie vuelve a lo que no le sirvió.” Mira lo que se llevó.*
 
@@ -133,7 +133,7 @@ Más allá de la sala
 
 ¿Cuánto cuesta?
 
-Negociar sin Romper y Presentar para Decidir van desde USD 1,490 más ITBMS por grupo, con el plan Express de 4 horas. El plan recomendado (Intensivo) va desde USD 2,290. Inteligencia artificial y consultoría se cotizan según el alcance. Escríbeme por WhatsApp o por correo y te envío la propuesta con fechas.
+Negociar sin Romper y Presentar para Decidir van desde USD 1,490 más ITBMS por grupo, con el plan Express de 4 horas. El plan recomendado (Intensivo) va desde USD 2,290. Inteligencia artificial y consultoría se cotizan según el alcance. Escríbenos por WhatsApp o por correo y te enviamos la propuesta con fechas.
 
 ¿Dónde se hacen las capacitaciones?
 
@@ -165,6 +165,8 @@ En español.
 
 Tu próxima conversación puede cambiar el rumbo de tu equipo. Empecemos por esta.
 
-[Hablemos por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20conversar%20sobre%20c%C3%B3mo%20Mejorativa%20puede%20ayudarme.) [+507 6345-4868](https://wa.me/50763454868)
+[Pedir propuesta por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20conversar%20sobre%20c%C3%B3mo%20Mejorativa%20puede%20ayudarme.) [Pedir propuesta por correo](mailto:miguelcapuro@mejorativa.com?subject=Propuesta%20de%20una%20capacitaci%C3%B3n%20in-house&body=Hola%2C%20equipo%20de%20Mejorativa%3A%0A%0AEmpresa%3A%0ACantidad%20de%20personas%3A%0AFechas%20o%20mes%20tentativo%3A%0ALo%20que%20queremos%20lograr%3A%0A%0AGracias.)
+
+[+507 6345-4868](https://wa.me/50763454868)
 [miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
 [@mejorativa](https://www.instagram.com/mejorativa/)

@@ -1,4 +1,4 @@
-# Comunidad Mejorativa: una frase y un ejercicio por semana | Mejorativa
+# Comunidad Mejorativa: una frase y un ejercicio por semana
 
 URL: https://mejorativa.com/comunidad/
 
@@ -12,7 +12,7 @@ URL: https://mejorativa.com/comunidad/
 
 El ejercicio de esta semana
 
-### ¿Qué estás normalizando?
+## ¿Qué estás normalizando?
 
 Elige una cosa de tu trabajo que "siempre ha sido así": una reunión que nadie disfruta, un reporte que nadie lee, una conversación que se pospone.
 

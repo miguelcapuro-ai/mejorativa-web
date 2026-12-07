@@ -10,11 +10,11 @@ Capacitación y consultoría en inteligencia artificial para empresas en Panamá
 
 Todos en tu empresa están usando IA. ¿Sabes cuánto estás gastando? ¿Sabes cuál es el retorno? ¿Sabes cuál es el riesgo?
 
-Formo a tu equipo para que gobierne la inteligencia artificial por su cuenta. Saber dónde están, decidir qué vale la pena, medir los beneficios y poner reglas claras de uso. Cuando terminamos, esa capacidad se queda en tu empresa.
+Formamos a tu equipo para que gobierne la inteligencia artificial por su cuenta. Saber dónde están, decidir qué vale la pena, medir los beneficios y poner reglas claras de uso. Cuando terminamos, esa capacidad se queda en tu empresa.
 
 En tu sede Medias jornadas Grupos reducidos Capacidad instalada en tu equipo
 
-[Conversemos sobre tu equipo](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20conversar%20sobre%20inteligencia%20artificial%20para%20mi%20empresa.)
+[Pedir propuesta](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20conversar%20sobre%20inteligencia%20artificial%20para%20mi%20empresa.)
 [Haz el diagnóstico gratis en 3 minutos](https://mejorativa.com/diagnostico-ia/)
 
 Servicios
@@ -87,17 +87,17 @@ Así una organización pequeña responde como una grande, sin perder el trato ce
 
 ## Preguntas frecuentes.
 
-¿Ofreces capacitación en inteligencia artificial para empresas en Panamá?
+¿Ofrecen capacitación en inteligencia artificial para empresas en Panamá?
 
-Sí. Formo a los equipos para que gobiernen la inteligencia artificial: diagnóstico de madurez, metodología de captura de beneficios, gobernanza y laboratorios prácticos, en la sede de tu empresa en Panamá.
+Sí. Formamos a los equipos para que gobiernen la inteligencia artificial: diagnóstico de madurez, metodología de captura de beneficios, gobernanza y laboratorios prácticos, en la sede de tu empresa en Panamá.
 
 ¿Necesitamos saber de tecnología para empezar?
 
 No. Empezamos por los procesos y las decisiones de tu equipo. La herramienta se elige después.
 
-¿Trabajas con alguna herramienta en particular?
+¿Trabajan con alguna herramienta en particular?
 
-Te ayudo a iniciar la gobernanza: qué se usa, con qué datos y con qué reglas. Las licencias y herramientas las eliges tú.
+Te ayudamos a iniciar la gobernanza: qué se usa, con qué datos y con qué reglas. Las licencias y herramientas las eliges tú.
 
 ¿Cómo se cuida la información de la empresa?
 
@@ -113,7 +113,7 @@ En la sede de tu empresa. Las sesiones con equipos son en medias jornadas, en s�
 
 ¿Cuánto cuesta?
 
-Depende del alcance. Escríbeme por WhatsApp o por correo y te envío la propuesta.
+Depende del alcance. Escríbenos por WhatsApp o por correo y te enviamos la propuesta.
 
 ## Sigue leyendo
 
@@ -126,6 +126,8 @@ Depende del alcance. Escríbeme por WhatsApp o por correo y te envío la propues
 
 Antes de elegir la herramienta, conversemos sobre tu equipo.
 
-[Hablemos por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20conversar%20sobre%20c%C3%B3mo%20Mejorativa%20puede%20ayudarme.) [+507 6345-4868](https://wa.me/50763454868)
+[Pedir propuesta por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20conversar%20sobre%20c%C3%B3mo%20Mejorativa%20puede%20ayudarme.) [Pedir propuesta por correo](mailto:miguelcapuro@mejorativa.com?subject=Propuesta%20de%20formaci%C3%B3n%20en%20inteligencia%20artificial&body=Hola%2C%20equipo%20de%20Mejorativa%3A%0A%0AEmpresa%3A%0ACantidad%20de%20personas%3A%0AFechas%20o%20mes%20tentativo%3A%0ALo%20que%20queremos%20lograr%3A%0A%0AGracias.)
+
+[+507 6345-4868](https://wa.me/50763454868)
 [miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
 [@mejorativa](https://www.instagram.com/mejorativa/)

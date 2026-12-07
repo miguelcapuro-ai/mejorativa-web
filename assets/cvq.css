@@ -409,7 +409,7 @@ body[data-cvq] .dock{display:none!important}
 .promo-row input{flex:1 1 200px;font:inherit;padding:12px 14px;border:1px solid #C9D2DE;border-radius:12px;text-transform:uppercase;letter-spacing:.06em}
 .promo-row .btn{flex:0 0 auto}
 /* ---------- CTA principal "Operar mi CV" (acento rojo ladrillo) ---------- */
-.btn.hot{gap:18px;padding:14px 14px 14px 30px;background:linear-gradient(135deg,#DE5A40 0%,#C2412D 55%,#A8321F 100%);color:#fff;white-space:normal;text-align:left;box-shadow:0 18px 38px -14px rgba(194,65,45,.7);animation:hotpulse 2.8s ease-out infinite}
+.btn.hot{gap:18px;padding:14px 14px 14px 30px;background:linear-gradient(135deg,#C9472F 0%,#B4432C 55%,#A8321F 100%);color:#fff;white-space:normal;text-align:left;box-shadow:0 18px 38px -14px rgba(194,65,45,.7);animation:hotpulse 2.8s ease-out infinite}
 .btn.hot .lbl{display:flex;flex-direction:column;gap:3px;line-height:1.1}
 .btn.hot .lbl b{font-size:1.22rem;font-weight:800;letter-spacing:.01em}
 .btn.hot .lbl small{font-size:.76rem;font-weight:500;opacity:.95}

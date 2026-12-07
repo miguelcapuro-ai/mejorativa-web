@@ -10,8 +10,10 @@ def item(r, hidden=False):
     return (f'<li{h}>“{html.escape(r["texto"])}” <b>{html.escape(r["autor"])}</b></li>')
 items = "".join(item(r) for r in d["banner"])
 dup = "".join(item(r, True) for r in d["banner"])
-ticker = (f'<a class="rt" href="#resenas" aria-label="{d["calificacion"]} estrellas en Google. Ver lo que dicen los participantes">'
+# Sin aria-label: el nombre accesible sale del texto visible (WCAG 2.5.3).
+ticker = (f'<a class="rt" href="#resenas">'
           f'<span class="rt-badge"><b>{d["calificacion"]}</b><i aria-hidden="true">★★★★★</i><span>Google</span></span>'
+          f'<span class="sr-only"> estrellas. Ver lo que dicen los participantes.</span>'
           f'<span class="rt-belt"><ul class="rt-row">{items}{dup}</ul></span>'
           f'<span class="rt-go">Leer<em aria-hidden="true">↓</em></span></a>')
 s = re.sub(r"<!-- RESENAS:BANNER -->.*?<!-- /RESENAS:BANNER -->",

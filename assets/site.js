@@ -77,7 +77,8 @@
     var lb=d.createElement('b');lb.textContent='Frase para hoy';
     var q=d.createElement('q');q.textContent=fr;
     box.appendChild(lb);box.appendChild(q);
-    if(useC&&enTienda.indexOf(fr)>-1){var a=d.createElement('a');a.href=TIENDA;a.target='_blank';a.rel='noopener';a.textContent='Llévala puesta';box.appendChild(a)}
+    var corp=/^\/(empresas|negociacion|presentaciones|inteligencia-artificial|diagnostico-ia)\//.test(location.pathname);
+    if(useC&&!corp&&enTienda.indexOf(fr)>-1){var a=d.createElement('a');a.href=TIENDA;a.target='_blank';a.rel='noopener';a.textContent='Llévala puesta';box.appendChild(a)}
     foot.insertBefore(box,foot.firstChild);
   }
 
@@ -140,9 +141,9 @@
   d.body.appendChild(hint);
   function colocar(){var t=movil?d.querySelector('.burger'):nav;if(!t)return;var r=t.getBoundingClientRect(),hw=hint.offsetWidth,cx=r.left+r.width/2,left=Math.min(Math.max(cx,hw/2+12),innerWidth-hw/2-12);hint.style.left=left+'px';hint.style.top=(r.bottom+14)+'px';hint.style.setProperty('--ax',(cx-left+hw/2)+'px')}
   function cerrar(){hint.classList.remove('on');setTimeout(function(){hint.remove()},600);root.classList.remove('nav-intro');try{localStorage.setItem(KEY,'1')}catch(e){};removeEventListener('scroll',alScroll)}
-  function alScroll(){if(scrollY>220)cerrar()}
-  setTimeout(function(){colocar();hint.classList.add('on')},900);
-  setTimeout(cerrar,7500);
+  var mostrado=false,quieto;
+  function mostrar(){if(mostrado)return;mostrado=true;colocar();hint.classList.add('on');setTimeout(cerrar,4000)}
+  function alScroll(){if(scrollY<300)return;clearTimeout(quieto);quieto=setTimeout(mostrar,600)}
   addEventListener('scroll',alScroll,{passive:true});
   nav.addEventListener('click',cerrar,{once:true});
   addEventListener('resize',colocar);
@@ -164,4 +165,56 @@
   }
   try{ new ReportingObserver(function(rs){rs.forEach(function(r){avisar(r.body||{})})},{types:["csp-violation"],buffered:true}).observe(); }
   catch(e){ document.addEventListener("securitypolicyviolation",avisar); }
+})();
+
+/* Bloque 2 · dic 2026: planes en pestañas, tus tres números y láminas antes / después */
+(function(){
+  var d=document;
+  /* Planes: en el celular se ven de a uno, con pestañas; en escritorio, los tres juntos */
+  d.querySelectorAll('.plans').forEach(function(box,k){
+    var plans=[].slice.call(box.querySelectorAll(':scope > .plan'));
+    if(plans.length<2) return;
+    var tabs=d.createElement('div');tabs.className='plan-tabs';tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label','Planes');
+    var btns=plans.map(function(p,i){
+      var h=p.querySelector('h3'),b=d.createElement('button');b.type='button';b.setAttribute('role','tab');
+      p.id=p.id||('plan-'+k+'-'+i);b.setAttribute('aria-controls',p.id);b.textContent=h?h.textContent:'Plan '+(i+1);
+      b.addEventListener('click',function(){elegir(i)});tabs.appendChild(b);return b;
+    });
+    function elegir(i){plans.forEach(function(p,j){p.classList.toggle('on',i===j)});btns.forEach(function(b,j){b.setAttribute('aria-selected',i===j?'true':'false');b.tabIndex=i===j?0:-1})}
+    tabs.addEventListener('keydown',function(e){var i=btns.indexOf(d.activeElement);if(i<0)return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=(i+(e.key==='ArrowRight'?1:-1)+btns.length)%btns.length;elegir(n);btns[n].focus()}});
+    box.parentNode.insertBefore(tabs,box);box.classList.add('tabbed');
+    var rec=plans.findIndex(function(p){return p.classList.contains('rec')});elegir(rec<0?0:rec);
+  });
+
+  /* Tus tres números */
+  var f=d.getElementById('tres');
+  if(f){
+    var out=d.getElementById('tres-out');
+    var esc=function(t){return t.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var a=f.apertura.value.trim(),q=f.quiebre.value.trim(),z=f.alternativa.value.trim();
+      if(!a&&!q&&!z){out.hidden=false;out.innerHTML='<p>Escribe al menos uno de los tres. El que más cuesta suele ser el primero que conviene escribir.</p>';out.focus();return}
+      var h='<p><b>Tu preparación</b></p>';
+      var L=function(pre,v){return '<p>'+pre+' <b>'+(v?esc(v):'(pendiente)')+'</b>'+(/[.!?…]$/.test(v)?'':'.')+'</p>'};
+      h+=L('Abro pidiendo',a)+L('No cierro por debajo de',q)+L('Si no hay acuerdo,',z);
+      if(!q) h+='<p class="warn">Sin punto de quiebre, el límite lo pone la emoción del momento. Decídelo antes de entrar.</p>';
+      if(!z) h+='<p class="warn">Sin alternativa, necesitas el sí del otro. Trabájala antes de sentarte: es tu poder real.</p>';
+      if(q&&z) h+='<p>Si me ofrecen menos que mi punto de quiebre, agradezco, no cierro y paso a mi alternativa.</p>';
+      h+='<button class="copy" type="button">Copiar mi preparación</button>';
+      out.innerHTML=h;out.hidden=false;out.focus();
+      var txt='Abro pidiendo: '+(a||'…')+'\nNo cierro por debajo de: '+(q||'…')+'\nSi no hay acuerdo: '+(z||'…');
+      out.querySelector('.copy').addEventListener('click',function(){var b=this;try{navigator.clipboard.writeText(txt).then(function(){b.textContent='Copiada'})}catch(err){b.textContent='No se pudo copiar'}});
+    });
+  }
+
+  /* Láminas antes / después */
+  var sl=d.getElementById('slides');
+  if(sl){
+    var tb=[].slice.call(sl.querySelectorAll('[role=tab]'));
+    function ver(i){tb.forEach(function(b,j){b.setAttribute('aria-selected',i===j?'true':'false');b.tabIndex=i===j?0:-1;d.getElementById(b.getAttribute('aria-controls')).hidden=i!==j})}
+    tb.forEach(function(b,i){b.addEventListener('click',function(){ver(i)})});
+    sl.querySelector('[role=tablist]').addEventListener('keydown',function(e){var i=tb.indexOf(d.activeElement);if(i<0)return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=1-i;ver(n);tb[n].focus()}});
+    ver(0);
+  }
 })();

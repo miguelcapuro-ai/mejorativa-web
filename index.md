@@ -10,22 +10,20 @@ Talleres de negociación, presentaciones efectivas y coaching en Panamá
 
 **Miguel Capuro** Instructor, coach y facilitador
 
-Entreno a equipos para negociar sin romper relaciones y presentar sus ideas con claridad ante quien decide. En tu empresa, en un taller abierto o uno a uno.
+Entrenamos a equipos para negociar sin romper relaciones y presentar sus ideas con claridad ante quien decide. En tu empresa, en un taller abierto o uno a uno.
 
-[Hablemos por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20conversar%20sobre%20c%C3%B3mo%20Mejorativa%20puede%20ayudarme.)
-[Ver programas para empresas](https://mejorativa.com/empresas/)
-
-Te responde al instante nuestro asistente. Las conversaciones que importan las tengo yo.
+[Para tu empresa](https://mejorativa.com/empresas/)
+[Para ti](https://mejorativa.com/para-ti/)
 
 En la sala, practicando. Ciudad de Panamá.
 
- [**5.0** Google
+ [**5.0** Google estrellas. Ver lo que dicen los participantes.
 
 - “Darle a la contraparte lo que quiere en mis términos.” **Zeylineth C.**
 - “Muchas veces solo manejas una pequeña parte del problema.” **Omar G.**
 - “Muy dinámico y muy sincero.” **Jaime E.**
 - “¡ESPECTACULAR! MUY ENTRETENIDO” **Liliana S.**
-- “Ejemplos claros y cotidianos que nos invitan a reflexionar.” **Safety Garage**
+- “Ejemplos claros y cotidianos que nos invitan a reflexionar.” **Participante del taller**
 - “Se recomienda al 1000 porciento.” **Jonathan V.**
 - “Excelente el trabajo y presentación de Miguel y el equipo.” **Federico V.**
 - “Excelente buenas ideas que pondré en práctica.” **Carlos T.**
@@ -37,13 +35,13 @@ Sábado 19 de diciembre · 9:00 a. m. a 1:00 p. m. · Sitio Cürrao, Bella Vista
 
 [Apartar mi lugar](https://mejorativa.com/taller-negociacion/)
 
-## Cómo puedo ayudarte. A tu medida, a tu ritmo, donde lo necesites.
+## Cómo podemos ayudarte. A tu medida, a tu ritmo, donde lo necesites.
 
 Para tu empresa
 
 Capacitación in-house
 
-### Voy a tu empresa
+### Vamos a tu empresa
 
 Diseñamos juntos el programa, los horarios y el espacio que tu equipo necesita. Lo vivimos en tu sede, con los casos reales de tu gente, para que funcione en tu realidad.
 
@@ -151,7 +149,6 @@ Comunidad Mejorativa
 - El fin justifica… los miedos.
 - Cambia el observador y cambia el resultado.
 - Dalo hoy… aunque sea temblando.
-- A tu audiencia no la despierta lo que dices. La despierta lo que eres cuando lo dices.
 - Cuando una puerta se cierra… yo construyo otra.
 - Toda conversación es una oportunidad de crear un futuro distinto.
 - Ver para creer… creer para ver.
@@ -160,7 +157,7 @@ Comunidad Mejorativa
 - Agradecer no es conformarse. Es tomar fuerza para crear algo más grande.
 - Atrévete a ser más.
 
-## Preguntas frecuentes. Lo que suelen preguntarme antes de empezar.
+## Preguntas frecuentes. Lo que suelen preguntarnos antes de empezar.
 
 ¿Cuánto cuesta?
 
@@ -168,11 +165,11 @@ Los programas para empresas van desde USD 1,490 más ITBMS por grupo, tanto Nego
 
 ¿Las capacitaciones son en mi empresa o en otro lugar?
 
-Los programas para empresas son in-house: los hago en tu sede, y también en formato virtual. En tu sede, tu empresa pone el salón, internet, proyector, audio y coffee breaks. Además doy talleres abiertos, a los que cualquier persona se puede inscribir.
+Los programas para empresas son in-house: los damos en tu sede, y también en formato virtual. En tu sede, tu empresa pone el salón, internet, proyector, audio y coffee breaks. Además doy talleres abiertos, a los que cualquier persona se puede inscribir.
 
 ¿Cuánto dura cada programa?
 
-Trabajo en medias jornadas. Los dos programas tienen un plan Express de 4 horas. El plan recomendado (Intensivo) son 8 a 10 horas en 2 jornadas en Negociar sin Romper, y 2 sesiones de 4 horas con 2 semanas de práctica entre ambas en Presentar para Decidir.
+Trabajamos en medias jornadas. Los dos programas tienen un plan Express de 4 horas. El plan recomendado (Intensivo) son 8 a 10 horas en 2 jornadas en Negociar sin Romper, y 2 sesiones de 4 horas con 2 semanas de práctica entre ambas en Presentar para Decidir.
 
 ¿Qué días trabajas con empresas?
 
@@ -182,18 +179,18 @@ En sábado o entre semana, con coordinación previa.
 
 Grupos pequeños, para que cada persona practique y reciba feedback directo: hasta 14 en Negociar sin Romper y hasta 8 en el plan recomendado de Presentar para Decidir. Si tu equipo es más grande, ampliamos el grupo o trabajamos en cohortes.
 
-¿Trabajas fuera de la Ciudad de Panamá?
+¿Trabajan fuera de la Ciudad de Panamá?
 
-Sí. Fuera de la Ciudad de Panamá, los viáticos y traslados se cotizan aparte. En formato virtual trabajo con equipos de cualquier país.
+Sí. Fuera de la Ciudad de Panamá, los viáticos y traslados se cotizan aparte. En formato virtual trabajamos con equipos de cualquier país.
 
-¿Haces sesiones individuales?
+¿Hay sesiones individuales?
 
-Sí. Preparo contigo una presentación, una negociación o una entrevista, de forma virtual o presencial.
+Sí. Miguel prepara contigo una presentación, una negociación o una entrevista, de forma virtual o presencial.
 
 ## Damos lo que somos. Ni más, ni menos.
 
 Tu próxima conversación puede cambiar el rumbo de tu equipo. Empecemos por esta.
 
-[Hablemos por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20conversar%20sobre%20c%C3%B3mo%20Mejorativa%20puede%20ayudarme.) [+507 6345-4868](https://wa.me/50763454868)
+[Escríbenos por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20conversar%20sobre%20c%C3%B3mo%20Mejorativa%20puede%20ayudarme.) [+507 6345-4868](https://wa.me/50763454868)
 [miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
 [@mejorativa](https://www.instagram.com/mejorativa/)

@@ -1,4 +1,4 @@
-# Capacitación en presentaciones efectivas: qué debe tener | Mejorativa
+# Capacitación en presentaciones: qué debe tener | Mejorativa
 
 URL: https://mejorativa.com/guias/capacitacion-presentaciones-efectivas/
 

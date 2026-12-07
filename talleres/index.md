@@ -1,4 +1,4 @@
-# Talleres abiertos de negociación y presentaciones en Panamá | Mejorativa
+# Talleres de negociación y presentaciones en Panamá | Mejorativa
 
 URL: https://mejorativa.com/talleres/
 
