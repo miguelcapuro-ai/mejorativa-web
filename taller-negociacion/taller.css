@@ -111,3 +111,12 @@ h1 span{display:block;margin-top:.36em;font-weight:400;letter-spacing:-.012em;li
 
 /* Marca v3: Nunito Sans sin letra condensada */
 .tn-main h1,.tn-price strong{font-weight:900;letter-spacing:-.02em}
+
+/* Preguntas frecuentes */
+.tn-faq{margin-top:12px;border-top:1px solid var(--line)}
+.tn-faq details{border-bottom:1px solid var(--line)}
+.tn-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;font-weight:700;color:var(--ink);font-size:1.02rem}
+.tn-faq summary::-webkit-details-marker{display:none}
+.tn-faq summary::after{content:"+";flex:none;font-size:1.4rem;line-height:1;font-weight:400;color:var(--brick);transition:transform .25s}
+.tn-faq details[open] summary::after{transform:rotate(45deg)}
+.tn-faq details p{padding:0 0 16px;color:var(--text);max-width:62ch}
