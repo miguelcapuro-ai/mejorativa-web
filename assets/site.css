@@ -11,7 +11,7 @@
   --bg:#FFFFFF; --surface:#F3F8FC; --line:#E1E9F2; --line-strong:#C6D4E3;
   --ink:#13305A; --text:#26303F; --muted:#5D6677;
   --navy:#2D5F90; --gold:#B4432C; --gold-bright:#6EB7E4;
-  --sky:#4AA0D9; --sky-2:#6EB7E4; --brick:#B4432C; --brick-light:#E0694F; --forest:#2F6B4F; --mist:#9DB3CF;
+  --sky:#4AA0D9; --sky-2:#6EB7E4; --brick:#B4432C; --brick-light:#E8775E; --forest:#2F6B4F; --mist:#9DB3CF;
   --f:"Nunito Sans","Helvetica Neue",Arial,sans-serif; --serif:"Playfair Display",Georgia,serif;
   --ease:cubic-bezier(.32,.72,0,1);
 }
@@ -932,7 +932,7 @@ button.link{background:none;border:0;padding:0;font:inherit;color:var(--ink);cur
    ========================================================================== */
 
 /* Manual v3.1: etiquetas en ladrillo y frase de apoyo sin cursiva.
-   Sobre azul las etiquetas conservan su tono claro: el ladrillo en negativo (#E0694F) da 3.9:1 en letra pequeña, por debajo del 4.5:1 de accesibilidad. */
+   Sobre azul las etiquetas usan el ladrillo en negativo: #E8775E da 4.5:1 sobre el azul tinta en letra pequeña (antes #E0694F, 3.9:1). */
 .label{color:var(--brick)}
 .phero .hook{font-style:normal;font-weight:400;letter-spacing:-.012em}
 
