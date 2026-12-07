@@ -160,17 +160,17 @@ Al contratar, mencionaremos a tu empresa como cliente de Mejorativa, siempre con
 
 ## Lo dicen ellos. Tal cual lo escribieron en Google.
 
-> Los casos de la vida real ayudaron a abrir la perspectiva a la negociación para darle a la contraparte lo que quiere en mis términos.
-
- **Zeylineth C.** Reseña en Google
-
 > Te permite entender que muchas veces solo manejas una pequeña parte del problema.
 
  **Omar G.** Reseña en Google
 
+> Excelente buenas ideas que pondré en práctica.
+
+ **Carlos T.** Reseña en Google
+
 > Ejemplos claros y cotidianos que nos invitan a reflexionar.
 
- **Safety Garage** Reseña en Google
+ **Participante del taller** Reseña en Google
 
  [**Faustino** Participante de Negociar sin Romper *“Nadie vuelve a lo que no le sirvió.” Mira lo que se llevó.*
 

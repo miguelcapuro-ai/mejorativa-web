@@ -110,17 +110,17 @@ Más allá de la sala
 
 ## Lo dicen ellos. Tal cual lo escribieron en Google.
 
-> Los casos de la vida real ayudaron a abrir la perspectiva a la negociación para darle a la contraparte lo que quiere en mis términos.
+> Excelente el trabajo y presentación de Miguel y el equipo.
 
- **Zeylineth C.** Reseña en Google
+ **Federico V.** Reseña en Google
 
-> Te permite entender que muchas veces solo manejas una pequeña parte del problema.
+> Muy dinámico y muy sincero.
 
- **Omar G.** Reseña en Google
+ **Jaime E.** Reseña en Google
 
-> Ejemplos claros y cotidianos que nos invitan a reflexionar.
+> Se recomienda al 1000 porciento.
 
- **Safety Garage** Reseña en Google
+ **Jonathan V.** Reseña en Google
 
  [**Faustino** Participante de Negociar sin Romper *“Nadie vuelve a lo que no le sirvió.” Mira lo que se llevó.*
 

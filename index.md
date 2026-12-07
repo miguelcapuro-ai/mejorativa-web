@@ -23,7 +23,7 @@ En la sala, practicando. Ciudad de Panamá.
 - “Muchas veces solo manejas una pequeña parte del problema.” **Omar G.**
 - “Muy dinámico y muy sincero.” **Jaime E.**
 - “¡ESPECTACULAR! MUY ENTRETENIDO” **Liliana S.**
-- “Ejemplos claros y cotidianos que nos invitan a reflexionar.” **Safety Garage**
+- “Ejemplos claros y cotidianos que nos invitan a reflexionar.” **Participante del taller**
 - “Se recomienda al 1000 porciento.” **Jonathan V.**
 - “Excelente el trabajo y presentación de Miguel y el equipo.” **Federico V.**
 - “Excelente buenas ideas que pondré en práctica.” **Carlos T.**

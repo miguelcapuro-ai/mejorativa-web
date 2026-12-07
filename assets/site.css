@@ -1134,3 +1134,4 @@ p,li,.lead{text-wrap:pretty}
 .istari li:last-child em{color:var(--brick)}
 @media (max-width:560px){.sheet-s{aspect-ratio:auto}}
 .slide figcaption{margin-top:14px;color:var(--muted);max-width:62ch}
+.photo a.pic{display:block}
