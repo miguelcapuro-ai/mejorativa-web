@@ -1000,7 +1000,7 @@ button.link{background:none;border:0;padding:0;font:inherit;color:var(--ink);cur
 .svc .more-link::after{content:"";position:absolute;inset:0;border-radius:20px}
 .svc .more-link:focus-visible{outline:0}
 .svc:has(.more-link:focus-visible){outline:2px solid var(--brick);outline-offset:3px}
-@media (max-width:1000px){.routes{grid-template-columns:1fr}}
+@media (max-width:1180px){.routes{grid-template-columns:1fr}}
 @media (max-width:760px){
   .svc-grid{grid-template-columns:1fr;gap:10px}
   .svc.hero-card.con-foto{display:flex}
