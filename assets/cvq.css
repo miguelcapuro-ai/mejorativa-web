@@ -631,3 +631,5 @@ body:has(#p-diag[hidden]) .cta-fija{display:none!important}
 .cvp-lin-lock{display:flex;gap:8px;align-items:flex-start;font-size:.9rem;font-style:italic;opacity:.85}
 .cvp-lin-lock svg{width:16px;height:16px;flex:none;margin-top:3px}
 .pay-24{margin:10px 0 0;font-size:.92rem;line-height:1.45;color:#E8EDF5}
+/* Primer paso gratis del hallazgo más grave (dic. 2026). */
+.find-paso{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:rgba(19,48,90,.06);line-height:1.5}
