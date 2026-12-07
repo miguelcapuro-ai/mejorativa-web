@@ -10,7 +10,7 @@ Guía de presentaciones · Miguel Capuro
 
 Actualizada el 6 de noviembre de 2026 · 6 minutos de lectura
 
-Para presentar ante una junta directiva, empieza por la conclusión y la decisión que necesitas, sostenla con tres argumentos y deja el detalle para el anexo. La junta tiene poco tiempo y mucha información; tu trabajo es que en el primer minuto sepan qué les pides y por qué. Es la estructura que practicamos en [Presentar sin Aburrir](https://mejorativa.com/presentaciones/).
+Para presentar ante una junta directiva, empieza por la conclusión y la decisión que necesitas, sostenla con tres argumentos y deja el detalle para el anexo. La junta tiene poco tiempo y mucha información; tu trabajo es que en el primer minuto sepan qué les pides y por qué. Es la estructura que practicamos en [Presentar para Decidir](https://mejorativa.com/presentaciones/).
 
 **En resumen**
 
@@ -97,7 +97,7 @@ Llévalo a la sala
 
 ## La junta decide rápido. Tu estructura también.
 
-En Presentar sin Aburrir tu equipo prepara sus presentaciones con la conclusión primero y las ensaya ante quien decide.
+En Presentar para Decidir tu equipo prepara sus presentaciones con la conclusión primero y las ensaya ante quien decide.
 
 [Ver el taller de presentaciones](https://mejorativa.com/presentaciones/) [+507 6345-4868](https://wa.me/50763454868)
 [miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)

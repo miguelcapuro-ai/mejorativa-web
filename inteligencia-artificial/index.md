@@ -15,7 +15,7 @@ Formo a tu equipo para que gobierne la inteligencia artificial por su cuenta. Sa
 En tu sede Medias jornadas Grupos reducidos Capacidad instalada en tu equipo
 
 [Conversemos sobre tu equipo](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20conversar%20sobre%20inteligencia%20artificial%20para%20mi%20empresa.)
-[Ver servicios](https://mejorativa.com/inteligencia-artificial/#servicios)
+[Haz el diagnóstico gratis en 3 minutos](https://mejorativa.com/diagnostico-ia/)
 
 Servicios
 
@@ -44,6 +44,8 @@ Consultoría
 Sesiones prácticas donde tu equipo trabaja con sus propios casos y aprende a evaluarlos con el método.
 
 Capacitación práctica
+
+[Empieza por el diagnóstico gratis](https://mejorativa.com/diagnostico-ia/) (10 preguntas, 3 minutos; no pide datos para ver el resultado)
 
 Por qué con método
 
@@ -107,7 +109,7 @@ Mejorativa se enfoca en formar capacidades para gobernar la IA. Si necesitas con
 
 ¿Dónde y cuándo se trabaja?
 
-En la sede de tu empresa. Las sesiones con equipos son en medias jornadas, de preferencia en sábado y coordinadas según tu agenda.
+En la sede de tu empresa. Las sesiones con equipos son en medias jornadas, en sábado o entre semana, con coordinación previa.
 
 ¿Cuánto cuesta?
 

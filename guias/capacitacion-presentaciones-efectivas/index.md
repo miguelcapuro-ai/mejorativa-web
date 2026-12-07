@@ -10,7 +10,7 @@ Guía de presentaciones · Miguel Capuro
 
 Actualizada el 29 de noviembre de 2026 · 6 minutos de lectura
 
-Una capacitación en presentaciones efectivas funciona cuando cada persona presenta varias veces, con casos de su propio trabajo, recibe feedback directo y sigue practicando después del taller. Si el curso es mirar diapositivas sobre cómo hacer diapositivas, la gente sale motivada y vuelve a presentar igual el lunes. Es lo que buscamos en [Presentar sin Aburrir](https://mejorativa.com/presentaciones/).
+Una capacitación en presentaciones efectivas funciona cuando cada persona presenta varias veces, con casos de su propio trabajo, recibe feedback directo y sigue practicando después del taller. Si el curso es mirar diapositivas sobre cómo hacer diapositivas, la gente sale motivada y vuelve a presentar igual el lunes. Es lo que buscamos en [Presentar para Decidir](https://mejorativa.com/presentaciones/).
 
 **En resumen**
 
@@ -20,7 +20,7 @@ Una capacitación en presentaciones efectivas funciona cuando cada persona prese
 - **Estructura:** un método para ordenar el mensaje antes de abrir las láminas.
 - **Seguimiento:** práctica entre sesiones, porque el hábito se forma en el trabajo.
 
-¿Buscas un taller para tu equipo en Panamá? [Mira cómo funciona Presentar sin Aburrir](https://mejorativa.com/presentaciones/).
+¿Buscas un taller para tu equipo en Panamá? [Mira cómo funciona Presentar para Decidir](https://mejorativa.com/presentaciones/).
 
 ## Dónde se pierde una presentación
 
@@ -38,7 +38,7 @@ Practicar con un ejemplo inventado es cómodo. Practicar con el informe que hay 
 
 ## 3. Que el grupo sea pequeño
 
-En un salón de 30 o 40 personas, la mayoría escucha. Con grupos de 6 a 8, cada persona presenta, recibe feedback directo y ve presentar a sus compañeros. Si tu equipo es grande, es mejor dividirlo en grupos que meterlo todo en una sola sala.
+En un salón de 30 o 40 personas, la mayoría escucha. Con grupos de 8 a 10 como máximo, cada persona presenta, recibe feedback directo y ve presentar a sus compañeros. Si tu equipo es grande, es mejor dividirlo en grupos que meterlo todo en una sola sala.
 
 ## 4. Que enseñe a ordenar el mensaje
 
@@ -70,7 +70,7 @@ Práctica real para cada participante, casos de la propia empresa, grupos peque�
 
 ¿Cuánto dura una buena capacitación en presentaciones?
 
-Depende del formato, pero lo importante es que tenga práctica entre sesiones. Presentar sin Aburrir son 2 sesiones de 4 horas con 2 semanas de práctica entre ambas.
+Depende del formato, pero lo importante es que tenga práctica entre sesiones. Presentar para Decidir, en su plan recomendado, son 2 sesiones de 4 horas con 2 semanas de práctica entre ambas.
 
 ¿Es mejor presencial o virtual?
 
@@ -78,7 +78,7 @@ Recomendamos presencial, porque se practica frente a otras personas y se trabaja
 
 ¿Cuántas personas deberían participar por grupo?
 
-Pocas. Con grupos de 6 a 8, cada persona presenta y recibe feedback directo. Los equipos más grandes se trabajan por grupos.
+Pocas. Con grupos de 8 a 10 como máximo, cada persona presenta y recibe feedback directo. Los equipos más grandes se trabajan por grupos.
 
 ¿Enseñan PowerPoint?
 
@@ -86,7 +86,7 @@ No. Trabajamos cómo se estructura y se entrega el mensaje. El diseño de las l�
 
 ## Sigue leyendo
 
-- [Presentar sin Aburrir, el taller para equipos](https://mejorativa.com/presentaciones/)
+- [Presentar para Decidir, el programa para equipos](https://mejorativa.com/presentaciones/)
 - [Guía: cómo presentar ante la junta directiva](https://mejorativa.com/guias/presentacion-junta-directiva/)
 - [Programas para empresas](https://mejorativa.com/empresas/)
 
@@ -96,6 +96,6 @@ Llévalo a tu empresa
 
 Tu equipo practica con sus propias presentaciones, en grupos pequeños, con feedback directo y misiones entre sesiones.
 
-[Ver Presentar sin Aburrir](https://mejorativa.com/presentaciones/) [+507 6345-4868](https://wa.me/50763454868)
+[Ver Presentar para Decidir](https://mejorativa.com/presentaciones/) [+507 6345-4868](https://wa.me/50763454868)
 [miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
 [@mejorativa](https://www.instagram.com/mejorativa/)

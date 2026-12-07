@@ -38,4 +38,14 @@ Antes de tu próxima negociación, escribe en un papel:
 
 [Lee la guía completa](https://mejorativa.com/guias/negociacion-tres-numeros/)
 
-¿Lo quieres para tu equipo? [Mira los programas para empresas](https://mejorativa.com/empresas/).
+Siguiente paso
+
+## Nos vemos en la sala. Cuatro horas, tu caso y práctica real.
+
+¿Tienes una pregunta antes de apartar tu lugar? Escríbeme y te respondo.
+
+[Escríbeme por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20tengo%20una%20pregunta%20sobre%20los%20talleres%20abiertos.) [¿Lo quieres para tu equipo? Mira los programas para empresas](https://mejorativa.com/empresas/)
+
+[+507 6345-4868](https://wa.me/50763454868)
+[miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
+[@mejorativa](https://www.instagram.com/mejorativa/)

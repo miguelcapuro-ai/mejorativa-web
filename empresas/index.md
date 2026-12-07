@@ -12,7 +12,7 @@ Tu capacitación se diseña con los casos reales de tu equipo.
 
 Llevo a tu sede talleres de negociación, presentaciones efectivas, comunicación y trabajo en equipo, diseñados con los casos reales de tu gente. Primero escucho, después diseñamos juntos y luego lo vivimos en sala.
 
-En tu sede Medias jornadas De preferencia en sábado Grupos reducidos
+Desde USD 1,490 + ITBMS por grupo En tu sede o virtual Medias jornadas Grupos reducidos
 
 [Diseñemos tu programa](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20una%20capacitaci%C3%B3n%20a%20la%20medida%20para%20mi%20empresa.)
 [Ver programas](https://mejorativa.com/empresas/#programas)
@@ -25,12 +25,12 @@ Programas
 
 Negociación colaborativa y resolución de conflictos: prioridades cruzadas, decir no sin quemar puentes y acuerdos con dueño y fecha.
 
-Ver el programa →](https://mejorativa.com/negociacion/)
-[### Presentar sin Aburrir
+Desde USD 1,490 por grupo · Ver el programa →](https://mejorativa.com/negociacion/)
+[### Presentar para Decidir
 
 Presentaciones efectivas y storytelling: la conclusión primero, estructura i-STAR-I y práctica ante quien decide.
 
-Ver el programa →](https://mejorativa.com/presentaciones/)
+Desde USD 1,490 por grupo · Ver el programa →](https://mejorativa.com/presentaciones/)
 
 ### Comunicación y storytelling
 
@@ -66,7 +66,7 @@ Cómo trabajamos
 
 2. 02**Diseñamos**
 
- Contenido, grupos y fechas. Medias jornadas en tu sede, de preferencia en sábado y coordinadas según tu agenda.
+ Contenido, grupos y fechas. Medias jornadas en tu sede o en formato virtual, en sábado o entre semana, coordinadas según tu agenda.
 
 3. 03**Lo vivimos**
 
@@ -78,13 +78,13 @@ Cómo trabajamos
 
 ### Condiciones generales
 
-Formato in-house: tu empresa pone el salón, internet, proyector, audio y coffee breaks.
+Formato in-house: tu empresa pone el salón, internet, proyector, audio y coffee breaks. También disponible en formato virtual.
 
-Reserva de fecha con 50 %; el saldo se paga 48 horas antes de la sesión.
+Reserva con 50 % y saldo 48 horas antes de la sesión, o según la política de pago de tu empresa (orden de compra).
 
-Grupos reducidos para que cada persona practique. Los equipos más grandes se trabajan en cohortes.
+Grupos reducidos para que cada persona practique. Si tu equipo es más grande, ampliamos el grupo o trabajamos en cohortes.
 
-De preferencia en sábado, coordinado según agenda. Fuera de la Ciudad de Panamá, viáticos y traslados se cotizan aparte.
+Sesiones en sábado o entre semana, con coordinación previa. Fuera de la Ciudad de Panamá, viáticos y traslados se cotizan aparte.
 
 Más allá de la sala
 
@@ -131,13 +131,17 @@ Más allá de la sala
 
 ## Preguntas frecuentes.
 
+¿Cuánto cuesta?
+
+Negociar sin Romper y Presentar para Decidir van desde USD 1,490 más ITBMS por grupo, con el plan Express de 4 horas. El plan recomendado (Intensivo) va desde USD 2,290. Inteligencia artificial y consultoría se cotizan según el alcance. Escríbeme por WhatsApp o por correo y te envío la propuesta con fechas.
+
 ¿Dónde se hacen las capacitaciones?
 
-En tu empresa. Tu equipo pone el salón, internet, proyector, audio y coffee breaks. Fuera de la Ciudad de Panamá, los viáticos y traslados se cotizan aparte.
+En tu empresa: tu equipo pone el salón, internet, proyector, audio y coffee breaks. También en formato virtual, con dinámicas diseñadas para que todos participen. Fuera de la Ciudad de Panamá, los viáticos y traslados se cotizan aparte.
 
 ¿Qué días trabajas con empresas?
 
-De preferencia en sábado, coordinado según tu agenda.
+En sábado o entre semana, con coordinación previa.
 
 ¿Se pueden usar casos de nuestra empresa?
 
@@ -145,11 +149,7 @@ Sí. Antes de la sesión conversamos con Talento Humano o con dirección para en
 
 ¿Cuántas personas pueden participar?
 
-Grupos reducidos, para que cada persona practique y reciba feedback directo. Los equipos más grandes se trabajan en cohortes.
-
-¿Cuánto cuesta?
-
-Los programas empiezan desde USD 1,200 más ITBMS por grupo: Presentar sin Aburrir cuesta USD 200 por persona (grupos de 6 a 8) y Negociar sin Romper va desde USD 1,490 (hasta 20 personas). Inteligencia artificial y consultoría se cotizan según el alcance. Escríbeme por WhatsApp o por correo y te envío la propuesta con fechas.
+Grupos reducidos, para que cada persona practique y reciba feedback directo: hasta 14 en Negociar sin Romper y hasta 8 o 10 en Presentar para Decidir, según el plan. Si tu equipo es más grande, ampliamos el grupo o trabajamos en cohortes.
 
 ¿En qué idioma dan las capacitaciones?
 

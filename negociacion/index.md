@@ -12,10 +12,10 @@ Toda conversación es una oportunidad de crear un futuro distinto.
 
 Reuniones que terminan sin decisión. Escalamientos a gerencia por temas que se resolvían en cinco minutos. Egos que frenan proyectos. Esa fuga no aparece en ningún reporte, pero tu empresa la paga cada semana. Este curso presencial de negociación colaborativa y resolución de conflictos entrena a tu equipo, en tu empresa, para llegar a acuerdos sin romper la relación.
 
-2 jornadas · plan Intensivo Hasta 14 personas Casos de tu empresa Modelo Harvard
+Desde USD 1,490 + ITBMS por grupo De 4 a 10 horas Hasta 14 personas En tu sede o virtual Casos de tu empresa
 
 [Pedir fechas por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Negociar%20sin%20Romper%20en%20mi%20empresa.)
-[Ver planes](https://mejorativa.com/negociacion/#planes)
+[Ver planes y precios](https://mejorativa.com/negociacion/#planes)
 
 Lo que trabajamos
 
@@ -49,37 +49,110 @@ La experiencia
 
 ## Así se vive la jornada.
 
-Modelo Harvard, negociación integrativa y psicología conductual. Cada paso deja una herramienta que tu equipo tendrá a mano.
+Modelo Harvard, negociación integrativa y psicología conductual. Ocho pasos, y cada uno deja una herramienta que tu equipo usa desde el lunes.
 
 1. 01**Apertura**
 
- Qué es negociar: crear un acuerdo que las dos partes quieran cumplir.
+ Dinámicas de arranque para que cada participante vea cómo negocia hoy. Qué es negociar: crear un acuerdo que las dos partes quieran cumplir.
 
-2. 02**Confianza**
-
- Una dinámica para descubrir en qué momento cada uno deja de confiar, y cuánto cuesta.
-
-3. 03**Preparación**
+2. 02**Preparación**
 
  Casos de tu empresa con tres números: punto de apertura, punto de quiebre y alternativa. Nadie vuelve a la mesa sin ellos.
 
-4. 04**Simulaciones 1 a 1**
+3. 03**Simulación 1 a 1**
 
- Roles con información distinta, poco tiempo y mucha presión. Se entrena a leer a la contraparte por sus 5 canales, más allá de las palabras.
+ Roles con información distinta, poco tiempo y mucha presión. Al terminar se repite la jugada para ver dónde se cedió de más.
+
+4. 04**Confianza**
+
+ Una dinámica por rondas para descubrir en qué momento cada uno deja de confiar, y cuánto le cuesta al grupo.
 
 5. 05**Bajo presión**
 
  Neurociencia y Harvard para subir al balcón: notar el segundo en que la emoción toma el volante y recuperar el control.
 
-6. 06**Por equipos**
+6. 06**Leer al otro**
 
- Negociación de varias rondas donde el escenario cambia a mitad de la partida.
+ Los 5 canales para leer a la contraparte más allá de las palabras, y los derechos que todo negociador puede ejercer.
 
-7. 07**Compromiso**
+7. 07**Por equipos**
 
- Se negocia el futuro: cada participante define qué hará distinto el lunes.
+ Negociación de varias rondas donde el escenario cambia a mitad de la partida. El equipo aprende a reorganizarse sin romper.
 
-¿Quieres un adelanto del paso 03? Lee la guía [Cómo preparar una negociación: los tres números](https://mejorativa.com/guias/negociacion-tres-numeros/).
+8. 08**Compromiso**
+
+ Se negocia el futuro: cada participante prepara la negociación real que tiene pendiente y define qué hará distinto el lunes.
+
+**Medimos el cambio.** Cada participante responde una encuesta antes del taller y otra después. Tú recibes el comparativo.
+
+¿Quieres un adelanto del paso 02? Lee la guía [Cómo preparar una negociación: los tres números](https://mejorativa.com/guias/negociacion-tres-numeros/).
+
+Planes
+
+## Elige cómo empezar. Tu equipo ya negocia todos los días. Decide si lo hace a favor de sus resultados.
+
+### Express
+
+4 horas · media jornada
+
+desde USD 1,490
+
+Grupo de hasta 14 personas · aprox. USD 106 por persona
+
+- Lo esencial del método, con prácticas guiadas
+- Material impreso para cada participante
+- Inscripción digital, encuesta y certificados digitales
+
+[Pedir propuesta](https://wa.me/50763454868?text=Hola%20Miguel%2C%20me%20interesa%20el%20plan%20Express%20de%20Negociar%20sin%20Romper.)
+
+Recomendado
+
+### Intensivo
+
+8 a 10 horas · en 2 jornadas
+
+desde USD 2,290
+
+Grupo de hasta 14 personas · aprox. USD 164 por persona
+
+- Todo lo del Express
+- Diagnóstico previo con tu equipo de Talento Humano
+- Simulaciones completas: 1 a 1 y por equipos
+- Grabaciones, reconocimientos y material post-sesión
+
+[Pedir propuesta](https://wa.me/50763454868?text=Hola%20Miguel%2C%20me%20interesa%20el%20plan%20Intensivo%20de%20Negociar%20sin%20Romper.)
+
+### Integral
+
+8 a 10 horas + seguimiento individual
+
+desde USD 3,490
+
+Grupo de hasta 10 personas · aprox. USD 349 por persona
+
+- Todo lo del Intensivo
+- Una clínica virtual de 90 minutos con el grupo, 2 semanas después, para reforzar lo aplicado
+- Una sesión 1 a 1 de 1 hora para cada participante
+
+[Pedir propuesta](https://wa.me/50763454868?text=Hola%20Miguel%2C%20me%20interesa%20el%20plan%20Integral%20de%20Negociar%20sin%20Romper.)
+
+[Descarga la propuesta en PDF](https://mejorativa.com/propuestas/mejorativa-propuesta-negociar-sin-romper.pdf) (4 páginas, para compartir con tu equipo o con compras)
+
+**¿No sabes cuál elegir?** El Intensivo es el que recomiendo para empezar. Tarifas por grupo completo, en USD, más ITBMS, vigentes para jornadas realizadas en el primer semestre de 2027. Escríbeme y te envío la propuesta con fechas.
+
+### Condiciones
+
+Formato in-house: tu empresa pone el salón, internet, proyector, audio y coffee breaks. También disponible en formato virtual, con dinámicas diseñadas para que todos participen.
+
+Reserva con 50 % y saldo 48 horas antes de la sesión, o según la política de pago de tu empresa (orden de compra). Reprogramación sin costo con 7 días de aviso.
+
+Grupos reducidos: hasta 14 personas en Express e Intensivo y 10 en Integral. ¿Tu equipo es más grande? Ampliamos el grupo o trabajamos en cohortes, y definimos juntos el formato para cuidar la práctica de cada participante.
+
+Sesiones en sábado o entre semana, con coordinación previa. Fuera de la Ciudad de Panamá, viáticos y traslados se cotizan aparte.
+
+Las grabaciones de los ejercicios son solo para el aprendizaje de cada participante: se le entregan a él y no se comparten con la empresa sin su consentimiento.
+
+Al contratar, mencionaremos a tu empresa como cliente de Mejorativa, siempre con tu visto bueno y sin compartir información confidencial.
 
 ## Lo dicen ellos. Tal cual lo escribieron en Google.
 
@@ -120,74 +193,6 @@ Diferencia
 - Un facilitador que negoció con 15 entidades del Estado, directivos y proveedores.
 - Grabaciones de los ejercicios y, en el plan Integral, clínica y sesiones 1 a 1.
 
-Planes
-
-## Elige cómo empezar. Tu equipo ya negocia todos los días. Decide si lo hace a favor de sus resultados.
-
-### Express
-
-4 horas · media jornada
-
-desde USD 1,490
-
-Grupo de hasta 20 personas
-
-- Lo esencial del método, con prácticas guiadas
-- Material impreso para cada participante
-- Inscripción digital, encuesta y certificados digitales
-
-[Pedir propuesta](https://wa.me/50763454868?text=Hola%20Miguel%2C%20me%20interesa%20el%20plan%20Express%20de%20Negociar%20sin%20Romper.)
-
-Recomendado
-
-### Intensivo
-
-8 a 10 horas · en 2 jornadas
-
-desde USD 2,290
-
-Grupo de hasta 14 personas
-
-- Todo lo del Express
-- Diagnóstico previo con tu equipo de Talento Humano
-- Simulaciones completas: 1 a 1 y por equipos
-- Grabaciones, reconocimientos y material post-sesión
-
-[Pedir propuesta](https://wa.me/50763454868?text=Hola%20Miguel%2C%20me%20interesa%20el%20plan%20Intensivo%20de%20Negociar%20sin%20Romper.)
-
-### Integral
-
-8 horas + seguimiento individual
-
-desde USD 3,490
-
-Grupo de hasta 10 personas
-
-- Todo lo del Intensivo
-- Entrevista previa con cada participante para personalizar la jornada
-- Una clínica virtual de 90 minutos con el grupo, 2 semanas después
-- Una sesión 1 a 1 de 1 hora para cada participante
-
-[Pedir propuesta](https://wa.me/50763454868?text=Hola%20Miguel%2C%20me%20interesa%20el%20plan%20Integral%20de%20Negociar%20sin%20Romper.)
-
-[Descarga la propuesta en PDF](https://mejorativa.com/propuestas/mejorativa-propuesta-negociar-sin-romper.pdf) (4 páginas, para compartir con tu equipo o con compras)
-
-**¿No sabes cuál elegir?** La mayoría de los equipos empieza por el Intensivo. Precios en USD, más ITBMS, para programas contratados hasta el 31 de diciembre de 2026. El precio final depende del plan y del tamaño del grupo: escríbeme y te envío la propuesta con fechas.
-
-### Condiciones
-
-Formato in-house: tu empresa pone el salón, internet, proyector, audio y coffee breaks.
-
-Reserva de fecha con 50 %; el saldo se paga 48 horas antes de la sesión. Reprogramación sin costo con 7 días de aviso.
-
-Grupos reducidos para dar atención real: hasta 20 personas en Express, 14 en Intensivo y 10 en Integral. Los equipos más grandes se trabajan en cohortes.
-
-De preferencia, las jornadas se realizan en sábado, coordinadas según agenda.
-
-Fuera de la Ciudad de Panamá, los viáticos y traslados se cotizan aparte.
-
-Al contratar, autorizas a Mejorativa a mencionar a tu empresa y su experiencia como referencia, sin compartir información confidencial.
-
 Filtro honesto
 
 ## Para quién sí, y para quién no.
@@ -214,7 +219,19 @@ Llevo 15 años trabajando donde se cruzan la complejidad técnica y las conversa
 
 Entro donde hay fricción, ego y desconfianza, y trabajo con la gente hasta que la conversación cambia.
 
-Finalista mundial, Customer Excellence Awards 2022 Auditor Interno ISO 9001 Negociación, oratoria e inteligencia emocional aplicada
+≈1.3M
+: horas liberadas en los portafolios que lideré
+
+US$30M
+: en beneficios
+
++15
+: entidades del Estado alineadas en un mismo portafolio
+
++900
+: procesos rediseñados y +500 automatizaciones
+
+Formación en negociación, oratoria e inteligencia emocional aplicada.
 
 ## Preguntas frecuentes.
 
@@ -222,21 +239,54 @@ Finalista mundial, Customer Excellence Awards 2022 Auditor Interno ISO 9001 Nego
 
 El Intensivo es el que recomiendo: incluye diagnóstico previo con Talento Humano y simulaciones completas, 1 a 1 y por equipos. El Express sirve para arrancar con lo esencial y el Integral suma seguimiento individual para grupos de hasta 10.
 
+¿Cuánto cuesta?
+
+Desde USD 1,490 más ITBMS por grupo, con el plan Express de 4 horas para hasta 14 personas. El Intensivo, el que recomiendo, va desde USD 2,290 y el Integral desde USD 3,490. Son tarifas por grupo completo, vigentes para jornadas del primer semestre de 2027.
+
 ¿Se usan casos de mi empresa?
 
 Sí. La preparación y las simulaciones se trabajan con casos de tu empresa, y en el Intensivo hacemos antes un diagnóstico con tu equipo de Talento Humano.
 
+¿Es presencial o virtual?
+
+Los dos. Voy a tu sede o lo hacemos en formato virtual, con dinámicas diseñadas para que todos participen.
+
+¿Qué días se puede hacer?
+
+En sábado o entre semana, con coordinación previa.
+
 ¿Cómo se reserva una fecha?
 
-Con el 50 % del plan. El saldo se paga 48 horas antes de la sesión y puedes reprogramar sin costo con 7 días de aviso.
-
-¿Cuánto cuesta?
-
-Desde USD 1,490 más ITBMS por grupo, con el plan Express de 4 horas para hasta 20 personas. El Intensivo, el que recomendamos, va desde USD 2,290. Escríbeme por WhatsApp o por correo y te envío la propuesta con fechas.
+Con el 50 % del plan. El saldo se paga 48 horas antes de la sesión, o según la política de pago de tu empresa con orden de compra. Puedes reprogramar sin costo con 7 días de aviso.
 
 ¿Qué pasa si mi equipo es más grande?
 
-Lo dividimos en cohortes, para que cada grupo mantenga el tamaño que permite practicar y recibir feedback directo.
+Ampliamos el grupo o trabajamos en cohortes. Definimos juntos el formato para que cada persona practique y reciba feedback directo.
+
+¿Cómo se mide el resultado?
+
+Cada participante responde una encuesta antes del taller y otra después. Tú recibes el comparativo.
+
+Más allá de esta jornada
+
+## Cuando tu equipo quiera ir más lejos.
+
+[### Capacitación in-house
+
+- Presentar para Decidir : presentaciones y storytelling
+- Reuniones altamente efectivas
+- Dinámicas ágiles de colaboración](https://mejorativa.com/empresas/)
+[### Consultoría
+
+- Captura de valor y retorno de iniciativas
+- Priorización y gobernanza de portafolio
+- Simplificación y automatización de procesos](https://mejorativa.com/empresas/)
+[### Inteligencia artificial
+
+- Diagnóstico de madurez en IA
+- Gobernanza y uso responsable de IA
+- Metodología de captura de beneficios
+- Adopción y laboratorios de ideación](https://mejorativa.com/inteligencia-artificial/)
 
 ## Sigue leyendo
 
@@ -254,24 +304,3 @@ Escríbeme con el plan que te interesa y te propongo fechas.
 [Pedir fechas por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Negociar%20sin%20Romper%20en%20mi%20empresa.) [+507 6345-4868](https://wa.me/50763454868)
 [miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
 [@mejorativa](https://www.instagram.com/mejorativa/)
-
-Más allá de esta jornada
-
-## Cuando tu equipo quiera ir más lejos.
-
-[### Capacitación in-house
-
-- Presentar sin Aburrir : presentaciones y storytelling
-- Reuniones altamente efectivas
-- Dinámicas ágiles de colaboración](https://mejorativa.com/empresas/)
-[### Consultoría
-
-- Captura de valor y retorno de iniciativas
-- Priorización y gobernanza de portafolio
-- Simplificación y automatización de procesos](https://mejorativa.com/empresas/)
-[### Inteligencia artificial
-
-- Diagnóstico de madurez en IA
-- Gobernanza y uso responsable de IA
-- Metodología de captura de beneficios
-- Adopción y laboratorios de ideación](https://mejorativa.com/inteligencia-artificial/)

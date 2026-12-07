@@ -29,9 +29,17 @@ En la sala, practicando. Ciudad de Panamá.
 - “Se recomienda al 1000 porciento.” **Jonathan V.**
 - “Excelente el trabajo y presentación de Miguel y el equipo.” **Federico V.**
 - “Excelente buenas ideas que pondré en práctica.” **Carlos T.**
- Leer](https://mejorativa.com/#resenas)
+ Leer](https://mejorativa.com/#resenas) Próximo taller abierto · Ciudad de Panamá
+
+## Taller de Negociación Inteligente
+
+Sábado 19 de diciembre · 9:00 a. m. a 1:00 p. m. · Sitio Cürrao, Bella Vista · **$80** por persona
+
+[Apartar mi lugar](https://mejorativa.com/taller-negociacion/)
 
 ## Cómo puedo ayudarte. A tu medida, a tu ritmo, donde lo necesites.
+
+Para tu empresa
 
 Capacitación in-house
 
@@ -39,35 +47,9 @@ Capacitación in-house
 
 Diseñamos juntos el programa, los horarios y el espacio que tu equipo necesita. Lo vivimos en tu sede, con los casos reales de tu gente, para que funcione en tu realidad.
 
-Medias jornadas De preferencia en sábado Grupos reducidos Diseño a la medida
+Negociación y presentaciones En tu sede o virtual Grupos reducidos Desde USD 1,490 por grupo
 
 [Ver capacitación para empresas](https://mejorativa.com/empresas/)
-
-Talleres abiertos
-
-### Para quien quiere crecer por su cuenta
-
-Cuatro horas, presencial. Lo que aprendes ahí se queda, porque pasas las cuatro horas practicando.
-
-[Próximo: Taller de Negociación Inteligente, 19 dic](https://mejorativa.com/talleres/)
-
-Coaching 1 a 1
-
-### Para líderes que quieren verse distinto
-
-Para mirar con otros ojos una conversación difícil, una decisión o tu próximo momento importante: una presentación, una negociación o una entrevista.
-
-[Ver coaching 1 a 1](https://mejorativa.com/coaching/)
-
-Consultoría
-
-### Cuando el cambio necesita más que un taller
-
-- Captura de valor y retorno de iniciativas
-- Priorización y gobernanza de portafolio
-- Simplificación y automatización de procesos
-
-[Ver programas y consultoría](https://mejorativa.com/empresas/)
 
 Inteligencia artificial
 
@@ -79,6 +61,42 @@ Inteligencia artificial
 - Adopción y laboratorios de ideación
 
 [Haz el diagnóstico gratis](https://mejorativa.com/diagnostico-ia/)
+
+Consultoría
+
+### Cuando el cambio necesita más que un taller
+
+- Captura de valor y retorno de iniciativas
+- Priorización y gobernanza de portafolio
+- Simplificación y automatización de procesos
+
+[Ver programas y consultoría](https://mejorativa.com/empresas/)
+
+Para ti
+
+Talleres abiertos
+
+### Para quien quiere crecer por su cuenta
+
+Cuatro horas, presencial. Lo que aprendes ahí se queda, porque pasas las cuatro horas practicando.
+
+ [Próximo: Negociación Inteligente, 19 dic](https://mejorativa.com/talleres/)
+
+Coaching 1 a 1
+
+### Para líderes que quieren verse distinto
+
+Para mirar con otros ojos una conversación difícil, una decisión o tu próximo momento importante: una presentación, una negociación o una entrevista.
+
+[Ver coaching 1 a 1](https://mejorativa.com/coaching/)
+
+CV en el Quirófano
+
+### Para que tu hoja de vida pase el filtro
+
+Súbela y en un minuto ves, gratis, lo que ve la máquina, el reclutador y quien lee tu voz.
+
+[Revisar mi CV gratis](https://mejorativa.com/cv-en-el-quirofano/)
 
 Recursos gratis
 
@@ -144,29 +162,29 @@ Comunidad Mejorativa
 
 ## Preguntas frecuentes. Lo que suelen preguntarme antes de empezar.
 
+¿Cuánto cuesta?
+
+Los programas para empresas van desde USD 1,490 más ITBMS por grupo, tanto Negociar sin Romper como Presentar para Decidir. El taller abierto del 19 de diciembre cuesta $80 por persona y el informe de CV en el Quirófano, $9.99.
+
 ¿Las capacitaciones son en mi empresa o en otro lugar?
 
-Los programas para empresas son in-house: los hago en tu sede. Tu empresa pone el salón, internet, proyector, audio y coffee breaks. También doy talleres abiertos, a los que cualquier persona se puede inscribir.
+Los programas para empresas son in-house: los hago en tu sede, y también en formato virtual. En tu sede, tu empresa pone el salón, internet, proyector, audio y coffee breaks. Además doy talleres abiertos, a los que cualquier persona se puede inscribir.
 
 ¿Cuánto dura cada programa?
 
-Trabajo en medias jornadas. Negociar sin Romper, en su plan recomendado (Intensivo), son 8 a 10 horas repartidas en 2 jornadas. Presentar sin Aburrir son 2 sesiones de 4 horas con 2 semanas de práctica entre ambas.
-
-¿Cuánto cuesta?
-
-Los programas para empresas empiezan desde USD 1,200 más ITBMS por grupo: Presentar sin Aburrir cuesta USD 200 por persona y Negociar sin Romper va desde USD 1,490. El próximo taller abierto cuesta $80 por persona y el informe de CV en el Quirófano, $9.99.
+Trabajo en medias jornadas. Los dos programas tienen un plan Express de 4 horas. El plan recomendado (Intensivo) son 8 a 10 horas en 2 jornadas en Negociar sin Romper, y 2 sesiones de 4 horas con 2 semanas de práctica entre ambas en Presentar para Decidir.
 
 ¿Qué días trabajas con empresas?
 
-De preferencia en sábado, coordinado según tu agenda.
+En sábado o entre semana, con coordinación previa.
 
 ¿Cuántas personas pueden participar?
 
-Grupos pequeños, para que cada persona practique y reciba feedback directo: de 6 a 8 en Presentar sin Aburrir y hasta 14 en el plan recomendado de Negociar sin Romper. Los equipos más grandes se trabajan en cohortes.
+Grupos pequeños, para que cada persona practique y reciba feedback directo: hasta 14 en Negociar sin Romper y hasta 8 en el plan recomendado de Presentar para Decidir. Si tu equipo es más grande, ampliamos el grupo o trabajamos en cohortes.
 
 ¿Trabajas fuera de la Ciudad de Panamá?
 
-Sí. Fuera de la Ciudad de Panamá, los viáticos y traslados se cotizan aparte.
+Sí. Fuera de la Ciudad de Panamá, los viáticos y traslados se cotizan aparte. En formato virtual trabajo con equipos de cualquier país.
 
 ¿Haces sesiones individuales?
 

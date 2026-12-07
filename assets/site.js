@@ -36,12 +36,19 @@
   addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
   onScroll();
 
-  /* Medición sin cookies (Umami): clics en WhatsApp, correo y teléfono */
+  /* Contactos: clic en WhatsApp, correo o teléfono. Solo se mide si la persona aceptó las cookies de Meta (mx.js); si no, no sale nada. */
   d.addEventListener('click',function(e){
-    var a=e.target.closest('a[href]'); if(!a)return;
-    var h=a.getAttribute('href'), ev=null;
-    if(h.indexOf('wa.me')>-1)ev='clic_whatsapp'; else if(h.indexOf('mailto:')===0)ev='clic_correo'; else if(h.indexOf('tel:')===0)ev='clic_llamar';
-    if(ev&&window.umami)umami.track(ev,{ubicacion:a.getAttribute('data-where')||'',pagina:location.pathname});
+    var a=e.target.closest('a[href]'); if(!a||!window.mjPixel)return;
+    var h=a.getAttribute('href'), canal=h.indexOf('wa.me')>-1?'WhatsApp':h.indexOf('mailto:')===0?'Correo':h.indexOf('tel:')===0?'Teléfono':'';
+    if(canal)window.mjPixel('Contact',{content_category:canal,content_name:canal+' · '+(a.getAttribute('data-where')||location.pathname)});
+  });
+
+  /* Fechas que vencen solas: pasada la hora de data-hasta, el bloque se oculta y aparece el de data-luego,
+     o el texto cambia por data-luego-texto. Así el sitio no anuncia un taller que ya pasó. */
+  d.querySelectorAll('[data-hasta]').forEach(function(el){
+    var t=Date.parse(el.getAttribute('data-hasta')); if(!t||Date.now()<t)return;
+    var txt=el.getAttribute('data-luego-texto'), alt=d.getElementById(el.getAttribute('data-luego')||'');
+    if(txt!==null){el.textContent=txt}else{el.hidden=true;if(alt)alt.hidden=false}
   });
 
 
@@ -50,7 +57,7 @@
   /* Regla de las frases: cada una se tiene que entender sola, sin depender de la parte del refrán que se omite.
      «Llévala puesta» solo sale con las frases que están en la tienda (enTienda); revisar la lista al sumar o quitar productos. */
   var enTienda=['El fin justifica… los miedos.','Dalo hoy… aunque sea temblando.','Cuando una puerta se cierra… yo construyo otra.','Ver para creer… creer para ver.','En mi mente… ya soy el mejor.','Nunca es tarde… llegaste con más historia y experiencia.','El que la hace, la paga… y el que no suelta, cumple condena.','Dime con quién andas… y te diré dónde floreces.','A veces tengo miedo… porque todo lo que pasa por mi mente se vuelve realidad.','El que busca… se encuentra.','A Dios rogando… y con el mazo dando.'];
-  var cuentos=['El fin justifica… los miedos.','Dalo hoy… aunque sea temblando.','Cuando una puerta se cierra… yo construyo otra.','Ver para creer… creer para ver.','En mi mente… ya soy el mejor.','Nunca es tarde… llegaste con más historia y experiencia.','Más vale malo conocido… hasta que perdiste tiempo valioso allí.','El que la hace, la paga… y el que no suelta, cumple condena.','Dime con quién andas… y te diré dónde floreces.','Cada quien tiene lo que se merece… o lo que puede sostener.','A Dios rogando… y con el mazo dando.','A veces tengo miedo… porque todo lo que pasa por mi mente se vuelve realidad.','El que se fue a Sevilla perdió su silla… yo traje la mía.','En boca cerrada… no entran descuentos.','El que busca… se encuentra.','Temblando… pero voy.','Crea fama… y échate a crecer.'];
+  var cuentos=['El fin justifica… los miedos.','Dalo hoy… aunque sea temblando.','Cuando una puerta se cierra… yo construyo otra.','Ver para creer… creer para ver.','En mi mente… ya soy el mejor.','Nunca es tarde… llegaste con más historia y experiencia.','Más vale malo conocido… hasta que perdiste tiempo valioso allí.','El que la hace, la paga… y el que no suelta, cumple condena.','Dime con quién andas… y te diré dónde floreces.','Cada quien tiene lo que se merece… o lo que puede sostener.','A Dios rogando… y con el mazo dando.','A veces tengo miedo… porque todo lo que pasa por mi mente se vuelve realidad.','En boca cerrada… no entran descuentos.','El que busca… se encuentra.','Temblando… pero voy.','Crea fama… y échate a crecer.'];
   var propias=['No somos lo que decimos. Somos lo que repetimos.','Cambia el observador y cambia el resultado.','Toda conversación es una oportunidad de crear un futuro distinto.','Damos lo que somos. Ni más, ni menos.','Atrévete a ser más.'];
   function pick(a){return a[Math.floor(Math.random()*a.length)]}
 

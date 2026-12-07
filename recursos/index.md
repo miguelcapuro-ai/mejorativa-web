@@ -66,3 +66,15 @@ Desde USD 1,490 más ITBMS por grupo.](https://mejorativa.com/propuestas/mejorat
 Presentar para Decidir
 
 Desde USD 1,490 más ITBMS por grupo.](https://mejorativa.com/propuestas/mejorativa-propuesta-presentar-sin-aburrir.pdf)
+
+Llévalo a la práctica
+
+## Leerlo ayuda. Practicarlo lo cambia.
+
+En los talleres abiertos lo practicas con tu caso real, en grupo pequeño. Y si es para tu equipo, lo llevo a tu empresa.
+
+[Ver talleres abiertos](https://mejorativa.com/talleres/) [Programas para empresas](https://mejorativa.com/empresas/)
+
+[+507 6345-4868](https://wa.me/50763454868)
+[miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
+[@mejorativa](https://www.instagram.com/mejorativa/)

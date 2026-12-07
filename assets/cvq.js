@@ -462,7 +462,7 @@
     }
     h += pestanas(T, inf);
     h += '<div class="signoff"><blockquote>' + fmt(inf.cierre) + '</blockquote><div class="who"><img src="' + ASSETS + '../img/miguel-capuro-160.webp" alt="" width="52" height="52"><div><b>Miguel Capuro</b><span>Líder de Mejorativa · Damos lo que somos. Ni más, ni menos.</span></div></div></div>';
-    h += '<div class="next no-print"><a href="' + ASSETS + '../guias/pedir-aumento/"><b>¿Te llamaron? Negocia tu oferta.</b><span>La guía para pedir lo que vales sin romper la relación.</span></a><a href="' + ASSETS + '../presentaciones/"><b>Preséntate con seguridad.</b><span>Presentar sin Aburrir: para la entrevista y para lo que viene después.</span></a><a href="' + ASSETS + '../empresas/"><b>¿Tu equipo necesita esto?</b><span>CV en el Quirófano en vivo para tu empresa, universidad o club.</span></a></div>';
+    h += '<div class="next no-print"><a href="' + ASSETS + '../guias/pedir-aumento/"><b>¿Te llamaron? Negocia tu oferta.</b><span>La guía para pedir lo que vales sin romper la relación.</span></a><a href="' + ASSETS + '../coaching/"><b>Prepara tu entrevista.</b><span>Una sesión 1 a 1: practicas en voz alta y recibes feedback directo.</span></a><a href="' + ASSETS + '../empresas/"><b>¿Tu equipo necesita esto?</b><span>CV en el Quirófano en vivo para tu empresa, universidad o club.</span></a></div>';
     h += '<p class="note-sm">Este informe lo preparó una inteligencia artificial con el método CV en el Quirófano de Mejorativa. Revísalo con criterio: cada línea de tu CV la tienes que poder defender en la entrevista. No garantiza un empleo.</p>';
     return h;
   }

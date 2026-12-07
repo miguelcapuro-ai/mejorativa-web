@@ -1,0 +1,11 @@
+# Dependabot revisa una vez al mes si las acciones de GitHub que usan los flujos tienen versión nueva
+# y abre un pull request con la actualización. Gratis.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "Acciones"

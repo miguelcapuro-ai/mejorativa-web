@@ -29,6 +29,8 @@ Zeylineth C. · Reseña en Google
 
 **Facilita Miguel Capuro** Líder de Mejorativa
 
+¿Lo quieres para tu equipo? [Mira Negociar sin Romper, el programa para empresas](https://mejorativa.com/negociacion/).
+
 **$80** por persona · pago único
 
 Para esta primera edición, el precio de fundadores es $80, para que conozcas la sala, las dinámicas y sigas creciendo con nosotros.

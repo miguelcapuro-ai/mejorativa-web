@@ -1,0 +1,6 @@
+# Mejorativa · contacto para reportar un problema de seguridad
+# Si encuentras una falla en mejorativa.com, panel.mejorativa.com o tiendalove.mejorativa.com, escríbenos antes de publicarla.
+Contact: mailto:miguelcapuro@mejorativa.com
+Expires: 2027-12-07T05:00:00.000Z
+Preferred-Languages: es, en
+Canonical: https://mejorativa.com/.well-known/security.txt

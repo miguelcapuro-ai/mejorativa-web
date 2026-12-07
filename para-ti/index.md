@@ -48,3 +48,15 @@ Una frase por semana
 Un ejercicio corto cada semana y el aviso de los talleres antes que nadie.
 
 Unirme](https://mejorativa.com/comunidad/)
+
+Siguiente paso
+
+## Cuéntame qué tienes por delante. Te digo por dónde empezar.
+
+Una entrevista, una negociación, una presentación. Me escribes y vemos qué te sirve más.
+
+[Escríbeme por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20saber%20por%20d%C3%B3nde%20empezar.) [¿Vienes por tu empresa? Mira los programas](https://mejorativa.com/empresas/)
+
+[+507 6345-4868](https://wa.me/50763454868)
+[miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
+[@mejorativa](https://www.instagram.com/mejorativa/)

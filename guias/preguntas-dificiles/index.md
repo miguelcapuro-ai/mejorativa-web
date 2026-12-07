@@ -10,7 +10,7 @@ Guía de presentaciones · Miguel Capuro
 
 Actualizada el 3 de diciembre de 2026 · 5 minutos de lectura
 
-Para responder una pregunta difícil en una presentación, escucha la pregunta completa, haz una pausa de dos o tres segundos, contesta primero lo que te preguntaron en una o dos frases y luego conecta con tu mensaje principal. Si no sabes la respuesta, dilo, explica qué dato te falta y comprométete con una fecha. Casi todas las preguntas difíciles se pueden adivinar, así que la mejor respuesta se prepara antes de subir. Es lo que practicamos en [Presentar sin Aburrir](https://mejorativa.com/presentaciones/).
+Para responder una pregunta difícil en una presentación, escucha la pregunta completa, haz una pausa de dos o tres segundos, contesta primero lo que te preguntaron en una o dos frases y luego conecta con tu mensaje principal. Si no sabes la respuesta, dilo, explica qué dato te falta y comprométete con una fecha. Casi todas las preguntas difíciles se pueden adivinar, así que la mejor respuesta se prepara antes de subir. Es lo que practicamos en [Presentar para Decidir](https://mejorativa.com/presentaciones/).
 
 **En resumen**
 
@@ -20,7 +20,7 @@ Para responder una pregunta difícil en una presentación, escucha la pregunta c
 - **Puente:** cierra conectando con la idea que quieres que la sala recuerde.
 - **Si no sabes:** dilo, explica qué falta y pon una fecha.
 
-¿Quieres que tu equipo lo practique con sus presentaciones reales? [Mira Presentar sin Aburrir](https://mejorativa.com/presentaciones/).
+¿Quieres que tu equipo lo practique con sus presentaciones reales? [Mira Presentar para Decidir](https://mejorativa.com/presentaciones/).
 
 ## La pregunta difícil casi nunca te toma por sorpresa
 
@@ -96,7 +96,7 @@ Llévalo a la sala
 
 ## Las preguntas se adivinan. Las respuestas se ensayan.
 
-En Presentar sin Aburrir tu equipo ensaya sus presentaciones reales, incluidas las preguntas que más teme, para responder con calma frente a quien decide.
+En Presentar para Decidir tu equipo ensaya sus presentaciones reales, incluidas las preguntas que más teme, para responder con calma frente a quien decide.
 
 [Ver el taller de presentaciones](https://mejorativa.com/presentaciones/) [+507 6345-4868](https://wa.me/50763454868)
 [miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
