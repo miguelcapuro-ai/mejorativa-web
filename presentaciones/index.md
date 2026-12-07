@@ -59,6 +59,20 @@ Abrir con la conclusión ante quien decide, con la Pirámide Minto.
 
 Responder preguntas difíciles sin perder el hilo ni la calma.
 
+Míralo en una lámina
+
+## La misma reunión, dos láminas. Una informa. La otra pide una decisión.
+
+Hoy necesitamos su aprobación para arrancar la fase 1.
+
+1. *Inspiración* Cada semana se nos enfrían clientes que ya habían dicho que sí.
+2. *Situación* Las ventas viven en tres hojas distintas y nadie ve el pedido completo.
+3. *Acciones* Unificar el registro en un solo sistema, en dos fases.
+4. *Resultados* Un solo lugar para seguir cada pedido, de la venta a la entrega.
+5. *Invitación* Aprobar hoy la fase 1 para empezar este mes.
+
+Ejemplo ilustrativo. En la sala lo construyes con un caso real de tu empresa.
+
 La jornada
 
 ## Así empieza el hábito.
@@ -155,7 +169,7 @@ Grupo de hasta 8 personas · aprox. USD 436 por persona
 
 **¿No sabes cuál elegir?** El Intensivo es el que recomendamos: el hábito se forma entre las dos sesiones. Tarifas por grupo completo, en USD, más ITBMS, vigentes para jornadas realizadas en el primer semestre de 2027. Los grupos son pequeños porque cada participante presenta varias veces.
 
-### Condiciones
+Condiciones de contratación
 
 Formato in-house: tu empresa pone el salón, internet, proyector, audio y coffee breaks. También disponible en formato virtual, con dinámicas diseñadas para que todos participen.
 

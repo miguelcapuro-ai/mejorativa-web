@@ -45,6 +45,10 @@ Lo que trabajamos
 
 **En la sala** Cerrar cada acuerdo con responsable, plazo y seguimiento.
 
+Pruébalo ahora
+
+## Tus tres números. La preparación que usamos en la sala, en un minuto.
+
 La experiencia
 
 ## Así se vive la jornada.
@@ -140,7 +144,7 @@ Grupo de hasta 10 personas · aprox. USD 349 por persona
 
 **¿No sabes cuál elegir?** El Intensivo es el que recomendamos para empezar. Tarifas por grupo completo, en USD, más ITBMS, vigentes para jornadas realizadas en el primer semestre de 2027. Escríbenos y te enviamos la propuesta con fechas.
 
-### Condiciones
+Condiciones de contratación
 
 Formato in-house: tu empresa pone el salón, internet, proyector, audio y coffee breaks. También disponible en formato virtual, con dinámicas diseñadas para que todos participen.
 
@@ -175,9 +179,7 @@ Al contratar, mencionaremos a tu empresa como cliente de Mejorativa, siempre con
 
 ](https://www.instagram.com/mejorativa/reel/DaZTG22sTEE/)
 
-Diferencia
-
-## Por qué es distinta. Lo que no vas a encontrar en una capacitación tradicional.
+¿En qué se diferencia de una capacitación tradicional?
 
 ### Capacitación tradicional
 

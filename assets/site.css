@@ -1083,3 +1083,54 @@ p,li,.lead{text-wrap:pretty}
 .crumbs a{display:inline-block;padding-block:12px;margin-block:-12px}
 /* Nombres claros para los colores de siempre: --gold es el ladrillo y --gold-bright el celeste (se conservan por compatibilidad) */
 :root{--accent:var(--brick);--sky-light:var(--sky-2)}
+
+/* Bloque 2 · dic 2026 */
+/* Planes en pestañas en el celular: se compara sin recordar */
+.plan-tabs{display:none}
+@media (max-width:760px){
+  .plan-tabs{display:flex;gap:4px;margin-top:clamp(28px,5vw,40px);padding:4px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+  .plan-tabs button{flex:1;min-height:44px;border:0;border-radius:999px;background:transparent;font:inherit;font-weight:700;color:var(--muted);cursor:pointer}
+  .plan-tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+  .plan-tabs button:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+  .plans.tabbed{margin-top:14px}
+  .plans.tabbed .plan:not(.on){display:none}
+}
+/* Acordeones cortos (condiciones, comparación) */
+.faq.acc details{border-top:1px solid var(--line-strong)}
+.faq.acc .terms{margin-top:8px;margin-bottom:22px}
+.faq.acc .compare{margin-top:8px;margin-bottom:26px}
+.sec-slim{padding-block:clamp(28px,4vw,48px)}
+/* Herramienta: tus tres números */
+.tool{margin-top:clamp(28px,4vw,44px);padding:clamp(22px,3vw,36px);border-radius:24px;background:var(--surface);border:1px solid var(--line);display:grid;gap:20px;max-width:980px}
+.tool-intro{color:var(--text);max-width:62ch}
+.tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:860px){.tool-grid{grid-template-columns:1fr}}
+.tool label{display:grid;gap:6px;align-content:start}
+.tool label b{color:var(--ink);font-size:1.02rem}
+.tool label span{color:var(--muted);font-size:.95rem;line-height:1.4}
+.tool input{font:inherit;font-size:1rem;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line-strong);background:#fff;color:var(--ink)}
+.tool input:focus-visible{outline:2px solid var(--navy);outline-offset:1px;border-color:var(--navy)}
+.tool .btn{justify-self:start;border:0;cursor:pointer;font-family:inherit}
+.tool-out{padding:20px 22px;border-radius:18px;background:var(--ink);color:#fff;display:grid;gap:10px}
+.tool-out p{color:#DCE6F2}
+.tool-out b{color:#fff}
+.tool-out .warn{color:#EE7E64;font-weight:700}
+.tool-out .copy{justify-self:start;margin-top:4px;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.tool-note{font-size:.9rem;color:var(--muted)}
+/* Dos láminas: antes y con i-STAR-I */
+.slides{margin-top:clamp(28px,4vw,44px);max-width:860px}
+.seg{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.seg button{min-height:44px;padding:0 20px;border:0;border-radius:999px;background:transparent;font:inherit;font-weight:700;color:var(--muted);cursor:pointer}
+.seg button[aria-selected="true"]{background:var(--ink);color:#fff}
+.seg button:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.slide{margin:18px 0 0}
+.sheet-s{aspect-ratio:16/10;padding:clamp(18px,4vw,44px);border-radius:16px;background:#fff;border:1px solid var(--line-strong);box-shadow:0 24px 48px -28px rgba(11,31,58,.35);display:flex;flex-direction:column;gap:clamp(10px,2vw,18px);overflow:hidden}
+.s-title{font-weight:900;color:var(--ink);font-size:clamp(1.05rem,2.6vw,1.8rem);line-height:1.15;letter-spacing:-.015em}
+.before ul{margin:0;padding-left:1.1em;display:grid;gap:clamp(2px,.6vw,8px);color:var(--muted);font-size:clamp(.9rem,1.6vw,1.05rem)}
+.istari{list-style:none;margin:0;padding:0;display:grid;gap:clamp(6px,1.2vw,12px)}
+.istari li{font-size:clamp(.9rem,1.6vw,1.05rem);line-height:1.35;color:var(--text);padding-left:12px;border-left:3px solid var(--line-strong)}
+.istari li:last-child{border-left-color:var(--brick)}
+.istari em{font-style:normal;font-weight:800;color:var(--navy);margin-right:8px}
+.istari li:last-child em{color:var(--brick)}
+@media (max-width:560px){.sheet-s{aspect-ratio:auto}}
+.slide figcaption{margin-top:14px;color:var(--muted);max-width:62ch}
