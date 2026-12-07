@@ -4,28 +4,34 @@ URL: https://mejorativa.com/miguel-capuro/
 
 > Miguel Capuro, instructor, coach y facilitador en Panamá. Ex Subsecretario de Digitalización, MBA y Black Belt Lean Six Sigma. Fundador de Mejorativa.
 
-Instructor, coach y facilitador en Panamá · fundador de Mejorativa
+Desarrollo profesional en Panamá · fundada por Miguel Capuro
 
-# Miguel Capuro
+# Mejorativa. Una organización con alma de taller.
 
-Soy instructor, soy coach y ayudo a personas a crecer. Ese es mi estilo de vida.
+Somos una organización panameña de desarrollo profesional, registrada como Mejorativa by Miguel Capuro desde diciembre de 2025. Entrenamos a personas y equipos para negociar, presentar y comunicar, y acompañamos a empresas a gobernar la inteligencia artificial.
 
-Entreno a personas y equipos para negociar sin romper relaciones y presentar sus ideas con claridad ante quien decide. Llevo 15 años trabajando donde se cruzan la complejidad técnica y las conversaciones humanas.
+[Escríbenos por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20vi%20tu%20perfil%20en%20mejorativa.com%20y%20quiero%20conversar%20contigo.)
+[Conoce a quien la fundó](https://mejorativa.com/miguel-capuro/#h-fundador)
 
-[Escríbeme por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20vi%20tu%20perfil%20en%20mejorativa.com%20y%20quiero%20conversar%20contigo.)
-[Ver mi LinkedIn](https://www.linkedin.com/in/miguelcapuro/)
+Cómo trabajamos
 
-Sobre Mejorativa
-
-## Una organización con alma de taller.
-
-Mejorativa es una organización panameña de desarrollo profesional, registrada como Mejorativa by Miguel Capuro desde diciembre de 2025. Entrenamos a personas y equipos para negociar, presentar y comunicar, y acompañamos a empresas a gobernar la inteligencia artificial.
+## Cada tarea, en las manos correctas.
 
 **Lo humano, con humanos.** La sala, el coaching y las conversaciones difíciles las lleva una persona, siempre.
 
 **Lo operativo, con agentes.** Construimos nuestros propios agentes de inteligencia artificial para lo repetitivo: la revisión de CV de CV en el Quirófano, la atención inicial y la gestión de pedidos. Es lo mismo que enseñamos a las empresas, aplicado primero en casa.
 
 **Lo especializado, con aliados.** Cuando un proyecto pide un experto técnico, sumamos pares que conocemos y en quienes confiamos.
+
+Quién la fundó
+
+## Miguel Capuro. Instructor, coach y facilitador.
+
+Soy instructor, soy coach y ayudo a personas a crecer. Ese es mi estilo de vida.
+
+Entreno a personas y equipos para negociar sin romper relaciones y presentar sus ideas con claridad ante quien decide. Llevo 15 años trabajando donde se cruzan la complejidad técnica y las conversaciones humanas.
+
+[Ver el LinkedIn de Miguel](https://www.linkedin.com/in/miguelcapuro/)
 
 Mi historia
 

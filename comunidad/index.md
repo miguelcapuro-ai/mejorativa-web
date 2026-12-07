@@ -1,4 +1,4 @@
-# Comunidad Mejorativa: una frase y un ejercicio por semana | Mejorativa
+# Comunidad Mejorativa: una frase y un ejercicio por semana
 
 URL: https://mejorativa.com/comunidad/
 

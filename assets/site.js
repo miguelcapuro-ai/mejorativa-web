@@ -77,7 +77,8 @@
     var lb=d.createElement('b');lb.textContent='Frase para hoy';
     var q=d.createElement('q');q.textContent=fr;
     box.appendChild(lb);box.appendChild(q);
-    if(useC&&enTienda.indexOf(fr)>-1){var a=d.createElement('a');a.href=TIENDA;a.target='_blank';a.rel='noopener';a.textContent='Llévala puesta';box.appendChild(a)}
+    var corp=/^\/(empresas|negociacion|presentaciones|inteligencia-artificial|diagnostico-ia)\//.test(location.pathname);
+    if(useC&&!corp&&enTienda.indexOf(fr)>-1){var a=d.createElement('a');a.href=TIENDA;a.target='_blank';a.rel='noopener';a.textContent='Llévala puesta';box.appendChild(a)}
     foot.insertBefore(box,foot.firstChild);
   }
 
@@ -140,9 +141,9 @@
   d.body.appendChild(hint);
   function colocar(){var t=movil?d.querySelector('.burger'):nav;if(!t)return;var r=t.getBoundingClientRect(),hw=hint.offsetWidth,cx=r.left+r.width/2,left=Math.min(Math.max(cx,hw/2+12),innerWidth-hw/2-12);hint.style.left=left+'px';hint.style.top=(r.bottom+14)+'px';hint.style.setProperty('--ax',(cx-left+hw/2)+'px')}
   function cerrar(){hint.classList.remove('on');setTimeout(function(){hint.remove()},600);root.classList.remove('nav-intro');try{localStorage.setItem(KEY,'1')}catch(e){};removeEventListener('scroll',alScroll)}
-  function alScroll(){if(scrollY>220)cerrar()}
-  setTimeout(function(){colocar();hint.classList.add('on')},900);
-  setTimeout(cerrar,7500);
+  var mostrado=false,quieto;
+  function mostrar(){if(mostrado)return;mostrado=true;colocar();hint.classList.add('on');setTimeout(cerrar,4000)}
+  function alScroll(){if(scrollY<300)return;clearTimeout(quieto);quieto=setTimeout(mostrar,600)}
   addEventListener('scroll',alScroll,{passive:true});
   nav.addEventListener('click',cerrar,{once:true});
   addEventListener('resize',colocar);

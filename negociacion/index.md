@@ -14,7 +14,7 @@ Reuniones que terminan sin decisión. Escalamientos a gerencia por temas que se 
 
 Desde USD 1,490 + ITBMS por grupo De 4 a 10 horas Hasta 14 personas En tu sede o virtual Casos de tu empresa
 
-[Pedir fechas por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Negociar%20sin%20Romper%20en%20mi%20empresa.)
+[Pedir propuesta por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Negociar%20sin%20Romper%20en%20mi%20empresa.)
 [Ver planes y precios](https://mejorativa.com/negociacion/#planes)
 
 Lo que trabajamos
@@ -138,7 +138,7 @@ Grupo de hasta 10 personas · aprox. USD 349 por persona
 
 [Descarga la propuesta en PDF](https://mejorativa.com/propuestas/mejorativa-propuesta-negociar-sin-romper.pdf) (4 páginas, para compartir con tu equipo o con compras)
 
-**¿No sabes cuál elegir?** El Intensivo es el que recomiendo para empezar. Tarifas por grupo completo, en USD, más ITBMS, vigentes para jornadas realizadas en el primer semestre de 2027. Escríbeme y te envío la propuesta con fechas.
+**¿No sabes cuál elegir?** El Intensivo es el que recomendamos para empezar. Tarifas por grupo completo, en USD, más ITBMS, vigentes para jornadas realizadas en el primer semestre de 2027. Escríbenos y te enviamos la propuesta con fechas.
 
 ### Condiciones
 
@@ -237,11 +237,11 @@ Formación en negociación, oratoria e inteligencia emocional aplicada.
 
 ¿Qué plan me conviene?
 
-El Intensivo es el que recomiendo: incluye diagnóstico previo con Talento Humano y simulaciones completas, 1 a 1 y por equipos. El Express sirve para arrancar con lo esencial y el Integral suma seguimiento individual para grupos de hasta 10.
+El Intensivo es el que recomendamos: incluye diagnóstico previo con Talento Humano y simulaciones completas, 1 a 1 y por equipos. El Express sirve para arrancar con lo esencial y el Integral suma seguimiento individual para grupos de hasta 10.
 
 ¿Cuánto cuesta?
 
-Desde USD 1,490 más ITBMS por grupo, con el plan Express de 4 horas para hasta 14 personas. El Intensivo, el que recomiendo, va desde USD 2,290 y el Integral desde USD 3,490. Son tarifas por grupo completo, vigentes para jornadas del primer semestre de 2027.
+Desde USD 1,490 más ITBMS por grupo, con el plan Express de 4 horas para hasta 14 personas. El Intensivo, el que recomendamos, va desde USD 2,290 y el Integral desde USD 3,490. Son tarifas por grupo completo, vigentes para jornadas del primer semestre de 2027.
 
 ¿Se usan casos de mi empresa?
 
@@ -249,7 +249,7 @@ Sí. La preparación y las simulaciones se trabajan con casos de tu empresa, y e
 
 ¿Es presencial o virtual?
 
-Los dos. Voy a tu sede o lo hacemos en formato virtual, con dinámicas diseñadas para que todos participen.
+Los dos. Vamos a tu sede o lo hacemos en formato virtual, con dinámicas diseñadas para que todos participen.
 
 ¿Qué días se puede hacer?
 
@@ -299,8 +299,10 @@ Siguiente paso
 
 ## Hablemos. Negociar es darle al otro lo que quiere, sin perder lo que tú necesitas.
 
-Escríbeme con el plan que te interesa y te propongo fechas.
+Escríbenos con el plan que te interesa y te proponemos fechas.
 
-[Pedir fechas por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Negociar%20sin%20Romper%20en%20mi%20empresa.) [+507 6345-4868](https://wa.me/50763454868)
+[Pedir propuesta por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Negociar%20sin%20Romper%20en%20mi%20empresa.) [Pedir propuesta por correo](mailto:miguelcapuro@mejorativa.com?subject=Propuesta%20de%20Negociar%20sin%20Romper&body=Hola%2C%20equipo%20de%20Mejorativa%3A%0A%0AEmpresa%3A%0ACantidad%20de%20personas%3A%0AFechas%20o%20mes%20tentativo%3A%0ALo%20que%20queremos%20lograr%3A%0A%0AGracias.)
+
+[+507 6345-4868](https://wa.me/50763454868)
 [miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
 [@mejorativa](https://www.instagram.com/mejorativa/)

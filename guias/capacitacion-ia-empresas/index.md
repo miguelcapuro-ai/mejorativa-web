@@ -1,4 +1,4 @@
-# Capacitación en inteligencia artificial para empresas en Panamá | Mejorativa
+# Capacitación en IA para empresas en Panamá | Mejorativa
 
 URL: https://mejorativa.com/guias/capacitacion-ia-empresas/
 
