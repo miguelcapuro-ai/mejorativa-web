@@ -312,7 +312,7 @@
     h += cta();
     h += '<h3 style="margin-top:30px">Lo que hoy te está costando entrevistas</h3><div class="finds">' + (diag.hallazgos_gratis || []).map(function (f, i) {
       // El más grave va completo (6 dic 2026): su porqué es la muestra gratis. De los demás, solo el título.
-      if (i === 0 && f.detalle) return '<div class="find find-regalo"><span class="sev ' + esc(f.severidad) + '">' + esc(f.severidad) + '</span><div><b>' + esc(f.titulo) + '</b><p>' + esc(f.detalle) + '</p><p class="find-lock">' + ICO.lock + '<span>Cómo arreglarlo, escrito con tu propio texto: en tu informe.</span></p></div></div>';
+      if (i === 0 && f.detalle) return '<div class="find find-regalo"><span class="sev ' + esc(f.severidad) + '">' + esc(f.severidad) + '</span><div><b>' + esc(f.titulo) + '</b><p>' + esc(f.detalle) + '</p>' + (f.primer_paso ? '<p class="find-paso"><b>Tu primer paso, hoy:</b> ' + esc(f.primer_paso) + '</p>' : '') + '<p class="find-lock">' + ICO.lock + '<span>El arreglo completo, escrito con tu propio texto: en tu informe.</span></p></div></div>';
       return '<div class="find"><span class="sev ' + esc(f.severidad) + '">' + esc(f.severidad) + '</span><div><b>' + esc(f.titulo) + '</b><p class="find-lock">' + ICO.lock + '<span>Por qué te resta y cómo arreglarlo con tu propio texto: en tu informe.</span></p></div></div>';
     }).join('') + '</div>';
     h += vistaCV(diag, precio);
