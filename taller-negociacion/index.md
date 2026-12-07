@@ -27,6 +27,24 @@ Incluye certificado de participación y las plantillas que usamos en la sala.
 
 Zeylineth C. · Reseña en Google
 
+## Antes de apartar tu lugar
+
+¿Necesito experiencia negociando?
+
+No hace falta. Si alguna vez pediste un aumento, un descuento o un día libre, ya negociaste. Aquí aprendes a prepararlo para que salga a tu favor.
+
+¿Qué tengo que llevar?
+
+Una negociación tuya que tengas pendiente. Con esa trabajamos en la sala. Las plantillas te las damos ahí.
+
+¿Tengo que pagar al apartar?
+
+No. Apartas tu lugar con tu correo y tu WhatsApp, y pagas por Yappy cuando quieras, mientras queden cupos. Tu cupo queda confirmado con el pago.
+
+¿Y si al final no puedo ir?
+
+Tu cupo es transferible: lo puede usar otra persona o lo puedes regalar. Solo avísame a nombre de quién queda. No hay devoluciones.
+
 **Facilita Miguel Capuro** Líder de Mejorativa
 
 ¿Lo quieres para tu equipo? [Mira Negociar sin Romper, el programa para empresas](https://mejorativa.com/negociacion/).
