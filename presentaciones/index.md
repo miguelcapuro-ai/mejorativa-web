@@ -2,20 +2,20 @@
 
 URL: https://mejorativa.com/presentaciones/
 
-> Curso y taller presencial de presentaciones efectivas, oratoria y storytelling para empresas en Panamá: i-STAR-I, Pirámide Minto y práctica con feedback en grupos de 6 a 8.
+> Curso y taller de presentaciones efectivas, oratoria y storytelling para empresas en Panamá: i-STAR-I, Pirámide Minto y práctica con feedback en grupos pequeños.
 
-Curso y taller presencial de presentaciones efectivas para empresas en Panamá
+Curso y taller de presentaciones efectivas para empresas en Panamá
 
-# Presentar sin Aburrir
+# Presentar para Decidir
 
 Cada presentación es una oportunidad de mover a alguien a decidir.
 
-Presentaciones que se alargan. Temas que vuelven a la agenda porque “no quedó claro”. Gente brillante leyendo la pantalla. Nadie lo factura, pero alguien lo paga. Este taller de presentaciones de alto impacto, storytelling y oratoria entrena a tu equipo, en tu empresa, para entregar un mensaje que se entiende, se recuerda y termina en una decisión.
+Presentaciones que se alargan. Temas que vuelven a la agenda porque “no quedó claro”. Gente brillante leyendo la pantalla. Nadie lo factura, pero alguien lo paga. Este programa de presentaciones de alto impacto, storytelling y oratoria entrena a tu equipo para entregar un mensaje que se entiende, se recuerda y termina en una decisión.
 
-2 sesiones de 4 horas Grupos de 6 a 8 Misiones entre sesiones i-STAR-I y Pirámide Minto
+Desde USD 1,490 + ITBMS por grupo 1 o 2 sesiones de 4 horas Grupos de hasta 8 o 10 En tu sede o virtual i-STAR-I y Pirámide Minto
 
-[Pedir fechas por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Presentar%20sin%20Aburrir%20en%20mi%20empresa.)
-[Ver el formato](https://mejorativa.com/presentaciones/#formato)
+[Pedir fechas por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Presentar%20para%20Decidir%20en%20mi%20empresa.)
+[Ver planes y precios](https://mejorativa.com/presentaciones/#planes)
 
 Lo que trabajamos
 
@@ -57,7 +57,7 @@ Abrir con la conclusión ante quien decide, con la Pirámide Minto.
 
 3
 
-Responder preguntas difíciles frente al grupo, con feedback directo.
+Responder preguntas difíciles sin perder el hilo ni la calma.
 
 La jornada
 
@@ -69,7 +69,7 @@ Sesión 1 · Estructura y presencia
 
 1. 01**Apertura**
 
- De víctima a responsable: qué hacer con el miedo escénico y por qué la audiencia se desconecta.
+ Qué hacer con el miedo escénico y por qué la audiencia se desconecta.
 
 2. 02**Estructura**
 
@@ -87,19 +87,93 @@ Práctica y sesión 2 · Ante quien decide
 
 1. 05**Dos semanas de misiones**
 
- Una misión por semana en una presentación real, con seguimiento por WhatsApp: ¿cómo te fue esta semana?
+ Una misión por semana en una presentación real. Seguimiento por WhatsApp: ¿cómo te fue esta semana?
 
 2. 06**Ejecutivo**
 
- Cada uno vuelve con su caso. Pirámide Minto, elevator pitch y preguntas difíciles frente a quien decide.
+ Cada participante regresa con una presentación real de su trabajo. Pirámide Minto y elevator pitch frente a quien decide.
 
-3. 07**Misión final**
+3. 07**Preguntas difíciles**
+
+ Responder objeciones e interrupciones sin perder el hilo ni la calma.
+
+4. 08**Misión final**
 
  Última presentación, grabada y comparada con la primera. Cada participante ve cuánto avanzó.
 
+El programa completo son dos sesiones con dos semanas de práctica entre ambas. La versión de una sola sesión cubre los pasos 01 a 04.
+
+Planes
+
+## Elige cómo empezar. Grupos pequeños. Un hábito que empieza en la sala y sigue en el trabajo.
+
+### Express
+
+4 horas · 1 sesión
+
+desde USD 1,490
+
+Grupo de hasta 10 personas · aprox. USD 149 por persona
+
+- Estructura i-STAR-I con un caso real de tu empresa
+- Cada participante presenta y recibe feedback directo
+- Inscripción digital, encuesta y certificados digitales
+
+[Pedir propuesta](https://wa.me/50763454868?text=Hola%20Miguel%2C%20me%20interesa%20el%20plan%20Express%20de%20Presentar%20para%20Decidir.)
+
+Recomendado
+
+### Intensivo
+
+8 horas · 2 sesiones, con 2 semanas de práctica entre ambas
+
+desde USD 2,290
+
+Grupo de hasta 8 personas · aprox. USD 286 por persona
+
+- Todo lo del Express
+- Diagnóstico previo con tu equipo de Talento Humano
+- Misiones semanales entre sesiones, con seguimiento
+- Videos comparativos y reconocimientos
+
+[Pedir propuesta](https://wa.me/50763454868?text=Hola%20Miguel%2C%20me%20interesa%20el%20plan%20Intensivo%20de%20Presentar%20para%20Decidir.)
+
+### Integral
+
+8 horas + seguimiento individual
+
+desde USD 3,490
+
+Grupo de hasta 8 personas · aprox. USD 436 por persona
+
+- Todo lo del Intensivo
+- Una sesión 1 a 1 de 1 hora para cada participante
+
+[Pedir propuesta](https://wa.me/50763454868?text=Hola%20Miguel%2C%20me%20interesa%20el%20plan%20Integral%20de%20Presentar%20para%20Decidir.)
+
+[Descarga la propuesta en PDF](https://mejorativa.com/propuestas/mejorativa-propuesta-presentar-sin-aburrir.pdf) (4 páginas, para compartir con tu equipo o con compras)
+
+**¿No sabes cuál elegir?** El Intensivo es el que recomiendo: el hábito se forma entre las dos sesiones. Tarifas por grupo completo, en USD, más ITBMS, vigentes para jornadas realizadas en el primer semestre de 2027. Los grupos son pequeños porque cada participante presenta varias veces.
+
+### Condiciones
+
+Formato in-house: tu empresa pone el salón, internet, proyector, audio y coffee breaks. También disponible en formato virtual, con dinámicas diseñadas para que todos participen.
+
+Reserva con 50 % y saldo 48 horas antes de la primera sesión, o según la política de pago de tu empresa (orden de compra). Reprogramación sin costo con 7 días de aviso.
+
+Grupos reducidos: hasta 10 personas en Express y 8 en Intensivo e Integral. ¿Tu equipo es más grande? Ampliamos el grupo o trabajamos en cohortes, y definimos juntos el formato para cuidar la práctica de cada participante.
+
+Sesiones en sábado o entre semana, con coordinación previa. Fuera de la Ciudad de Panamá, viáticos y traslados se cotizan aparte.
+
+Las grabaciones son solo para el aprendizaje de cada participante: se le entregan a él y no se comparten con la empresa sin su consentimiento.
+
+Seguimiento por WhatsApp o por el canal que tu empresa prefiera (Teams o correo).
+
+Al contratar, mencionaremos a tu empresa como cliente de Mejorativa, siempre con tu visto bueno y sin compartir información confidencial.
+
 El método
 
-## Por qué funciona. Aquí no se aprende viendo: se aprende presentando.
+## Por qué funciona. Cada persona presenta, presenta y presenta, hasta que la mejora se queda.
 
 ### Curso de oratoria típico
 
@@ -108,49 +182,14 @@ El método
 - Un instructor que enseña a hablar en público.
 - Termina cuando se apaga el proyector.
 
-### Presentar sin Aburrir
+### Presentar para Decidir
 
 - Cada participante presenta varias veces, con casos de su empresa.
-- Máximo 8 personas: cada una presenta y recibe feedback directo.
+- Grupos de hasta 8 o 10 personas, según el plan: cada una presenta y recibe feedback directo.
 - Un facilitador que ha defendido portafolios de 15 entidades del Estado y llegó a la final mundial de los Customer Excellence Awards.
 - Entre sesiones hay misiones y seguimiento.
 
  [Mira sesiones y testimonios en @mejorativa](https://www.instagram.com/mejorativa/)
-
-Formato
-
-## Simple de contratar. Dos sesiones de 4 horas. Un hábito que empieza en la sala y sigue en el trabajo.
-
-Programa completo
-
-### Presentar sin Aburrir
-
-2 sesiones de 4 horas, con 2 semanas de práctica entre ambas · grupos de 6 a 8 personas
-
-USD 200
-
-por persona · desde USD 1,200 por grupo de 6
-
-- Diagnóstico previo con tu equipo de Talento Humano
-- 2 sesiones presenciales de 4 horas, en fechas distintas
-- Misiones semanales entre sesiones, con seguimiento
-- Cada participante presenta y recibe feedback directo
-- Videos comparativos, reconocimientos y certificados digitales
-
-[Pedir propuesta](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Presentar%20sin%20Aburrir%20en%20mi%20empresa.)
-
-### Condiciones
-
-- Formato in-house: tu empresa pone el salón, internet, proyector, audio y coffee breaks.
-- Reserva con 50 % y saldo 48 horas antes de la primera sesión, o según la política de pago de tu empresa (orden de compra). Reprogramación sin costo con 7 días de aviso.
-- Grupos de 6 a 8 personas. Los equipos más grandes se trabajan en cohortes.
-- Sesiones de preferencia en sábado, coordinadas según agenda. Fuera de la Ciudad de Panamá, viáticos y traslados se cotizan aparte.
-- Las grabaciones son solo para el aprendizaje de cada participante: se le entregan a él y no se comparten con la empresa sin su consentimiento.
-- Seguimiento por WhatsApp o por el canal que prefiera tu empresa (Teams o correo).
-
-[Descarga la propuesta en PDF](https://mejorativa.com/propuestas/mejorativa-propuesta-presentar-sin-aburrir.pdf) (4 páginas, para compartir con tu equipo o con compras)
-
-Precios en USD, más ITBMS, para programas contratados hasta el 31 de diciembre de 2026. Al contratar, autorizas a Mejorativa a mencionar a tu empresa como referencia, sin compartir información confidencial.
 
 Antes de contratar
 
@@ -178,7 +217,19 @@ Llevo 15 años presentando donde las decisiones pesan: ante autoridades del Esta
 
 Entreno a la gente hasta que su mensaje mueve a quien decide.
 
-Finalista mundial, Customer Excellence Awards 2022 Auditor Interno ISO 9001 Negociación, oratoria e inteligencia emocional aplicada
+≈1.3M
+: horas liberadas en los portafolios que lideré
+
+US$30M
+: en beneficios
+
++15
+: entidades del Estado alineadas en un mismo portafolio
+
++900
+: procesos rediseñados y +500 automatizaciones
+
+Formación en negociación, oratoria e inteligencia emocional aplicada.
 
 ## Preguntas frecuentes.
 
@@ -186,9 +237,21 @@ Finalista mundial, Customer Excellence Awards 2022 Auditor Interno ISO 9001 Nego
 
 No. Trabajamos cómo tu gente entrega un mensaje: estructura, presencia y respuesta a preguntas difíciles.
 
-¿Por qué son dos sesiones y no una?
+¿Cuánto cuesta?
+
+Desde USD 1,490 más ITBMS por grupo, con el plan Express de una sesión de 4 horas para hasta 10 personas. El Intensivo, el que recomiendo, va desde USD 2,290 y el Integral desde USD 3,490. Son tarifas por grupo completo, vigentes para jornadas del primer semestre de 2027.
+
+¿Qué plan me conviene?
+
+El Intensivo es el que recomiendo: dos sesiones con dos semanas de práctica entre ambas, que es donde se forma el hábito. El Express cubre estructura y presencia en una sola sesión, y el Integral suma una sesión 1 a 1 para cada participante.
+
+¿Por qué el plan recomendado tiene dos sesiones?
 
 Porque el hábito se forma entre sesiones. Durante 2 semanas cada participante cumple una misión por semana en una presentación real, y en la segunda sesión compara su última presentación con la primera.
+
+¿Es presencial o virtual?
+
+Los dos. Voy a tu sede o lo hacemos en formato virtual, con dinámicas diseñadas para que todos participen.
 
 ¿Quién ve las grabaciones?
 
@@ -198,26 +261,9 @@ Solo el participante. Las grabaciones se le entregan a él y no se comparten con
 
 Sí. La reserva es con 50 % y el saldo 48 horas antes de la primera sesión, o según la política de pago de tu empresa con orden de compra.
 
-¿Cuánto cuesta?
+¿Qué pasa si mi equipo es más grande?
 
-USD 200 por persona, más ITBMS, en grupos de 6 a 8: desde USD 1,200 por grupo. Escríbeme por WhatsApp o por correo y te envío la propuesta con fechas.
-
-## Sigue leyendo
-
-- [Guía: qué debe tener una capacitación en presentaciones efectivas](https://mejorativa.com/guias/capacitacion-presentaciones-efectivas/)
-- [Guía: cómo presentar ante la junta directiva](https://mejorativa.com/guias/presentacion-junta-directiva/)
-- [Coaching uno a uno](https://mejorativa.com/coaching/)
-- [Programas para empresas](https://mejorativa.com/empresas/)
-
-Siguiente paso
-
-## Hablemos. Presentar es lograr que el otro decida.
-
-Escríbeme y te propongo fechas.
-
-[Pedir fechas por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Presentar%20sin%20Aburrir%20en%20mi%20empresa.) [+507 6345-4868](https://wa.me/50763454868)
-[miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
-[@mejorativa](https://www.instagram.com/mejorativa/)
+Ampliamos el grupo o trabajamos en cohortes. Definimos juntos el formato para que cada persona presente varias veces y reciba feedback directo.
 
 El siguiente nivel
 
@@ -239,3 +285,20 @@ El siguiente nivel
 - Gobernanza y uso responsable de IA
 - Metodología de captura de beneficios
 - Adopción y laboratorios de ideación](https://mejorativa.com/inteligencia-artificial/)
+
+## Sigue leyendo
+
+- [Guía: qué debe tener una capacitación en presentaciones efectivas](https://mejorativa.com/guias/capacitacion-presentaciones-efectivas/)
+- [Guía: cómo presentar ante la junta directiva](https://mejorativa.com/guias/presentacion-junta-directiva/)
+- [Coaching uno a uno](https://mejorativa.com/coaching/)
+- [Programas para empresas](https://mejorativa.com/empresas/)
+
+Siguiente paso
+
+## Hablemos. Presentar es lograr que el otro decida.
+
+Escríbeme y te propongo fechas.
+
+[Pedir fechas por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20quiero%20pedir%20fechas%20para%20Presentar%20para%20Decidir%20en%20mi%20empresa.) [+507 6345-4868](https://wa.me/50763454868)
+[miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
+[@mejorativa](https://www.instagram.com/mejorativa/)

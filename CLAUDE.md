@@ -9,3 +9,23 @@
 - `img/correo/`: logo de los correos que manda panel.mejorativa.com. No borrarlo.
 - Logo: usar solo el monograma oficial (`img/monograma-*.svg`) y el logo horizontal
   (`img/logo-mejorativa*.svg`). El "ícono sólido" (mejorativa-icono-*) está prohibido.
+
+## Coherencia de precios y condiciones (dic 2026)
+
+- La fuente de verdad de planes, precios, cupos y condiciones de los programas para empresas son las propuestas en
+  `propuestas/*.pdf`. Si cambia una propuesta, hay que alinear `/negociacion/`, `/presentaciones/`, `/empresas/`, el inicio
+  (tarjeta y preguntas frecuentes), `llms.txt` y los datos estructurados (JSON-LD) de esas páginas.
+- El programa in-house de presentaciones se llama «Presentar para Decidir». «Presentar sin Aburrir» queda solo para el
+  taller abierto y la trayectoria.
+- Las preguntas frecuentes van dos veces en cada página (HTML y JSON-LD `FAQPage`): deben decir lo mismo.
+
+## Fechas que vencen solas
+
+- Un bloque con `data-hasta="2026-12-19T13:00:00-05:00"` se oculta solo pasada esa hora y muestra el bloque cuyo id está
+  en `data-luego`; con `data-luego-texto`, cambia su texto. Lo hace `assets/site.js`. Al anunciar un taller nuevo, actualizar
+  la fecha en el inicio (`.event-band`), `/talleres/` y `/para-ti/`.
+
+## Menú, pie y versiones
+
+- El menú móvil (`.sheet`) y el pie (`footer`) son iguales en todas las páginas y van copiados en cada HTML: si cambian,
+  cambian en todas. Al tocar un CSS o JS, subir su `?v=` en todos los HTML que lo cargan.

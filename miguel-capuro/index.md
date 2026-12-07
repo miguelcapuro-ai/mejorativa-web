@@ -61,13 +61,13 @@ Entro donde hay fricción, ego y desconfianza, y trabajo con la gente hasta que 
 
 ### 2026
 
-1. nov**Negociación Inteligente** Speaker invitado en el Sale Booster 2026 de Capacita Latam · Golden Tower, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DfPk9V5IMeY/)
+1. nov**Negociación Inteligente** Speaker invitado en el Sales Booster 2026 de Capacita Latam · Golden Tower, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DfPk9V5IMeY/)
 
 Conferencia
 2. oct **CV en el Quirófano** Club Activo 20-30 Las Tablas · Virtual [Ahora también en línea](https://mejorativa.com/cv-en-el-quirofano/)
 
 Taller virtual
-3. ago **Presentar sin Aburrir** Taller abierto de comunicación efectiva · Sitio Currao, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DbhWWCxMKEI/)
+3. ago **Presentar sin Aburrir** Taller abierto de comunicación efectiva · Sitio Cürrao, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DbhWWCxMKEI/)
 
 Taller abierto
 4. jun **Negociar sin Romper** Taller abierto de negociación · Torre Credicorp, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DZ3Rr0AGexi/)
@@ -83,9 +83,9 @@ Ingeniero industrial y de sistemas MBA en Gerencia Estratégica Black Belt Lean 
 [### Taller de negociación
 
 - Negociar sin Romper](https://mejorativa.com/negociacion/)
-[### Taller de presentaciones
+[### Programa de presentaciones
 
-- Presentar sin Aburrir](https://mejorativa.com/presentaciones/)
+- Presentar para Decidir](https://mejorativa.com/presentaciones/)
 [### Coaching 1 a 1
 
 - Sesiones personalizadas](https://mejorativa.com/coaching/)

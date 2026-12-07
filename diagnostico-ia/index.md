@@ -27,3 +27,15 @@ En marcos públicos de gestión de inteligencia artificial, como el NIST AI RMF 
 ¿Qué pasa con mis respuestas?
 
 Si no dejas tu correo, no se guardan. Si lo dejas, te enviamos el resultado y guardamos tu contacto con tu permiso, como explica la página de privacidad.
+
+Siguiente paso
+
+## Gobernar la IA se aprende. Y se queda en tu equipo.
+
+Formo a tu equipo para que sepa dónde está, qué vale la pena y con qué reglas usarla.
+
+[Ver formación en IA para empresas](https://mejorativa.com/inteligencia-artificial/) [Conversemos por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20hice%20el%20diagn%C3%B3stico%20de%20IA%20y%20quiero%20conversar%20sobre%20mi%20empresa.)
+
+[+507 6345-4868](https://wa.me/50763454868)
+[miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
+[@mejorativa](https://www.instagram.com/mejorativa/)

@@ -21,3 +21,15 @@ Pregúntate qué te cuesta cada semana y qué pasaría si la cambias. Escribe un
 Aprendí esto en un hangar: un tornillo que todos esquivaban terminó costando cientos de miles de dólares.
 
 También estamos en [Instagram](https://www.instagram.com/mejorativa/) y [LinkedIn](https://www.linkedin.com/in/miguelcapuro/).
+
+Siguiente paso
+
+## La práctica sigue en la sala. Los talleres abiertos son el siguiente paso.
+
+Cuatro horas, presencial, en grupo pequeño. A la comunidad le aviso primero.
+
+[Ver talleres abiertos](https://mejorativa.com/talleres/) [Hablemos por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20vengo%20de%20la%20comunidad%20y%20quiero%20conversar.)
+
+[+507 6345-4868](https://wa.me/50763454868)
+[miguelcapuro@mejorativa.com](mailto:miguelcapuro@mejorativa.com)
+[@mejorativa](https://www.instagram.com/mejorativa/)

@@ -17,6 +17,8 @@
   function guardar(v) { try { if (v) localStorage.setItem(KEY, JSON.stringify(v)); else localStorage.removeItem(KEY); } catch (e) { /* sin almacenamiento: sigue en memoria */ } }
   function leer() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
   function pixel(ev, datos, id) { try { if (window.mjPixel) window.mjPixel(ev, datos, id); } catch (e) { /* nada */ } }
+  // Clic en WhatsApp desde esta página: se mide como contacto, solo si la persona aceptó las cookies de Meta.
+  document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href*="wa.me"]'); if (a) pixel('Contact', { content_category: 'WhatsApp', content_name: 'WhatsApp · taller-negociacion' }); });
 
   function api(ruta, cuerpo) {
     var op = cuerpo ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(cuerpo) } : {};
@@ -95,7 +97,7 @@
         if ($('tn-nombre').value.trim().length < 2) { error('tn-e2', 'Escribe tu nombre y apellido: así sale en tu certificado.'); $('tn-nombre').focus(); return; }
         if (!/^6\d{7}$/.test(telefono())) { error('tn-e2', 'Escribe tu número de celular de Yappy: 8 dígitos, empieza con 6.'); $('tn-tel').focus(); return; }
         error('tn-e2', ''); btn.isButtonLoading = true;
-        pixel('InitiateCheckout', { value: cfg.precio, currency: 'USD' });
+        pixel('InitiateCheckout', { value: cfg.precio, currency: 'USD', content_name: 'Taller de Negociación Inteligente 19 dic' });
         api('/taller/api/yappy/crear', { id: ses.id, key: ses.key, nombre: $('tn-nombre').value.trim(), telefono: telefono() }).then(function (r) {
           btn.eventPayment({ transactionId: r.transactionId, documentName: r.documentName, token: r.token });
           btn.isButtonLoading = false;

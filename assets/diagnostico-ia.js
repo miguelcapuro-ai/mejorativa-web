@@ -70,7 +70,7 @@
       return '<article><h3>' + a.nombre + ' <small>' + a.puntaje + '/100</small></h3><p>' + a.que.charAt(0).toUpperCase() + a.que.slice(1) + '.</p><ol>' + a.pasos.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ol></article>';
     }).join('');
     var msg = 'Hola Miguel, hice el diagnóstico de IA de Mejorativa: ' + r.puntaje + '/100, nivel ' + r.nivel.nombre + '. Mis prioridades son ' + r.prioridades.map(function (a) { return a.nombre; }).join(' y ') + '. ¿Lo revisamos?';
-    $('dg-wa').href = 'https://wa.me/50763454868?text=' + encodeURIComponent(msg);
+    $('dg-wa-enlace').href = 'https://wa.me/50763454868?text=' + encodeURIComponent(msg);
     mostrar('dg-res');
     try { if (window.mjPixel) window.mjPixel('CompleteRegistration', { content_name: 'diagnostico-ia', value: r.puntaje }); } catch (e) { /* nada */ }
   }
