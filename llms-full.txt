@@ -29,7 +29,7 @@ Te responde al instante nuestro asistente. Las conversaciones que importan las t
 
 En la sala, practicando. Ciudad de Panamá.
 
- [**5.0** Google
+ [**5.0** Google estrellas. Ver lo que dicen los participantes.
 
 - “Darle a la contraparte lo que quiere en mis términos.” **Zeylineth C.**
 - “Muchas veces solo manejas una pequeña parte del problema.” **Omar G.**
@@ -161,7 +161,6 @@ Comunidad Mejorativa
 - El fin justifica… los miedos.
 - Cambia el observador y cambia el resultado.
 - Dalo hoy… aunque sea temblando.
-- A tu audiencia no la despierta lo que dices. La despierta lo que eres cuando lo dices.
 - Cuando una puerta se cierra… yo construyo otra.
 - Toda conversación es una oportunidad de crear un futuro distinto.
 - Ver para creer… creer para ver.
@@ -1774,6 +1773,8 @@ URL: https://mejorativa.com/guias/
 
 # Guías. Lo que enseñamos en sala, para que lo pruebes hoy.
 
+## Guías por tema
+
 [### Negociación
 
 Cómo preparar una negociación: los tres números
@@ -2648,6 +2649,8 @@ URL: https://mejorativa.com/para-ti/
 
 # Para ti. Tu próxima entrevista, negociación o presentación, mejor preparada.
 
+## Opciones para ti
+
 [### CV en el Quirófano
 
 Mira lo que ve el reclutador
@@ -2804,7 +2807,7 @@ URL: https://mejorativa.com/comunidad/
 
 El ejercicio de esta semana
 
-### ¿Qué estás normalizando?
+## ¿Qué estás normalizando?
 
 Elige una cosa de tu trabajo que "siempre ha sido así": una reunión que nadie disfruta, un reporte que nadie lee, una conversación que se pospone.
 

@@ -6,6 +6,8 @@ URL: https://mejorativa.com/guias/
 
 # Guías. Lo que enseñamos en sala, para que lo pruebes hoy.
 
+## Guías por tema
+
 [### Negociación
 
 Cómo preparar una negociación: los tres números

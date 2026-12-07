@@ -6,6 +6,8 @@ URL: https://mejorativa.com/para-ti/
 
 # Para ti. Tu próxima entrevista, negociación o presentación, mejor preparada.
 
+## Opciones para ti
+
 [### CV en el Quirófano
 
 Mira lo que ve el reclutador

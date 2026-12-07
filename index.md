@@ -19,7 +19,7 @@ Te responde al instante nuestro asistente. Las conversaciones que importan las t
 
 En la sala, practicando. Ciudad de Panamá.
 
- [**5.0** Google
+ [**5.0** Google estrellas. Ver lo que dicen los participantes.
 
 - “Darle a la contraparte lo que quiere en mis términos.” **Zeylineth C.**
 - “Muchas veces solo manejas una pequeña parte del problema.” **Omar G.**
@@ -151,7 +151,6 @@ Comunidad Mejorativa
 - El fin justifica… los miedos.
 - Cambia el observador y cambia el resultado.
 - Dalo hoy… aunque sea temblando.
-- A tu audiencia no la despierta lo que dices. La despierta lo que eres cuando lo dices.
 - Cuando una puerta se cierra… yo construyo otra.
 - Toda conversación es una oportunidad de crear un futuro distinto.
 - Ver para creer… creer para ver.
