@@ -20,7 +20,7 @@ Próximo taller
 
 Preparas tus tres números, practicas con presión real y aprendes a mantener la calma cuando sube la tensión.
 
-[Ver el taller y apartar mi lugar](https://mejorativa.com/taller-negociacion/)
+[Ver el taller y reservar mi cupo](https://mejorativa.com/taller-negociacion/)
 
 ## ¿No puedes el 19?
 
@@ -42,7 +42,7 @@ Siguiente paso
 
 ## Nos vemos en la sala. Cuatro horas, tu caso y práctica real.
 
-¿Tienes una pregunta antes de apartar tu lugar? Escríbeme y te respondo.
+¿Tienes una pregunta antes de reservar tu cupo? Escríbeme y te respondo.
 
 [Escríbeme por WhatsApp](https://wa.me/50763454868?text=Hola%20Miguel%2C%20tengo%20una%20pregunta%20sobre%20los%20talleres%20abiertos.) [¿Lo quieres para tu equipo? Mira los programas para empresas](https://mejorativa.com/empresas/)
 

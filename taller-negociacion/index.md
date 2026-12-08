@@ -8,7 +8,7 @@ Taller de Negociación Inteligente
 
 # Negocias todos los días. Aprende a hacerlo a tu favor, cuidando la relación.
 
- [**$80** *por persona · cuatro horas en la sala* **Apartar mi lugar**](https://mejorativa.com/taller-negociacion/#tn-pago)
+ [**$80** *por persona · cuatro horas en la sala* **Reservar y pagar**](https://mejorativa.com/taller-negociacion/#tn-pago)
 
 - **Sábado 19 de diciembre**
 - 9:00 a. m. a 1:00 p. m.
@@ -27,7 +27,7 @@ Incluye certificado de participación y las plantillas que usamos en la sala.
 
 Zeylineth C. · Reseña en Google
 
-## Antes de apartar tu lugar
+## Antes de reservar
 
 ¿Necesito experiencia negociando?
 
@@ -37,9 +37,9 @@ No hace falta. Si alguna vez pediste un aumento, un descuento o un día libre, y
 
 Una negociación tuya que tengas pendiente. Con esa trabajamos en la sala. Las plantillas te las damos ahí.
 
-¿Tengo que pagar al apartar?
+¿Cómo reservo mi cupo?
 
-No. Apartas tu lugar con tu correo y tu WhatsApp, y pagas por Yappy cuando quieras, mientras queden cupos. Tu cupo queda confirmado con el pago.
+Dejas tu correo y tu WhatsApp y, en el mismo paso, pagas $80 por Yappy. Tu cupo queda confirmado en cuanto apruebas el pago.
 
 ¿Y si al final no puedo ir?
 
