@@ -2,6 +2,10 @@
    Página aislada: no depende de site.js ni de los scripts del Doctor de CV. */
 (function () {
   'use strict';
+  // De dónde llegó la persona (utm_source del enlace: whatsapp, instagram…). Solo letras, números, - y _.
+  function fuente() {
+    try { return (new URLSearchParams(location.search).get('utm_source') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 20); } catch (e) { return ''; }
+  }
   var d = document;
   var local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
   // En mejorativa.com siempre habla con el servicio real. Solo en una prueba local se puede apuntar a otro.
@@ -55,7 +59,7 @@
   function registrar() {
     var correo = $('tn-correo').value.trim(), wa = $('tn-wa').value.trim();
     error('tn-e1', ''); $('tn-b1').disabled = true;
-    api('/taller/api/interes', { correo: correo, whatsapp: wa, permiso_v: 3, turnstile: tsToken }).then(function (r) {
+    api('/taller/api/interes', { correo: correo, whatsapp: wa, permiso_v: 3, turnstile: tsToken, fuente: fuente() }).then(function (r) {
       ses = { id: r.id, key: r.key, wa: wa.replace(/\D/g, '').replace(/^507/, '') }; guardar(ses);
       pixel('Lead', { content_name: 'Taller de Negociación Inteligente 19 dic' }, 'tn19-lead-' + r.id);
       if (r.agotado || cfg.agotado) { guardar(null); mensaje('<b>Los cupos ya se llenaron.</b> Ya tengo tu correo: si se libera uno, te escribo.'); return; }
