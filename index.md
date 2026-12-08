@@ -33,7 +33,7 @@ En la sala, practicando. Ciudad de Panamá.
 
 Sábado 19 de diciembre · 9:00 a. m. a 1:00 p. m. · Sitio Cürrao, Bella Vista · **$80** por persona
 
-[Apartar mi lugar](https://mejorativa.com/taller-negociacion/)
+[Reservar mi cupo](https://mejorativa.com/taller-negociacion/)
 
 ## Cómo podemos ayudarte. A tu medida, a tu ritmo, donde lo necesites.
 
