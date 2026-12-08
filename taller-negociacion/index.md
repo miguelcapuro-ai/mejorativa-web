@@ -51,7 +51,7 @@ Tu cupo es transferible: lo puede usar otra persona o lo puedes regalar. Solo av
 
 **$80** por persona · pago único
 
-Para esta primera edición, el precio de fundadores es $80, para que conozcas la sala, las dinámicas y sigas creciendo con nosotros.
+$80, pago único. Cuatro horas de práctica uno a uno, con las plantillas de la sala y certificado incluidos.
 
 Cupo transferible: también lo puedes regalar.
 
