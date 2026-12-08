@@ -15,7 +15,7 @@ Próximo taller
 - Sábado 19 de diciembre
 - 9:00 a. m. a 1:00 p. m.
 - Sitio Cürrao, Bella Vista
-- Precio de fundadores
+- Pago único
 - **$80** por persona
 
 Preparas tus tres números, practicas con presión real y aprendes a mantener la calma cuando sube la tensión.
