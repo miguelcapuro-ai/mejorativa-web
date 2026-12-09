@@ -160,3 +160,18 @@
     mensaje('No pudimos cargar la inscripción. Recarga la página o ' + enlaceWA('Hola Miguel, quiero inscribirme al taller del 19 de diciembre.').replace('Escríbeme', 'escríbeme') + '.');
   });
 })();
+
+// Barra fija en móvil: aparece al pasar la foto y se esconde cuando la tarjeta de pago está a la vista.
+(function () {
+  'use strict';
+  var bar = document.getElementById('tn-sticky');
+  var hero = document.querySelector('.tn-hero');
+  var pago = document.getElementById('tn-pago');
+  if (!bar || !hero || !pago || !('IntersectionObserver' in window)) return;
+  var pasoHero = false, vePago = false;
+  // Mientras está el aviso de cookies abajo, la barra no aparece para no taparlo.
+  function pintar() { bar.classList.toggle('on', pasoHero && !vePago && !document.querySelector('.mj-cc')); }
+  document.addEventListener('click', function () { setTimeout(pintar, 50); });
+  new IntersectionObserver(function (e) { pasoHero = !e[0].isIntersecting; pintar(); }).observe(hero);
+  new IntersectionObserver(function (e) { vePago = e[0].isIntersecting; pintar(); }, { threshold: 0.15 }).observe(pago);
+})();
