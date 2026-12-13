@@ -90,7 +90,7 @@
   function paso2() {
     ver('tn-cargando', false); ver('tn-f1', false); ver('tn-msg', false); ver('tn-f2', true);
     if (ses.wa && /^6\d{7}$/.test(ses.wa) && !$('tn-tel').value) $('tn-tel').value = ses.wa.slice(0, 4) + '-' + ses.wa.slice(4);
-    if (!cfg.yappy) { $('tn-yslot').innerHTML = '<p class="tn-note">El pago por Yappy no está disponible en este momento. ' + enlaceWA('Hola Miguel, quiero pagar mi cupo del taller del 19 de diciembre.') + ' y lo resolvemos.</p>'; return; }
+    if (!cfg.yappy) { $('tn-yslot').innerHTML = '<p class="tn-note">El pago por Yappy no está disponible en este momento. ' + enlaceWA('Hola Capuro, quiero pagar mi cupo del taller del 19 de diciembre.') + ' y lo resolvemos.</p>'; return; }
     if ($('tn-yslot').firstChild) return;
     script(cfg.yappy.cdn, true).then(function () {
       var btn = d.createElement('btn-yappy');
@@ -149,7 +149,7 @@
   // ---------- Arranque ----------
   api('/taller/api/config').then(function (c) {
     cfg = c;
-    if (!c.abierto) { mensaje('<b>La inscripción a este taller ya cerró.</b> Para enterarte de la próxima fecha, ' + enlaceWA('Hola Miguel, quiero saber la próxima fecha del taller de negociación.') + '.'); return; }
+    if (!c.abierto) { mensaje('<b>La inscripción a este taller ya cerró.</b> Para enterarte de la próxima fecha, ' + enlaceWA('Hola Capuro, quiero saber la próxima fecha del taller de negociación.') + '.'); return; }
     if (c.agotado) { $('tn-left').textContent = 'Los cupos ya se llenaron.'; ver('tn-left', true); }
     ses = leer();
     if (!ses) return paso1();
@@ -157,7 +157,7 @@
     revisar().then(function (ya) { if (!ya) { if (c.agotado) { guardar(null); ses = null; paso1(); } else paso2(); } })
       .catch(function () { guardar(null); ses = null; paso1(); });
   }).catch(function () {
-    mensaje('No pudimos cargar la inscripción. Recarga la página o ' + enlaceWA('Hola Miguel, quiero inscribirme al taller del 19 de diciembre.').replace('Escríbeme', 'escríbeme') + '.');
+    mensaje('No pudimos cargar la inscripción. Recarga la página o ' + enlaceWA('Hola Capuro, quiero inscribirme al taller del 19 de diciembre.').replace('Escríbeme', 'escríbeme') + '.');
   });
 })();
 
