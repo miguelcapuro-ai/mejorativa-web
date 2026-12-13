@@ -1,0 +1,57 @@
+/* Efectos al bajar la página (dic 2026). Solo transform y opacity; sin movimiento si la persona lo pidió. */
+
+/* ---------- Presentaciones: la lámina se transforma ---------- */
+.morph{margin-top:clamp(28px,4vw,44px);position:relative;height:260vh}
+.morph[hidden]{display:none}
+.morph-stage{position:sticky;top:clamp(84px,12vh,120px);max-width:860px;display:grid;gap:14px}
+.morph-meter{display:flex;align-items:center;gap:12px;font-weight:800;font-size:.85rem;color:var(--muted)}
+.morph-meter b{flex:1;height:4px;border-radius:4px;background:var(--line);overflow:hidden}
+.morph-meter i{display:block;height:100%;width:100%;background:var(--brick);transform-origin:left;transform:scaleX(var(--p,0))}
+.morph-sheet{position:relative;aspect-ratio:auto;min-height:clamp(340px,42vw,420px)}
+.morph-sheet .s-title{transition:none}
+.mt-after{position:absolute;left:clamp(18px,4vw,44px);right:clamp(18px,4vw,44px);top:clamp(18px,4vw,44px);opacity:0;transform:translateY(14px)}
+.m-before{margin:0;padding-left:1.1em;display:grid;gap:clamp(2px,.6vw,8px);color:var(--muted);font-size:clamp(.9rem,1.6vw,1.05rem)}
+.m-before li{transform-origin:left center}
+.m-after{position:absolute;left:clamp(18px,4vw,44px);right:clamp(18px,4vw,44px);top:calc(clamp(18px,4vw,44px) + 3.4em)}
+.m-after li{opacity:0;transform:translateX(-18px)}
+.morph-cap{color:var(--muted);max-width:62ch;margin:0}
+.morph-caps{display:grid}
+.morph-caps .morph-cap{grid-area:1/1}
+.mc-after{opacity:0}
+@media (max-width:560px){
+  .morph-sheet{aspect-ratio:auto;min-height:380px}
+  .m-after{top:calc(18px + 4.6em)}
+}
+
+/* ---------- CV: la hoja de vida se desarma en capas ---------- */
+.explode{margin-top:clamp(28px,4vw,44px)}
+.ex-stage{max-width:760px;margin-inline:auto}
+.ex-cv{position:relative;display:grid;gap:18px;perspective:1200px}
+.ex-layer{position:relative;display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center}
+.ex-paper{background:#fff;border:1px solid var(--line-strong);border-radius:14px;padding:16px 20px;box-shadow:0 18px 40px -26px rgba(11,31,58,.45);display:grid;gap:6px}
+.ex-tag{display:flex;gap:10px;align-items:baseline;font-weight:800;color:var(--ink);font-size:1rem}
+.ex-tag b{font-stretch:68%;font-size:1.5rem;color:var(--brick)}
+.ex-name{font-weight:900;font-size:1.25rem;color:var(--ink);margin:0}
+.ex-h{font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin:0}
+.ex-line{margin:0;color:var(--text);font-size:.98rem;line-height:1.4}
+.ex-dim{color:var(--muted)}
+.ex-cap{margin-top:18px;color:var(--muted);text-align:center}
+@media (max-width:640px){.ex-layer{grid-template-columns:1fr;gap:8px}}
+
+/* Modo animado: la hoja empieza armada y se abre al bajar */
+.fx .explode{height:230vh;position:relative}
+.fx .ex-stage{position:sticky;top:clamp(104px,14vh,130px)}
+.fx .ex-cv{gap:0}
+.fx .ex-layer{grid-template-columns:1fr;margin-top:calc(var(--gap,0px));transform:translate3d(0,var(--ty,0px),0) rotateX(var(--rx,0deg));will-change:transform}
+.fx .ex-layer:first-child{margin-top:0}
+.fx .ex-tag{position:absolute;right:calc(100% + 18px);top:50%;transform:translateY(-50%);white-space:nowrap;opacity:var(--t,0)}
+@media (max-width:900px){.fx .ex-tag{position:static;transform:none;margin-bottom:6px}}
+.fx .ex-paper{border-radius:var(--r,0px)}
+.fx .ex-layer:first-child .ex-paper{border-top-left-radius:14px;border-top-right-radius:14px}
+.fx .ex-layer:last-child .ex-paper{border-bottom-left-radius:14px;border-bottom-right-radius:14px}
+
+@media (prefers-reduced-motion:reduce){.morph{display:none!important}}
+@media (max-width:900px){
+  .fx .ex-tag{position:absolute;right:12px;top:-12px;transform:none;z-index:2;background:var(--ink);color:#fff;padding:4px 12px;border-radius:999px;font-size:.82rem}
+  .fx .ex-tag b{color:#EE7E64;font-size:1rem}
+}
