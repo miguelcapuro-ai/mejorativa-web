@@ -1,0 +1,27 @@
+/* Verificación de certificados */
+.vf .vf-form{margin-top:28px;max-width:640px}
+.vf .vf-form label{display:block;font-weight:800;color:var(--ink,#13305A);margin-bottom:8px}
+.vf .vf-row{display:flex;gap:10px;flex-wrap:wrap}
+.vf #vf-cod{flex:1 1 260px;min-width:0;padding:15px 16px;border:1.5px solid #C3CCDA;border-radius:14px;font:inherit;font-size:1.06rem;font-weight:700;letter-spacing:.04em;color:var(--ink,#13305A);background:#fff;text-transform:uppercase}
+.vf #vf-cod::placeholder{font-weight:400;letter-spacing:.02em;color:#8793A6;text-transform:none}
+.vf #vf-cod:focus{outline:none;border-color:#13305A;box-shadow:0 0 0 3px #DCEBF7}
+.vf .vf-row .btn{flex:0 0 auto;border:0;cursor:pointer;font:inherit;font-weight:800}
+.vf .vf-row .btn[disabled]{opacity:.6;cursor:progress}
+.vf .vf-ayuda{margin-top:10px;font-size:.92rem;color:#5B6B80;max-width:60ch}
+.vf .vf-out{margin-top:22px;max-width:640px}
+.vf .vf-card{border-radius:20px;padding:22px 22px 20px;border:1.5px solid #13305A;background:#fff;box-shadow:0 10px 30px rgba(19,48,90,.08)}
+.vf .vf-card.ok{border-color:#2F6B4F}
+.vf .vf-card.no{border-color:#B4432C;background:#FDF6F4}
+.vf .vf-estado{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.12rem;color:#2F6B4F}
+.vf .vf-card.no .vf-estado{color:#B4432C}
+.vf .vf-estado svg{width:28px;height:28px;flex:none;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.vf .vf-nombre{margin:14px 0 4px;font-size:clamp(1.5rem,5.2vw,2.1rem);font-weight:900;letter-spacing:-.02em;line-height:1.1;color:#13305A;overflow-wrap:anywhere}
+.vf dl{margin:14px 0 0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:1rem}
+.vf dt{color:#5B6B80;font-weight:700}
+.vf dd{margin:0;color:#13305A;font-weight:700}
+.vf .vf-card p{margin:10px 0 0;color:#13305A}
+.vf .vf-nota{margin-top:40px;max-width:640px;padding-top:22px;border-top:1px solid #D5E2EE}
+.vf .vf-nota h2{font-size:1.15rem;margin:0 0 10px}
+.vf .vf-nota ul{margin:0 0 14px;padding-left:20px}
+.vf .vf-nota li{margin:6px 0}
+@media (max-width:520px){.vf .vf-row .btn{flex:1 1 100%}.vf dl{grid-template-columns:1fr;gap:2px 0}.vf dd{margin-bottom:8px}}
