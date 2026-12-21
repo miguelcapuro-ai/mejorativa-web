@@ -67,16 +67,19 @@ Entro donde hay fricción, ego y desconfianza, y trabajo con la gente hasta que 
 
 ### 2026
 
-1. nov**Negociación Inteligente** Speaker invitado en el Sales Booster 2026 de Capacita Latam · Golden Tower, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DfPk9V5IMeY/)
-
-Conferencia
-2. oct **CV en el Quirófano** Club Activo 20-30 Las Tablas · Virtual [Ahora también en línea](https://mejorativa.com/cv-en-el-quirofano/)
-
-Taller virtual
-3. ago **Presentar sin Aburrir** Taller abierto de comunicación efectiva · Sitio Cürrao, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DbhWWCxMKEI/)
+1. dic**Negociación Inteligente** Taller abierto y presencial · Sitio Cürrao, Ciudad de Panamá
 
 Taller abierto
-4. jun **Negociar sin Romper** Taller abierto de negociación · Torre Credicorp, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DZ3Rr0AGexi/)
+2. nov**Negociación Inteligente** Speaker invitado en el Sales Booster 2026 de Capacita Latam · Golden Tower, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DfPk9V5IMeY/)
+
+Conferencia
+3. oct **CV en el Quirófano** Club Activo 20-30 Las Tablas · Virtual [Ahora también en línea](https://mejorativa.com/cv-en-el-quirofano/)
+
+Taller virtual
+4. ago **Presentar sin Aburrir** Taller abierto de comunicación efectiva · Sitio Cürrao, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DbhWWCxMKEI/)
+
+Taller abierto
+5. jun **Negociar sin Romper** Taller abierto de negociación · Torre Credicorp, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DZ3Rr0AGexi/)
 
 Taller abierto
 

@@ -2,7 +2,7 @@
 
 URL: https://mejorativa.com/talleres/
 
-> Talleres presenciales de cuatro horas en Ciudad de Panamá: negociación y presentaciones, con tu caso real. Próximo: sábado 19 de diciembre.
+> Talleres presenciales de cuatro horas en Ciudad de Panamá: negociación y presentaciones, con tu caso real. Próxima fecha en enero: súmate a la lista de espera.
 
 # Talleres abiertos. Cuatro horas en la sala, con tu caso real.
 

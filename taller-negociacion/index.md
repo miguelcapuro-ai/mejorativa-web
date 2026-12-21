@@ -1,20 +1,20 @@
-# Taller de Negociación Inteligente · 19 de diciembre | Mejorativa
+# Taller de Negociación Inteligente · Lista de espera | Mejorativa
 
 URL: https://mejorativa.com/taller-negociacion/
 
-> Taller presencial de negociación en Ciudad de Panamá. Sábado 19 de diciembre, de 9:00 a. m. a 1:00 p. m. $80 por persona, con certificado y plantillas.
+> Taller presencial de negociación en Ciudad de Panamá: cuatro horas de práctica con tu caso real, certificado y plantillas. La próxima fecha se anuncia en enero: súmate a la lista de espera.
 
 # Negocias todos los días. Aprende a hacerlo a tu favor, cuidando la relación.
 
-Taller de Negociación Inteligente *Presencial · cupos limitados*
+Taller de Negociación Inteligente *Presencial · próxima fecha en enero*
 
-- **Sábado 19 de diciembre**
-- 9:00 a. m. a 1:00 p. m.
-- Sitio Cürrao, Bella Vista
+- **Próxima fecha: enero**
+- Cuatro horas, un sábado
+- Ciudad de Panamá
 
 **5.0 en Google** con 21 reseñas · más de 100 personas formadas en al menos 4 organizaciones
 
- [**$80** *por persona · cuatro horas en la sala* **Reservar y pagar**](https://mejorativa.com/taller-negociacion/#tn-pago)
+ [**Lista de espera** *te aviso primero cuando abra la fecha* **Anotarme**](https://mejorativa.com/taller-negociacion/#tn-pago)
 
 ## Lo que te llevas en cuatro horas
 
@@ -34,7 +34,7 @@ Zeylineth C. · Reseña en Google
 
 **Facilita Miguel Capuro** Ya ha facilitado estas capacidades a más de 100 personas en al menos 4 organizaciones. [Conoce su trayectoria](https://mejorativa.com/miguel-capuro/)
 
-## Antes de reservar
+## Preguntas frecuentes
 
 ¿Necesito experiencia negociando?
 
@@ -44,20 +44,18 @@ No hace falta. Si alguna vez pediste un aumento, un descuento o un día libre, y
 
 Una negociación tuya que tengas pendiente. Con esa trabajamos en la sala. Las plantillas te las damos ahí.
 
-¿Cómo reservo mi cupo?
+¿Cuándo es la próxima fecha?
 
-Dejas tu correo y tu WhatsApp y, en el mismo paso, pagas $80 por Yappy. Tu cupo queda confirmado en cuanto apruebas el pago.
-
-¿Y si al final no puedo ir?
-
-Tu cupo es transferible: lo puede usar otra persona o lo puedes regalar. Solo avísame a nombre de quién queda. No hay devoluciones.
+La edición del 19 de diciembre de 2026 ya se realizó. La próxima se anuncia en enero. Si te anotas en la lista de espera, te aviso primero.
 
 ¿Lo quieres para tu equipo? [Mira Negociar sin Romper, el programa para empresas](https://mejorativa.com/negociacion/).
 
-**$80** por persona · pago único
+**Lista de espera** próxima fecha en enero
 
-$80, pago único. Cuatro horas de práctica uno a uno, con las plantillas de la sala y certificado incluidos.
+La edición del sábado 19 de diciembre de 2026 ya se realizó en Sitio Cürrao. Si te anotas, te aviso primero cuando abra la próxima fecha, antes de anunciarla.
 
-Cupo transferible: también lo puedes regalar.
+[Anotarme en la lista de espera](https://mejorativa.com/talleres/#lista)
 
-¿Dudas antes de pagar? [Escríbeme por WhatsApp](https://wa.me/50763454868?text=Hola%20Capuro%2C%20tengo%20una%20pregunta%20sobre%20el%20taller%20del%2019%20de%20diciembre.)
+[O escríbeme «Lista» por WhatsApp](https://wa.me/50763454868?text=Lista)
+
+¿Lo quieres para tu equipo? [Mira Negociar sin Romper, el programa para empresas](https://mejorativa.com/negociacion/).

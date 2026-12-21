@@ -83,7 +83,7 @@ Sí. Los tres números sirven igual para pedir recursos a otra área, acordar un
 
 ## Sigue leyendo
 
-- [Practícalo en vivo: Taller de Negociación Inteligente, 19 de diciembre](https://mejorativa.com/taller-negociacion/)
+- [Practícalo en vivo: Taller de Negociación Inteligente (próxima fecha en enero)](https://mejorativa.com/taller-negociacion/)
 - [Guía: cómo pedir un aumento](https://mejorativa.com/guias/pedir-aumento/)
 - [Talleres de negociación para empresas](https://mejorativa.com/empresas/)
 - [Coaching uno a uno](https://mejorativa.com/coaching/)

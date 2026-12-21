@@ -99,7 +99,7 @@ Sí. Capacitación, días flexibles, trabajo remoto o un cambio de responsabilid
 
 ## Sigue leyendo
 
-- [Practícalo en vivo: Taller de Negociación Inteligente, 19 de diciembre](https://mejorativa.com/taller-negociacion/)
+- [Practícalo en vivo: Taller de Negociación Inteligente (próxima fecha en enero)](https://mejorativa.com/taller-negociacion/)
 - [Guía: cómo presentar ante la junta directiva](https://mejorativa.com/guias/presentacion-junta-directiva/)
 - [Talleres para empresas](https://mejorativa.com/empresas/)
 

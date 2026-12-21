@@ -161,7 +161,7 @@ Comunidad Mejorativa
 
 ¿Cuánto cuesta?
 
-Los programas para empresas van desde USD 1,490 más ITBMS por grupo, tanto Negociar sin Romper como Presentar para Decidir. El taller abierto del 19 de diciembre cuesta $80 por persona y el informe de CV en el Quirófano, $9.99.
+Los programas para empresas van desde USD 1,490 más ITBMS por grupo, tanto Negociar sin Romper como Presentar para Decidir. El precio de cada taller abierto se publica cuando se anuncia su fecha (la próxima se anuncia en enero) y el informe de CV en el Quirófano cuesta $9.99.
 
 ¿Las capacitaciones son en mi empresa o en otro lugar?
 

@@ -292,7 +292,7 @@ Más allá de esta jornada
 
 ## Sigue leyendo
 
-- [Taller abierto de negociación en Panamá: sábado 19 de diciembre](https://mejorativa.com/taller-negociacion/)
+- [Taller abierto de negociación en Panamá: próxima fecha en enero](https://mejorativa.com/taller-negociacion/)
 - [Guía: cómo pedir un aumento sin romper la relación](https://mejorativa.com/guias/pedir-aumento/)
 - [Coaching uno a uno](https://mejorativa.com/coaching/)
 - [Programas para empresas](https://mejorativa.com/empresas/)
