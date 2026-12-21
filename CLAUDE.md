@@ -24,6 +24,11 @@
 - Un bloque con `data-hasta="2026-12-19T13:00:00-05:00"` se oculta solo pasada esa hora y muestra el bloque cuyo id está
   en `data-luego`; con `data-luego-texto`, cambia su texto. Lo hace `assets/site.js`. Al anunciar un taller nuevo, actualizar
   la fecha en el inicio (`.event-band`), `/talleres/` y `/para-ti/`.
+- Desde el 20 dic 2026 el estado «ya pasó» también está fijo en el HTML (para buscadores, asistentes y las versiones
+  Markdown, que no corren JS): el bloque con fecha lleva `hidden`, el bloque `-luego` no, y los textos con
+  `data-luego-texto` ya muestran el texto de después. Al anunciar un taller nuevo: quitar `hidden` del bloque con fecha,
+  devolvérselo al bloque `-luego`, y actualizar `data-hasta`, los textos, `llms.txt` y el JSON-LD (evento en
+  `/taller-negociacion/` y `CourseInstance` en `/negociacion/`, que se quitaron al pasar el taller del 19 dic).
 
 ## Menú, pie y versiones
 
