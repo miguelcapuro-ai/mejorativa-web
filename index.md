@@ -27,13 +27,13 @@ En la sala, practicando. Ciudad de Panamá.
 - “Se recomienda al 1000 porciento.” **Jonathan V.**
 - “Excelente el trabajo y presentación de Miguel y el equipo.” **Federico V.**
 - “Excelente buenas ideas que pondré en práctica.” **Carlos T.**
- Leer](https://mejorativa.com/#resenas) Próximo taller abierto · Ciudad de Panamá
+ Leer](https://mejorativa.com/#resenas) Talleres abiertos · Ciudad de Panamá
 
-## Taller de Negociación Inteligente
+## Las próximas fechas se anuncian primero a la lista.
 
-Sábado 19 de diciembre · 9:00 a. m. a 1:00 p. m. · Sitio Cürrao, Bella Vista · **$80** por persona
+Te escribo antes de publicarlas, para que elijas tu cupo con calma.
 
-[Reservar mi cupo](https://mejorativa.com/taller-negociacion/)
+[Avísame del próximo taller](https://mejorativa.com/talleres/)
 
 ## Cómo podemos ayudarte. A tu medida, a tu ritmo, donde lo necesites.
 
@@ -78,7 +78,7 @@ Talleres abiertos
 
 Cuatro horas, presencial. Lo que aprendes ahí se queda, porque pasas las cuatro horas practicando.
 
- [Próximo: Negociación Inteligente, 19 dic](https://mejorativa.com/talleres/)
+ [Ver talleres abiertos](https://mejorativa.com/talleres/)
 
 Coaching 1 a 1
 

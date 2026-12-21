@@ -19,7 +19,7 @@ Revisar mi CV gratis](https://mejorativa.com/cv-en-el-quirofano/)
 
 Cuatro horas en la sala
 
-Negociación y presentaciones, presencial y en grupo pequeño. Próximo: sábado 19 de diciembre.
+Negociación y presentaciones, presencial y en grupo pequeño. Las próximas fechas se anuncian primero a la lista.
 
 Ver talleres](https://mejorativa.com/talleres/)
 [### Coaching 1 a 1

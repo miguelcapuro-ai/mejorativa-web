@@ -8,21 +8,13 @@ URL: https://mejorativa.com/talleres/
 
 Para quien quiere crecer por su cuenta. Grupos pequeños, presencial en Ciudad de Panamá, con certificado y las plantillas que usamos en la sala.
 
-Próximo taller
+Próximas fechas
 
-## Taller de Negociación Inteligente
+## Las anuncio primero a la lista.
 
-- Sábado 19 de diciembre
-- 9:00 a. m. a 1:00 p. m.
-- Sitio Cürrao, Bella Vista
-- Pago único
-- **$80** por persona
+Déjame tu correo aquí abajo y te escribo antes de publicarlas, para que elijas tu cupo con calma.
 
-Preparas tus tres números, practicas con presión real y aprendes a mantener la calma cuando sube la tensión.
-
-[Ver el taller y reservar mi cupo](https://mejorativa.com/taller-negociacion/)
-
-## ¿No puedes el 19?
+## Entérate primero.
 
 Las próximas fechas, también de Presentar sin Aburrir, se anuncian primero a esta lista. Te escribo antes de publicarlas para que elijas tu cupo con calma.
 
