@@ -1,0 +1,36 @@
+/* Verificación de certificados */
+.vf .vf-form{margin-top:28px;max-width:640px}
+.vf .vf-form label{display:block;font-weight:800;color:var(--ink,#13305A);margin-bottom:8px}
+.vf .vf-row{display:flex;gap:10px;flex-wrap:wrap}
+.vf #vf-cod{flex:1 1 260px;min-width:0;padding:15px 16px;border:1.5px solid #C3CCDA;border-radius:14px;font:inherit;font-size:1.06rem;font-weight:700;letter-spacing:.04em;color:var(--ink,#13305A);background:#fff;text-transform:uppercase}
+.vf #vf-cod::placeholder{font-weight:400;letter-spacing:.02em;color:#8793A6;text-transform:none}
+.vf #vf-cod:focus{outline:none;border-color:#13305A;box-shadow:0 0 0 3px #DCEBF7}
+.vf .vf-row .btn{flex:0 0 auto;border:0;cursor:pointer;font:inherit;font-weight:800}
+.vf .vf-row .btn[disabled]{opacity:.6;cursor:progress}
+.vf .vf-ayuda{margin-top:10px;font-size:.92rem;color:#5B6B80;max-width:60ch}
+.vf .vf-out{margin-top:22px;max-width:640px}
+.vf .vf-card{border-radius:22px;padding:22px 24px 22px;border:1.5px solid #13305A;background:#fff;box-shadow:0 14px 36px rgba(19,48,90,.10);animation:vf-in .35s ease-out both}
+@keyframes vf-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.vf .vf-card{animation:none}}
+.vf .vf-card.ok{border-color:#2F6B4F}
+.vf .vf-card.no{border-color:#B4432C;background:#FDF6F4}
+.vf .vf-estado{display:inline-flex;align-items:center;gap:8px;font-weight:900;font-size:1.02rem;color:#23583F;background:#E6F3EB;padding:8px 16px 8px 10px;border-radius:99px}
+.vf .vf-card.no .vf-estado{color:#9A3622;background:#F8E4DF}
+.vf .vf-estado svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.vf .vf-nombre{margin:14px 0 4px;font-size:clamp(1.5rem,5.2vw,2.1rem);font-weight:900;letter-spacing:-.02em;line-height:1.1;color:#13305A;overflow-wrap:anywhere}
+.vf dl{margin:16px 0 0;display:grid;grid-template-columns:auto 1fr;gap:0;font-size:1rem;border-top:1px solid #E3ECF4}
+.vf dt,.vf dd{padding:9px 0;border-bottom:1px solid #E3ECF4}
+.vf dt{padding-right:18px}
+.vf dt{color:#5B6B80;font-weight:700}
+.vf dd{margin:0;color:#13305A;font-weight:700}
+.vf .vf-card p{margin:10px 0 0;color:#13305A}
+.vf .vf-nota{margin-top:40px;max-width:640px;padding:26px 26px 22px;border-radius:24px;background:#13305A;color:#DCEBF7;box-shadow:0 18px 40px rgba(19,48,90,.16)}
+.vf .vf-nota::before{content:"";display:block;width:44px;height:44px;margin-bottom:14px;background:url(../img/monograma-negativo.svg) center/contain no-repeat}
+.vf .vf-nota h2{font-size:1.2rem;margin:0 0 12px;color:#fff}
+.vf .vf-nota ul{margin:0 0 16px;padding:0;list-style:none}
+.vf .vf-nota li{margin:10px 0;padding-left:28px;position:relative;color:#DCEBF7}
+.vf .vf-nota li::before{content:"";position:absolute;left:2px;top:.42em;width:12px;height:7px;border-left:2.4px solid #4AA0D9;border-bottom:2.4px solid #4AA0D9;transform:rotate(-45deg)}
+.vf .vf-nota p{margin:0;color:#DCEBF7}
+.vf .vf-nota a.link{color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:520px){.vf .vf-row .btn{flex:1 1 100%}.vf dl{grid-template-columns:1fr}.vf dt{border-bottom:0;padding:9px 0 0;font-size:.86rem}.vf dd{padding:1px 0 9px}}
+@media (min-width:980px){.vf .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);column-gap:64px;align-items:start}.vf .wrap>*{grid-column:1}.vf .wrap>.vf-nota{grid-column:2;grid-row:2/span 6;margin-top:10px;max-width:none}}
