@@ -116,11 +116,11 @@
   function demoApi(path, o) {
     var D = window.CVQ_DEMO;
     var st = demoState();
-    if (path === '/api/config') return Promise.resolve({ ok: true, precio: C.precio || 9.99, demo_pago: true, yappy: { activo: false }, turnstile: null, seg30: 'Escríbanme en 30 días para preguntarme si me llamaron a entrevistas. Mi correo se guarda solo para eso y se borra a los 60 días.' });
-    if (path === '/api/diagnostico') return wait(5200).then(function () { store.set('demo', { status: 'diagnosed' }); return { ok: true, id: 'demo', key: 'demo', precio: C.precio || 9.99, diagnostico: D.diagnostico }; });
+    if (path === '/api/config') return Promise.resolve({ ok: true, precio: C.precio || 4.99, demo_pago: true, yappy: { activo: false }, turnstile: null, seg30: 'Escríbanme en 30 días para preguntarme si me llamaron a entrevistas. Mi correo se guarda solo para eso y se borra a los 60 días.' });
+    if (path === '/api/diagnostico') return wait(5200).then(function () { store.set('demo', { status: 'diagnosed' }); return { ok: true, id: 'demo', key: 'demo', precio: C.precio || 4.99, diagnostico: D.diagnostico }; });
     if (path === '/api/estado') {
       if (!st.status) return Promise.reject(Object.assign(new Error('No encontramos tu revisión.'), { status: 404 }));
-      return Promise.resolve({ ok: true, status: st.status, pagado: st.status !== 'diagnosed', listo: st.status === 'ready', precio: C.precio || 9.99, diagnostico: D.diagnostico, nombre: D.diagnostico.nombre_detectado });
+      return Promise.resolve({ ok: true, status: st.status, pagado: st.status !== 'diagnosed', listo: st.status === 'ready', precio: C.precio || 4.99, diagnostico: D.diagnostico, nombre: D.diagnostico.nombre_detectado });
     }
     if (path === '/api/diagnostico/guardar') return wait(700).then(function () { return { ok: true }; });
     if (path === '/api/pago/crear') return wait(600).then(function () { return { ok: true, demo: true, orderId: 'CVQDEMO' }; });
@@ -586,7 +586,7 @@
   var config = null;
   function cargarConfig() {
     if (config) return Promise.resolve(config);
-    return api('/api/config').then(function (c) { config = c; return c; }).catch(function () { config = { precio: C.precio || 9.99, demo_pago: false, yappy: { activo: false } }; return config; });
+    return api('/api/config').then(function (c) { config = c; return c; }).catch(function () { config = { precio: C.precio || 4.99, demo_pago: false, yappy: { activo: false } }; return config; });
   }
 
   /* ---------- flujo de revisión ---------- */
@@ -1135,6 +1135,10 @@
           montarMetodo(m);
         }
         ops.forEach(function (b) { b.addEventListener('click', function () { elegirMetodo(b.getAttribute('data-metodo')); }); });
+        // Desde Panamá, Yappy queda abierto de entrada (27 dic 2026): es el pago que se aprueba en la app, sin ventana de PayPal
+        // ni formulario de tarjeta. Los demás medios siguen a un toque. Abrirlo no cobra: el cobro necesita el botón de Yappy.
+        // Va con setTimeout para que corra cuando el resto del paso de pago ya terminó de armarse.
+        if (yappyOn) setTimeout(function () { if (!metodoActual) elegirMetodo('yappy', true); }, 0);
         // Quien ya pidió su código de pago manual vuelve directo a ver sus instrucciones.
         if (manualOn && store.get('manual') && store.get('manual').id === ses.id) elegirMetodo('yappy', true);
 
