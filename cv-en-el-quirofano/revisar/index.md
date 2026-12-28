@@ -16,7 +16,7 @@ CV en el Quirófano · Diagnóstico gratis
 
 Paso 1 · Gratis **Tu diagnóstico básico**
 
-Paso 2 · Opcional · $9.99 **Tu informe completo y a fondo** Pago único, sin suscripción.
+Paso 2 · Opcional · $4.99 **Tu informe completo y a fondo** Pago único, sin suscripción.
 
 Primero ves tu diagnóstico. Si te sirve y quieres ir a fondo, decides ahí si pagas el informe. Si ya lo decidiste, pídelo de una vez. [Mira un ejemplo](https://mejorativa.com/cv-en-el-quirofano/revisar/#pt-ejemplo)
 

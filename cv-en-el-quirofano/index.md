@@ -1,10 +1,10 @@
-# Revisión de CV con IA por $9.99 | CV en el Quirófano
+# Revisión de CV con IA por $4.99 | CV en el Quirófano
 
 URL: https://mejorativa.com/cv-en-el-quirofano/
 
-> Sube tu hoja de vida. En menos de un minuto ves tu diagnóstico gratis y, por $9.99, el informe completo con el método CV en el Quirófano de Miguel Capuro.
+> Sube tu hoja de vida. En menos de un minuto ves tu diagnóstico gratis y, por $4.99, el informe completo con el método CV en el Quirófano de Miguel Capuro.
 
-Revisión de hoja de vida con IA y el método de Mejorativa · Panamá
+Empieza tu 2027 con tu mejor hoja de vida
 
 # CV en el Quirófano
 
@@ -13,11 +13,11 @@ Tu hoja de vida entra a reuniones donde tú no estás. ¿Te está defendiendo o 
  [**Operar mi CV** Diagnóstico gratis en 1 minuto](https://mejorativa.com/cv-en-el-quirofano/revisar/)
 [Mira qué incluye](https://mejorativa.com/cv-en-el-quirofano/#incluye)
 
-Súbela y en menos de un minuto ves tu diagnóstico gratis. Por $9.99 recibes el informe completo: cada sección operada, tus logros reescritos y lo que un reclutador piensa y nunca te dice.
+Súbela y en menos de un minuto ves tu diagnóstico gratis. Por $4.99 recibes el informe completo: cada sección operada, tus logros reescritos y lo que un reclutador piensa y nunca te dice.
 
 [¿Ya lo decidiste? Pide tu informe completo de una vez →](https://mejorativa.com/cv-en-el-quirofano/revisar/?directo=1#pt-directo)
 
-Diagnóstico gratis Informe completo $9.99 Panamá, México, Colombia, Costa Rica y España Pago con Yappy en Panamá, tarjeta o PayPal Listo en minutos
+Diagnóstico gratis Informe completo $4.99 Panamá, México, Colombia, Costa Rica y España Pago con Yappy en Panamá, tarjeta o PayPal Listo en minutos
 
 Paciente: CV de ejemplo En cirugía
 
@@ -103,7 +103,7 @@ Cómo funciona
 
 3. 03**Tu informe**
 
- Pagas $9.99 con Yappy desde Panamá, o con tarjeta o PayPal desde cualquier país. Apenas se confirma, lo tienes en pantalla y en tu correo, listo para guardar en PDF.
+ Pagas $4.99 con Yappy desde Panamá, o con tarjeta o PayPal desde cualquier país. Apenas se confirma, lo tienes en pantalla y en tu correo, listo para guardar en PDF.
 
 [Subir mi CV](https://mejorativa.com/cv-en-el-quirofano/revisar/)
 
@@ -123,7 +123,7 @@ Escúchalo de quien ya pasó por el quirófano. Son 36 segundos.
 
 Qué te llevas
 
-## Gratis para ver. $9.99 para operar.
+## Gratis para ver. $4.99 para operar.
 
 Todo lo que trabajamos en el taller CV en el Quirófano, aplicado a tu hoja de vida, a tu cargo y a tu vacante. Para operarla usamos los modelos de inteligencia artificial más avanzados y rieles construidos con la guía de Harvard, la realidad del mercado panameño y su marco legal, para entregarte un resultado que de verdad te sirva.
 
@@ -137,7 +137,7 @@ $0
 
 ### Informe completo
 
-$9.99 pago único
+$4.99 pago único
 
 - Cirugía sección por sección, de tu nombre a tu formación
 - Tus logros reescritos con la fórmula V·Q·L·P, listos para copiar

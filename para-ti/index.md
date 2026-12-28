@@ -12,7 +12,7 @@ URL: https://mejorativa.com/para-ti/
 
 Mira lo que ve el reclutador
 
-Sube tu hoja de vida y en un minuto ves, gratis, sus brechas. El informe completo cuesta $9.99.
+Sube tu hoja de vida y en un minuto ves, gratis, sus brechas. El informe completo cuesta $4.99.
 
 Revisar mi CV gratis](https://mejorativa.com/cv-en-el-quirofano/)
 [### Talleres abiertos

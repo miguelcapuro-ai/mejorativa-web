@@ -125,7 +125,7 @@ CV en el Quirófano · para ti
 ## ¿Tu hoja de vida pasa el filtro? Míralo gratis en un minuto: lo que ve la máquina, el reclutador y quien lee tu voz.
 
 [Revisar mi CV gratis](https://mejorativa.com/cv-en-el-quirofano/)
-Informe completo: $9.99
+Informe completo: $4.99
 
 El fundador
 
@@ -161,7 +161,7 @@ Comunidad Mejorativa
 
 ¿Cuánto cuesta?
 
-Los programas para empresas van desde USD 1,490 más ITBMS por grupo, tanto Negociar sin Romper como Presentar para Decidir. El precio de cada taller abierto se publica cuando se anuncia su fecha (la próxima se anuncia en enero) y el informe de CV en el Quirófano cuesta $9.99.
+Los programas para empresas van desde USD 1,490 más ITBMS por grupo, tanto Negociar sin Romper como Presentar para Decidir. El precio de cada taller abierto se publica cuando se anuncia su fecha (la próxima se anuncia en enero) y el informe de CV en el Quirófano cuesta $4.99.
 
 ¿Las capacitaciones son en mi empresa o en otro lugar?
 
