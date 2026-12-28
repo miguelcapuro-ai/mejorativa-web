@@ -1,9 +1,11 @@
 {
   "_nota": "Fuente: Perfil de Negocio de Google de Mejorativa. Actualizar 'total' y 'calificacion' y agregar reseñas nuevas con texto; luego correr: python3 scripts/resenas.py",
-  "total": 21,
-  "calificacion": "5.0",
-  "actualizado": "2026-12-16",
+  "total": 28,
+  "calificacion": "4.9",
+  "actualizado": "2026-12-27",
   "banner": [
+    {"autor": "Victor D.", "texto": "Recomiendo este taller a todos los que puedan tomarlo."},
+    {"autor": "Aura L.", "texto": "Es un taller muy práctico, con buenos ejemplos."},
     {"autor": "Zeylineth C.", "texto": "Darle a la contraparte lo que quiere en mis términos."},
     {"autor": "Omar G.", "texto": "Muchas veces solo manejas una pequeña parte del problema."},
     {"autor": "Jaime E.", "texto": "Muy dinámico y muy sincero."},
