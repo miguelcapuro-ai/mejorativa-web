@@ -70,7 +70,7 @@ Entro donde hay fricción, ego y desconfianza, y trabajo con la gente hasta que 
 1. dic**Negociación Inteligente** Taller abierto y presencial · Sitio Cürrao, Ciudad de Panamá
 
 Taller abierto
-2. nov**Negociación Inteligente** Speaker invitado en el Sales Booster 2026 de Capacita Latam · Golden Tower, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DfPk9V5IMeY/)
+2. nov**Negociación Inteligente** Speaker invitado en el Sales Booster 2026 de Capacita Latam · Golden Tower, Ciudad de Panamá [Ver en Instagram](https://www.instagram.com/mejorativa/p/DfPk9V5IMeY/) [Leer el artículo](https://www.capacitalatam.com/blog-tu-proxima-negociacion.html)
 
 Conferencia
 3. oct **CV en el Quirófano** Club Activo 20-30 Las Tablas · Virtual [Ahora también en línea](https://mejorativa.com/cv-en-el-quirofano/)

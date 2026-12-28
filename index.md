@@ -2,7 +2,7 @@
 
 URL: https://mejorativa.com/
 
-> Talleres de negociación, presentaciones efectivas y coaching en Panamá, para empresas y personas. Con Miguel Capuro.
+> Talleres de negociación, presentaciones de alto impacto y coaching en Panamá, para empresas y personas. Con Miguel Capuro.
 
 #
 
@@ -17,8 +17,10 @@ Entrenamos a equipos para negociar sin romper relaciones y presentar sus ideas c
 
 En la sala, practicando. Ciudad de Panamá.
 
- [**5.0** Google estrellas. Ver lo que dicen los participantes.
+ [**4.9** Google estrellas. Ver lo que dicen los participantes.
 
+- “Recomiendo este taller a todos los que puedan tomarlo.” **Victor D.**
+- “Es un taller muy práctico, con buenos ejemplos.” **Aura L.**
 - “Darle a la contraparte lo que quiere en mis términos.” **Zeylineth C.**
 - “Muchas veces solo manejas una pequeña parte del problema.” **Omar G.**
 - “Muy dinámico y muy sincero.” **Jaime E.**

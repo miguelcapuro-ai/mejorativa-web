@@ -12,7 +12,7 @@ Taller de Negociación Inteligente *Presencial · próxima fecha en enero*
 - Cuatro horas, un sábado
 - Ciudad de Panamá
 
-**5.0 en Google** con 21 reseñas · más de 100 personas formadas en al menos 4 organizaciones
+**4.9 en Google** con 28 reseñas · más de 100 personas formadas en al menos 4 organizaciones
 
  [**Lista de espera** *te aviso primero cuando abra la fecha* **Anotarme**](https://mejorativa.com/taller-negociacion/#tn-pago)
 

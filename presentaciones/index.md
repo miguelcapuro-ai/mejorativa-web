@@ -1,10 +1,10 @@
-# Curso de presentaciones efectivas en Panamá | Mejorativa
+# Curso de presentaciones de alto impacto en Panamá | Mejorativa
 
 URL: https://mejorativa.com/presentaciones/
 
-> Curso y taller de presentaciones efectivas, oratoria y storytelling para empresas en Panamá: i-STAR-I, Pirámide Minto y práctica con feedback en grupos pequeños.
+> Presentar para Decidir: curso y taller de presentaciones de alto impacto, storytelling y oratoria para empresas en Panamá. Presentaciones efectivas con i-STAR-I, Pirámide Minto y práctica con feedback.
 
-Curso y taller de presentaciones efectivas para empresas en Panamá
+Presentaciones de alto impacto y storytelling para empresas en Panamá
 
 # Presentar para Decidir
 
