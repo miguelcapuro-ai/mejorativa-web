@@ -94,6 +94,8 @@ h3{font-size:1.35rem;font-weight:700;letter-spacing:-.01em;line-height:1.2}
 
 /* Secciones */
 section{scroll-margin-top:96px}
+/* Enlace directo al formulario de la lista (/talleres/#lista): deja a la vista el título y la explicación, y nada queda bajo el menú flotante. */
+#lista{scroll-margin-top:250px}
 .sec{padding-block:clamp(88px,10vw,150px)}
 .sec.tint{background:var(--surface)}
 .head{max-width:900px}
