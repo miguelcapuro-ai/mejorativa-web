@@ -14,7 +14,7 @@ Taller de Negociación Inteligente *Presencial · próxima fecha en enero*
 
 **4.9 en Google** con 28 reseñas · más de 100 personas formadas en al menos 4 organizaciones
 
- [**Lista de espera** *te aviso primero cuando abra la fecha* **Anotarme**](https://mejorativa.com/taller-negociacion/#tn-pago)
+ [**Lista de espera** *te aviso primero cuando abra la fecha* **Anotarme**](https://mejorativa.com/talleres/#lista)
 
 ## Lo que te llevas en cuatro horas
 
