@@ -51,6 +51,9 @@
     if(txt!==null){el.textContent=txt}else{el.hidden=true;if(alt)alt.hidden=false}
   });
 
+  /* El año del pie se pone al día solo. El HTML trae el año de su última edición, para quien no corre JS. */
+  d.querySelectorAll('[data-anio]').forEach(function(el){var a=new Date().getFullYear();if(a>Number(el.textContent))el.textContent=a});
+
 
   /* ===== Sorpresas · nov 2026 ===== */
   var TIENDA='https://tienda.mejorativa.com';
