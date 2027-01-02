@@ -76,4 +76,15 @@
     window.addEventListener('scroll', alBajar, { passive: true });
   }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', iniciar); else iniciar();
+
+  /* Llegadas por campaña (ene. 2027). Si la dirección trae utm_campaign (un correo, un anuncio, un QR), se avisa al
+     panel: solo la etiqueta de la campaña, la de la fuente y la ruta de la página. No usa cookies, no depende del aviso
+     de Meta y no lleva ningún dato de la persona. Cloudflare Web Analytics no guarda parámetros de la dirección,
+     así que sin esto no había dónde leer cuánta gente llegaba desde cada campaña. */
+  try {
+    var q = new URLSearchParams(location.search), k = (q.get('utm_campaign') || '').toLowerCase();
+    if (/^[a-z0-9_-]{1,40}$/.test(k) && navigator.sendBeacon) {
+      navigator.sendBeacon('https://panel.mejorativa.com/t/utm', JSON.stringify({ k: k, s: (q.get('utm_source') || '').toLowerCase().slice(0, 40), p: location.pathname.slice(0, 80) }));
+    }
+  } catch (e) {}
 })();
